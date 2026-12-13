@@ -40,11 +40,13 @@ jobs:
       # Writes a fresh timestamp EVERY run so the repo always has recent
       # activity. This prevents GitHub's 60-day "inactive repo" auto-disable
       # from ever triggering, even during months with no new posts.
+      # Tolerates posts_state.json not existing yet (failed run).
       - name: Save state and heartbeat
         if: always()
         run: |
           date -u +"%Y-%m-%dT%H:%M:%SZ" > .last_check
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add posts_state.json .last_check
+          git add .last_check
+          [ -f posts_state.json ] && git add posts_state.json || true
           git diff --cached --quiet || (git commit -m "watcher update [skip ci]" && git push)
