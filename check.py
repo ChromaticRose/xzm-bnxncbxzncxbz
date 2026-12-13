@@ -26,7 +26,7 @@ EMBED_COLOR = 0x6D4AFF  # purple
 
 # Send a "still alive" message after this many days with no new posts,
 # and again every HEARTBEAT_DAYS after that.
-HEARTBEAT_DAYS = 7
+HEARTBEAT_DAYS = 14
 
 WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 
