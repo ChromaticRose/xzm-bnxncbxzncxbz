@@ -7,7 +7,7 @@ bot-challenge that plain HTTP clients (requests/curl) cannot pass.
 Also acts as its own watchdog:
 - Retries transient fetch errors with backoff.
 - Sends a heartbeat to Discord every HEARTBEAT_DAYS during quiet periods.
-- Sends a warning if the page can't be parsed.
+- Sends a warning if the page can't be parsed, with debug info in the log.
 
 Run manually or via GitHub Actions (see .github/workflows/forum-check.yml).
 State is kept in posts_state.json, which the workflow commits back to the repo.
@@ -26,6 +26,7 @@ FORUM_URL = "https://roosterteeth.com/community/forum/rt-official-news?sort=new"
 SITE = "https://roosterteeth.com"
 FORUM_PATH = "/community/forum/rt-official-news"
 STATE_FILE = "posts_state.json"
+DEBUG_FILE = "debug_last_page.html"   # written on failure to aid diagnosis
 MAX_STORED_POSTS = 100
 EMBED_COLOR = 0x6D4AFF  # purple
 
@@ -37,7 +38,7 @@ BASE_BACKOFF_SECONDS = 15    # waits grow: 15s, 30s...
 
 # Send a "still alive" message after this many days with no new posts,
 # and again every HEARTBEAT_DAYS after that.
-HEARTBEAT_DAYS = 14
+HEARTBEAT_DAYS = 7
 
 WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 
@@ -78,7 +79,10 @@ def fetch_page_html():
     for attempt in range(1, FETCH_ATTEMPTS + 1):
         try:
             with sync_playwright() as p:
-                browser = p.chromium.launch(headless=True)
+                browser = p.chromium.launch(
+                    headless=True,
+                    args=["--disable-blink-features=AutomationControlled"],
+                )
                 context = browser.new_context(
                     user_agent=USER_AGENT,
                     viewport={"width": 1366, "height": 900},
@@ -95,7 +99,10 @@ def fetch_page_html():
                 page.wait_for_timeout(WAIT_AFTER_LOAD_MS)
                 html = page.content()
                 final_url = page.url
+                page_title = page.title()
                 browser.close()
+
+            print(f"Fetched OK: url={final_url} title={page_title!r} bytes={len(html)}")
 
             # Detect a stuck challenge page: it's tiny and has no real content
             if "vercel" in html[:2000].lower() and len(html) < 6000:
@@ -213,6 +220,24 @@ def save_state(state):
         f.write("\n")
 
 
+def dump_debug(html, text_sample_limit=600):
+    """Write the full page to debug_last_page.html and print a sample to the log."""
+    try:
+        with open(DEBUG_FILE, "w") as f:
+            f.write(html)
+        print(f"Debug: full page saved to {DEBUG_FILE} ({len(html)} bytes)")
+    except OSError as e:
+        print(f"Debug: could not save debug file: {e}")
+
+    soup = BeautifulSoup(html, "html.parser")
+    print(f"Debug: page <title> = {soup.title.string if soup.title else None!r}")
+    print(f"Debug: number of <a> links on page = {len(soup.find_all('a'))}")
+    headings = [" ".join(h.get_text().split())[:60] for h in soup.find_all(["h1", "h2", "h3", "h4"])][:20]
+    print(f"Debug: first headings: {headings}")
+    text_sample = " ".join(soup.get_text(" ", strip=True).split())[:text_sample_limit]
+    print(f"Debug: first {text_sample_limit} chars of text: {text_sample!r}")
+
+
 def main():
     html = fetch_page_html()
     current = extract_posts(html)
@@ -223,7 +248,8 @@ def main():
         msg = ("Could not extract any posts — the page layout may have changed, "
                "or the bot-challenge blocked us.")
         print(msg)
-        send_discord({"content": f" {msg}"})
+        dump_debug(html)  # show what we actually received
+        send_discord({"content": f" {msg}\n(check the run log for debug details)"})
         sys.exit(1)
 
     state = load_state()
