@@ -184,7 +184,7 @@ def notify_new_posts(new_posts):
         ]
         payload = {"embeds": embeds}
         if i == 0:
-            payload["content"] = f"<@658555028432355348> {len(new_posts)} new post(s) in the RT Official News forum"
+            payload["content"] = f"<@&658555028432355348> {len(new_posts)} new post(s) in the RT Official News forum"
         send_discord(payload)
 
 
