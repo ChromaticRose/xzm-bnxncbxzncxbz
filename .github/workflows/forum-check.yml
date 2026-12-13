@@ -1,0 +1,44 @@
+name: RT forum check
+
+on:
+  schedule:
+    # Hourly, at the top of every hour (times are UTC).
+    # To check twice an hour instead: change to "0,30 * * * *".
+    # To dial back: e.g. "0 */6 * * *" runs every 6 hours.
+    # Helper for writing cron schedules: https://crontab.guru
+    - cron: "0 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check forum
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python check.py
+
+      # Writes a fresh timestamp EVERY run so the repo always has recent
+      # activity. This prevents GitHub's 60-day "inactive repo" auto-disable
+      # from ever triggering, even during months with no new posts.
+      - name: Save state and heartbeat
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .last_check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts_state.json .last_check
+          git diff --cached --quiet || (git commit -m "watcher update [skip ci]" && git push)
