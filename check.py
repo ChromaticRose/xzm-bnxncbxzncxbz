@@ -1,7 +1,11 @@
 """
 Watches the Rooster Teeth "Official News" forum and posts new entries to Discord.
 
+Uses Playwright (headless Chromium) because the site sits behind a JavaScript
+bot-challenge that plain HTTP clients (requests/curl) cannot pass.
+
 Also acts as its own watchdog:
+- Retries transient fetch errors with backoff.
 - Sends a heartbeat to Discord every HEARTBEAT_DAYS during quiet periods.
 - Sends a warning if the page can't be parsed.
 
@@ -13,9 +17,10 @@ import datetime as dt
 import json
 import os
 import sys
+import time
 
-import requests
 from bs4 import BeautifulSoup
+from playwright.sync_api import sync_playwright
 
 FORUM_URL = "https://roosterteeth.com/community/forum/rt-official-news?sort=new"
 SITE = "https://roosterteeth.com"
@@ -24,19 +29,24 @@ STATE_FILE = "posts_state.json"
 MAX_STORED_POSTS = 100
 EMBED_COLOR = 0x6D4AFF  # purple
 
+# Fetch behavior
+FETCH_ATTEMPTS = 3           # tries before declaring failure
+PAGE_LOAD_TIMEOUT_MS = 45000 # per-attempt page load timeout
+WAIT_AFTER_LOAD_MS = 5000    # extra settle time for JS/rendering
+BASE_BACKOFF_SECONDS = 15    # waits grow: 15s, 30s...
+
 # Send a "still alive" message after this many days with no new posts,
 # and again every HEARTBEAT_DAYS after that.
 HEARTBEAT_DAYS = 14
 
 WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-        "(KHTML, like Gecko) Chrome/120.0 Safari/537.36"
-    ),
-    "Accept-Language": "en-US,en;q=0.9",
-}
+# A realistic desktop browser profile. Playwright's Chromium already sends
+# normal browser headers; the UA mainly matters for consistency.
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 
 SKIP_TITLES = {"news", "rules", "policies", "contact", "discover", "what's happening?!"}
 
@@ -60,6 +70,46 @@ def days_between(later_iso, earlier_iso):
 
 def clean_title(text, limit=140):
     return " ".join(text.split())[:limit]
+
+
+def fetch_page_html():
+    """Load the forum in headless Chromium and return its rendered HTML."""
+    last_exc = None
+    for attempt in range(1, FETCH_ATTEMPTS + 1):
+        try:
+            with sync_playwright() as p:
+                browser = p.chromium.launch(headless=True)
+                context = browser.new_context(
+                    user_agent=USER_AGENT,
+                    viewport={"width": 1366, "height": 900},
+                    locale="en-US",
+                )
+                page = context.new_page()
+                page.goto(FORUM_URL, wait_until="domcontentloaded",
+                          timeout=PAGE_LOAD_TIMEOUT_MS)
+                # Give the challenge (if any) and the app time to finish
+                try:
+                    page.wait_for_load_state("networkidle", timeout=30000)
+                except Exception:
+                    pass  # networkidle is best-effort; some sites never settle
+                page.wait_for_timeout(WAIT_AFTER_LOAD_MS)
+                html = page.content()
+                final_url = page.url
+                browser.close()
+
+            # Detect a stuck challenge page: it's tiny and has no real content
+            if "vercel" in html[:2000].lower() and len(html) < 6000:
+                raise RuntimeError("Got what looks like a challenge page, not the forum")
+            return html
+
+        except Exception as e:
+            last_exc = e
+            print(f"Attempt {attempt} failed: {e}")
+            if attempt < FETCH_ATTEMPTS:
+                wait = BASE_BACKOFF_SECONDS * (2 ** (attempt - 1))
+                print(f"Waiting {wait}s before retry...")
+                time.sleep(wait)
+    raise last_exc
 
 
 def extract_posts(html):
@@ -108,6 +158,7 @@ def send_discord(payload):
     if not WEBHOOK_URL:
         print("No DISCORD_WEBHOOK_URL set. Would have sent:", payload)
         return
+    import requests
     r = requests.post(WEBHOOK_URL, json=payload, timeout=30)
     r.raise_for_status()
 
@@ -133,7 +184,7 @@ def notify_new_posts(new_posts):
 def notify_heartbeat(days_idle, checked_at):
     send_discord({
         "content": (
-            f" **Watcher heartbeat** — still running. "
+            f"🫀 **Watcher heartbeat** — still running. "
             f"No new posts in the last {days_idle} day(s). "
             f"Last successful check: {checked_at} UTC.\n"
             f"_If you ever stop receiving these every ~{HEARTBEAT_DAYS} days during a quiet "
@@ -163,14 +214,14 @@ def save_state(state):
 
 
 def main():
-    resp = requests.get(FORUM_URL, headers=HEADERS, timeout=30)
-    resp.raise_for_status()
-    current = extract_posts(resp.text)
+    html = fetch_page_html()
+    current = extract_posts(html)
     now = utcnow()
     today = iso(now)
 
     if not current:
-        msg = "Could not extract any posts — the page layout may have changed."
+        msg = ("Could not extract any posts — the page layout may have changed, "
+               "or the bot-challenge blocked us.")
         print(msg)
         send_discord({"content": f" {msg}"})
         sys.exit(1)
