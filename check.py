@@ -38,7 +38,7 @@ BASE_BACKOFF_SECONDS = 15    # waits grow: 15s, 30s...
 
 # Send a "still alive" message after this many days with no new posts,
 # and again every HEARTBEAT_DAYS after that.
-HEARTBEAT_DAYS = 7
+HEARTBEAT_DAYS = 14
 
 WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 
@@ -184,14 +184,14 @@ def notify_new_posts(new_posts):
         ]
         payload = {"embeds": embeds}
         if i == 0:
-            payload["content"] = f"{len(new_posts)} new post(s) in the RT Official News forum"
+            payload["content"] = f"<@658555028432355348> {len(new_posts)} new post(s) in the RT Official News forum"
         send_discord(payload)
 
 
 def notify_heartbeat(days_idle, checked_at):
     send_discord({
         "content": (
-            f"🫀 **Watcher heartbeat** — still running. "
+            f" **Watcher heartbeat** — still running. "
             f"No new posts in the last {days_idle} day(s). "
             f"Last successful check: {checked_at} UTC.\n"
             f"_If you ever stop receiving these every ~{HEARTBEAT_DAYS} days during a quiet "
