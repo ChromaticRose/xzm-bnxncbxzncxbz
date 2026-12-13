@@ -2,7 +2,7 @@ name: RT forum check
 
 on:
   schedule:
-    # Hourly, at the top of every hour (times are UTC).
+    # Hourly, at the top of the hour (times are UTC).
     # To check twice an hour instead: change to "0,30 * * * *".
     # To dial back: e.g. "0 */6 * * *" runs every 6 hours.
     # Helper for writing cron schedules: https://crontab.guru
@@ -27,6 +27,11 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # Downloads Chromium (~150 MB) plus the system libraries it needs.
+      # Adds ~1 minute to each run; free on public repos.
+      - name: Install Playwright browser
+        run: python -m playwright install --with-deps chromium
+
       - name: Check forum
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
@@ -36,6 +41,7 @@ jobs:
       # activity. This prevents GitHub's 60-day "inactive repo" auto-disable
       # from ever triggering, even during months with no new posts.
       - name: Save state and heartbeat
+        if: always()
         run: |
           date -u +"%Y-%m-%dT%H:%M:%SZ" > .last_check
           git config user.name "github-actions[bot]"
