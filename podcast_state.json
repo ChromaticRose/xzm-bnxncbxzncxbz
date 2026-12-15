@@ -1,0 +1,5406 @@
+{
+  "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
+  "episodes": [
+    {
+      "id": "cea83c5d-55b4-4a88-b499-3f5646cabe59",
+      "title": "2026.12.15: Con Voice",
+      "published": "2026-12-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "aa02d412-aee3-41ca-89fd-9335a7c27946",
+      "title": "2026.12.14: Battle Damage",
+      "published": "2026-12-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b1c40c18-0d70-4b90-a7c7-1c529e6d06f7",
+      "title": "2026.12.11: Reclaimed Vinyl",
+      "published": "2026-12-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "aedbb54c-15aa-44bf-8637-dccdeba769fa",
+      "title": "2026.12.10: Taxis Are The New Prostitutes",
+      "published": "2026-12-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2218da60-2a8b-40e1-82ec-33321e8ddc98",
+      "title": "2026.12.09: Mush Topper",
+      "published": "2026-12-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "577b0ae1-3d3a-403c-9b95-5564758f1963",
+      "title": "2026.12.08: Yelling At Clouds",
+      "published": "2026-12-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ad549d1a-a86b-4408-a043-d908f99cb5f8",
+      "title": "2026.12.07: Finger Cots",
+      "published": "2026-12-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d0f81f65-b0c7-4f6e-ac34-bc995a3c4d21",
+      "title": "2026.12.04: I Fished Why No Fish",
+      "published": "2026-12-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0c418d67-44a8-420a-a92f-f88a4a246338",
+      "title": "2026.12.03: Wrap It Up",
+      "published": "2026-12-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "880d3370-b14c-4a6d-b008-776019c48122",
+      "title": "2026.12.02: Ticker Taped Live",
+      "published": "2026-12-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "58db3827-56d1-4fc5-b79d-7f71a5d3b985",
+      "title": "2026.12.01: Bad Baby Horrible Baby",
+      "published": "2026-12-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1b5059aa-886a-4ff6-b148-0c1b30fade1b",
+      "title": "2026.11.30: Please Do Not Feed The Wives",
+      "published": "2026-11-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3036f2ad-e4d1-44e2-84a1-eae23d13d502",
+      "title": "2026.11.27: Mostly Vampire Lore For Some Reason",
+      "published": "2026-11-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4aca398e-6bd5-4882-861d-fc199ea12485",
+      "title": "2026.11.26: Quirkout Playlist",
+      "published": "2026-11-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2f8f5243-5bcc-43e3-959f-7139a9be69e3",
+      "title": "2026.11.25: Checking and Balancing",
+      "published": "2026-11-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "aae04c15-9c6c-49dc-97cd-4c925b6c5cb2",
+      "title": "2026.11.24: So That's How That Feels",
+      "published": "2026-11-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "59d40d8e-1245-4d51-a1ea-648120176e23",
+      "title": "2026.11.23: Incognito Run",
+      "published": "2026-11-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7e937e66-cbc9-4a6f-a405-780a8a781635",
+      "title": "2026.11.20: Best Life Thug Life",
+      "published": "2026-11-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3bc872bc-bb3b-4302-8393-4d56edb18754",
+      "title": "2026.11.19: Crown 'Em",
+      "published": "2026-11-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7e54d9a5-a7aa-4dda-8960-267ebfb630ab",
+      "title": "2026.11.18 GTA Eve",
+      "published": "2026-11-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d3c870b0-3008-4cd3-85d9-2bb4d1dc6d45",
+      "title": "2026.11.17: Bond v007 FINAL FINAL",
+      "published": "2026-11-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4c3e11c6-dd29-4fc8-bdfa-ea76bf41cfa0",
+      "title": "2026.11.16: Hop On The Bus",
+      "published": "2026-11-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "388a5724-185a-4d02-a289-5e83200ccb08",
+      "title": "2026.11.13: The Spy Who Just Kind Of Liked Me",
+      "published": "2026-11-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0272ea78-414c-4b32-b1d4-89393ca716fb",
+      "title": "2026.11.12: Hey! Listen!",
+      "published": "2026-11-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b1236caa-8d6b-43c7-87ed-bd90b764cf69",
+      "title": "2026.11.11: Reorg The Org",
+      "published": "2026-11-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "15aabaab-6ea7-452e-962f-662f727ce7cd",
+      "title": "2026.11.10: Need Happy To Be Happy",
+      "published": "2026-11-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9f411359-c5e9-4bad-880a-8f64a82af2b9",
+      "title": "2026.11.09: Failing The Sniff Test",
+      "published": "2026-11-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8c3bd7fa-5838-49f8-92c4-542688198086",
+      "title": "2026.11.06: Open Mikes",
+      "published": "2026-11-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "60d7b15c-e861-438a-8802-c0b07a373b97",
+      "title": "2026.11.05: Machine Washable Machines",
+      "published": "2026-11-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "10cf108b-60ce-4ccb-9164-d0fb1b111b7b",
+      "title": "2026.11.04: Blue Ourselves",
+      "published": "2026-11-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6bc5d5eb-4972-4d98-a49d-0ee243abbee2",
+      "title": "2026.11.03: Fat Controlling",
+      "published": "2026-11-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4480afba-adf8-40e6-8842-ae454380f67c",
+      "title": "2026.11.02: Maas Money, Maas Problems",
+      "published": "2026-11-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "82228689-87f4-4736-8e5f-b2efdd444abd",
+      "title": "2026.10.30: Slutty Sharks",
+      "published": "2026-10-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d03cb15d-5541-4c41-a164-6fed6f4209ad",
+      "title": "2026.10.29: Cat Time Zone",
+      "published": "2026-10-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "db05bfec-42dd-4b14-98ec-829055f6b6f1",
+      "title": "2026.10.28: Tear Down This Wall",
+      "published": "2026-10-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1cbae8d3-b075-493f-88fa-11d7378a8e45",
+      "title": "2026.10.27: Human Periscopes",
+      "published": "2026-10-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2e7dfe77-453b-45be-8872-846fbfc9d6f0",
+      "title": "2026.10.26: Suburban Oligarchs",
+      "published": "2026-10-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ae8b502e-b288-429f-874e-0e08c074b3f4",
+      "title": "2026.10.23: Disney Adulting",
+      "published": "2026-10-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "675ee8bb-4db9-4de1-b4f6-45d4a7c2b328",
+      "title": "2026.10.22: The Cicadas' Rhythm",
+      "published": "2026-10-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e8b63581-dbf3-4f7d-aca9-da3de8647604",
+      "title": "2026.10.21: Take This Hill And Flike It",
+      "published": "2026-10-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "174e14d3-b0e7-4441-8a28-a71cb77d65f0",
+      "title": "2026.10.20: Autonomous Podcasting",
+      "published": "2026-10-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0df24273-f384-4a9b-a9a3-3640b67df3b5",
+      "title": "2026.10.19: .9144 Meter Margaritas",
+      "published": "2026-10-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9c67dcc9-a5be-4e1c-86fc-8ee858188586",
+      "title": "2026.10.16: Promptology",
+      "published": "2026-10-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2925422d-884a-419d-8121-d96af124d8bb",
+      "title": "2026.10.15: The Dark Magic",
+      "published": "2026-10-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d3b811d6-c814-4183-b55f-25b5bb9d86e0",
+      "title": "2026.10.14: Coaster Posters",
+      "published": "2026-10-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b673602f-ee17-484b-9157-7cff179dd9fe",
+      "title": "2026.10.13: Introducing Mark Cobb",
+      "published": "2026-10-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fc5086ca-90ab-4923-8098-a2b68ab18a62",
+      "title": "2026.10.12: I Hate This Team",
+      "published": "2026-10-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "224f5467-f7d6-4725-945c-104a63a34e8b",
+      "title": "2026.10.09: Payroll Math",
+      "published": "2026-10-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d8e2c8ac-83b3-444b-963a-2647f6acd87d",
+      "title": "2026.10.08: Diesels All The Way Down",
+      "published": "2026-10-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "58fae18c-1711-4eae-bfc4-6dc8bf71a5e3",
+      "title": "2026.10.07: QoL Year",
+      "published": "2026-10-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "74c14f5a-413e-4b0d-ae40-6faa6dd728d0",
+      "title": "2026.10.06: Actuarial Helicopters",
+      "published": "2026-10-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0d670c91-a7e3-43a6-9552-76c3a1eee94f",
+      "title": "2026.10.05: Where Are The Robots",
+      "published": "2026-10-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3a9435ab-b31d-48ec-bd3a-54c0ce6de181",
+      "title": "2026.10.02: 5-in-1 Bodywash, Shampoo and Podcast",
+      "published": "2026-10-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b79ef5cc-bdae-4568-abf0-fc0de8e001a4",
+      "title": "2026.10.01: Welcome To The Skint",
+      "published": "2026-10-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f0301ec2-aef0-4674-8838-257f9c1d544f",
+      "title": "2026.09.30: Mythical Update",
+      "published": "2026-09-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8f790abf-0404-4f88-a612-3856f544cc5b",
+      "title": "2026.09.29: VMA Deep Dive",
+      "published": "2026-09-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "10ff5fde-2175-4e65-8d31-006210cde59c",
+      "title": "2026.09.28: Giving Him The Business",
+      "published": "2026-09-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1ae3f7ca-f19f-45f3-94c9-5938f7785519",
+      "title": "2026.09.25: Soda Mode",
+      "published": "2026-09-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5ff39034-38d4-4c9b-810a-ec0daa22b2a6",
+      "title": "2026.09.24: Let Me Read This",
+      "published": "2026-09-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f33a04f5-bd37-49f5-a451-3e722d764c5d",
+      "title": "2026.09.23: Ashley's Pumpkin Patch",
+      "published": "2026-09-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e8423460-62c3-45c2-be19-582e118ce2cf",
+      "title": "2026.09.22: Bear Mass Index",
+      "published": "2026-09-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dff429ef-5513-4f93-bf3e-0dd3cb3a9909",
+      "title": "2026.09.21: Software Landing",
+      "published": "2026-09-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9580f7f2-1b36-405e-ad86-52791508c615",
+      "title": "2026.09.18: Opening Acts",
+      "published": "2026-09-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "00b17403-4006-4181-ae1e-fdba6171a9a3",
+      "title": "2026.09.17: Grow Up, Cartologists",
+      "published": "2026-09-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fed17ce8-8b8f-43ca-8f54-9a0a66183b1f",
+      "title": "2026.09.16: What About Second Invention?",
+      "published": "2026-09-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ea2debc3-f971-46cb-a21e-984a88a94f0e",
+      "title": "2026.09.15: Share Doxxing",
+      "published": "2026-09-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2ddfa97e-2eae-4091-abe9-c1bf9fffec19",
+      "title": "2026.09.14: Life As A Paperclip",
+      "published": "2026-09-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cf24f061-235f-4f0d-b71a-a75cc5ab784f",
+      "title": "2026.09.11: Dub Stop",
+      "published": "2026-09-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "692107f9-9f93-4b88-ba53-b7531a06a36d",
+      "title": "2026.09.10: More Is Less",
+      "published": "2026-09-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c222ebee-e250-4d02-a8f0-dc2efbd7afde",
+      "title": "2026.09.09: Lose By Winning",
+      "published": "2026-09-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6a07fee6-2f9f-486b-b130-1d7b331895df",
+      "title": "2026.09.08: Seamless Transitions",
+      "published": "2026-09-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ec6e15c5-b001-4f41-a506-3d91cadc79dd",
+      "title": "2026.09.07: Labor Dazed",
+      "published": "2026-09-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ee00c5b7-3274-4722-a9e2-c5323cf87df4",
+      "title": "2026.09.04: M Bison, Known Communist",
+      "published": "2026-09-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2bd4bd9c-91ee-459f-a395-c2bcfae4a8b0",
+      "title": "2026.09.03: The Age of Unreason",
+      "published": "2026-09-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b93d0a48-2259-42a3-97d9-9d95104c28db",
+      "title": "2026.09.02: Gamer Food",
+      "published": "2026-09-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3b50ff7d-7575-4169-94a0-de960a2641ed",
+      "title": "2026.09.01: Halo Doesn't Afraid of Anything",
+      "published": "2026-09-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d5544ad0-d6cb-4af8-ab72-1c92a09911c6",
+      "title": "2026.08.31: Fortnite Goes Smutty",
+      "published": "2026-08-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ab6b40c1-6428-4613-9127-237ab62847f2",
+      "title": "[EXTRA] Jeff Hays Interview",
+      "published": "2026-08-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d9bb8f8e-302c-47be-b2ab-acb9c8715d9a",
+      "title": "2026.08.28: Alpha Toddler",
+      "published": "2026-08-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ac793b88-8941-4aee-aeac-ddf03afe382c",
+      "title": "2026.08.27: Self Reflexive Troubleshooting",
+      "published": "2026-08-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "eda71d11-c403-4a44-ba10-2b2e3590f8b6",
+      "title": "2026.08.26: Now With Protein",
+      "published": "2026-08-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "95b608ec-b9db-443b-a4df-6c73b791e519",
+      "title": "2026.08.25: The MSPTS",
+      "published": "2026-08-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1adbc707-3b90-4b58-a7ad-01e142d7227e",
+      "title": "2026.08.24: GI Joe'd When I Should Have Scoobied",
+      "published": "2026-08-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e8eab26d-b07e-42b9-a3db-061626f574dc",
+      "title": "2026.08.21: Mush Identification",
+      "published": "2026-08-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a7b4e573-1a74-4515-933d-d7dd9b78c445",
+      "title": "2026.08.20: We Have Folding At Home",
+      "published": "2026-08-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c1f6f9c3-c25f-436a-8e2b-1361749f4b56",
+      "title": "2026.08.19: Boneless Furniture",
+      "published": "2026-08-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "52e6fdc0-5053-42c0-ac70-1259daf2d650",
+      "title": "2026.08.18: Personal Blast Radius",
+      "published": "2026-08-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "15e3ef22-74e6-44e3-9b40-082e5726ea49",
+      "title": "2026.08.17: Omega Level Everything",
+      "published": "2026-08-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b4aaa847-02a2-468e-bf9c-02bc3599fb66",
+      "title": "2026.08.14: How Fast Train Go",
+      "published": "2026-08-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3575c346-ba0e-4e66-a0e9-4208f20d465b",
+      "title": "2026.08.13: Range Anxiety Creeps Inside Of Me",
+      "published": "2026-08-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "968e6f7d-b367-4b2a-8c4b-3ac251c6f673",
+      "title": "2026.08.12: Let's See Some ID",
+      "published": "2026-08-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e6cfaac0-579e-4e8f-a37f-ba054720f130",
+      "title": "2026.08.11: Air Traffic Console",
+      "published": "2026-08-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4f899847-8773-4d40-bd3f-84fcf6c6b61e",
+      "title": "2026.08.10: Robe And Wizard Hat",
+      "published": "2026-08-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "940d9916-ff65-4ea3-ba6e-90fcff1f862c",
+      "title": "2026.08.07: People Like Swings",
+      "published": "2026-08-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d4521381-4268-4cdc-aecb-71969439f088",
+      "title": "2026.08.06: Slop With Friends",
+      "published": "2026-08-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f8123df1-c7dd-4ec5-a6a2-a259c9773440",
+      "title": "2026.08.05: Male Prep",
+      "published": "2026-08-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f81d0713-7c82-4f8f-befa-872b3614d96e",
+      "title": "2026.08.04: Nihilism's Cute Era",
+      "published": "2026-08-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7a602c31-1b97-4068-b2e6-2fd5d878fd64",
+      "title": "2026.08.03: Power Couplings",
+      "published": "2026-08-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f07676bb-62ca-4705-931c-1281d56f46e1",
+      "title": "2026.07.31: Cowju",
+      "published": "2026-07-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "bb8fe6d5-dcf6-4163-8441-f2bde97c39d3",
+      "title": "2026.07.30: Perfect Beef",
+      "published": "2026-07-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2bb71a79-c9ee-4288-9734-84da67b45cee",
+      "title": "2026.07.29: The Scale Of Self",
+      "published": "2026-07-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ae6610d5-3d77-441c-9e16-5f82bae7d6ff",
+      "title": "2026.07.28: Hoop & Look",
+      "published": "2026-07-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e5166be7-68cb-47e4-9383-93023f13e9cd",
+      "title": "2026.07.27: The One With The Whataburger Cup",
+      "published": "2026-07-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f9ed4a64-69a2-4295-a01e-2511a8a09462",
+      "title": "2026.07.24: Somebody Got Caught",
+      "published": "2026-07-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8503ba19-a440-4a47-8ba2-d0f1db77f651",
+      "title": "2026.07.23: Aspect Ratioed",
+      "published": "2026-07-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "48a5e3cf-198c-4751-96f8-618a998d0533",
+      "title": "2026.07.22: Good Morning From Heck",
+      "published": "2026-07-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1acb306d-fa16-4cf0-a763-8bc31dc3bf5c",
+      "title": "2026.07.21: Who Took The Games Out Of Gamestop?",
+      "published": "2026-07-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e0e64eb3-f615-4029-9e80-7352b18c4295",
+      "title": "2026.07.20: Stunt Troubles",
+      "published": "2026-07-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "45c8b3f6-6f48-416c-ae61-849959ce726c",
+      "title": "2026.07.17: Deer Dearth Done",
+      "published": "2026-07-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3981a82a-79af-4821-a6d9-f8ff610028c8",
+      "title": "2026.07.16: Couple of Industry Plants",
+      "published": "2026-07-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5d68bb50-6b40-4c59-9649-f1516fb7538e",
+      "title": "2026.07.15: Clean Sheets",
+      "published": "2026-07-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f5327e15-1c5e-4411-abb5-5d09f9e7addd",
+      "title": "2026.07.14: Football Is Job",
+      "published": "2026-07-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ee2b8fe5-4bf6-4900-9221-d72632e4fac3",
+      "title": "2026.07.13: How Many Icelands",
+      "published": "2026-07-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "994ffb79-4f5a-44c1-a104-dc3fc0b83cae",
+      "title": "2026.07.10: Free Money",
+      "published": "2026-07-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2a7b08c1-96f9-4e8b-b408-367b357ff7bf",
+      "title": "2026.07.09: Single Serving",
+      "published": "2026-07-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "278cf545-65a2-480d-9b82-6f6b7bb37028",
+      "title": "2026.07.08: On To Eight",
+      "published": "2026-07-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1b0f02f0-bfcd-47e6-88a3-4f9b2cc0b436",
+      "title": "2026.07.07: Our Robot Journey",
+      "published": "2026-07-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3a031b17-9965-41fa-94aa-f9aeb837b7c0",
+      "title": "2026.07.06: Last Minute Deals",
+      "published": "2026-07-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fd17e4c0-101f-4bd3-bea9-03c99857ae6c",
+      "title": "2026.07.03: Life In The Coma Dream",
+      "published": "2026-07-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4f2c3e47-e749-4ca0-86c2-170cf140f140",
+      "title": "2026.07.02: Let's All Go To The Bar",
+      "published": "2026-07-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c5c35ae5-d869-46e4-9bd8-f0ea84bcfdbb",
+      "title": "2026.07.01: Lamborghini Mules",
+      "published": "2026-07-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b4bb7910-0180-4ebc-9f6d-6e8d82670b05",
+      "title": "2026.06.30: Super Vision",
+      "published": "2026-06-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fcad61d1-3a0e-4c18-847d-b278748e32e6",
+      "title": "2026.06.29: Long Term Licensed",
+      "published": "2026-06-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "16a332bc-f9b9-4774-b08f-83850dcfc18b",
+      "title": "2026.06.26: Soccer Is Pretty Good",
+      "published": "2026-06-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "817c6471-6478-4673-bcc1-ac4ddc699f65",
+      "title": "2026.06.25: Soccer Is An Awful Sport",
+      "published": "2026-06-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8f05202d-0dbd-48a2-96ad-88030c5ef18d",
+      "title": "2026.06.24: Egg Baby",
+      "published": "2026-06-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "bc8dd45d-4585-49f6-b844-ada4f43009ee",
+      "title": "2026.06.23: Pre-Hoarder",
+      "published": "2026-06-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e3aa6f87-88f5-4ca7-a267-97883163e954",
+      "title": "2026.06.22: We Are Go For Pokemon",
+      "published": "2026-06-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6cc46cd3-4d49-494c-abb5-205aa5c84ce5",
+      "title": "2026.06.19: Rooting For A Tie",
+      "published": "2026-06-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8988a473-a670-4af6-8684-4b28ebb975ab",
+      "title": "2026.06.18: Dry Run",
+      "published": "2026-06-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "19a64889-6969-4483-a04b-d50e100878a8",
+      "title": "2026.06.17: LASOed",
+      "published": "2026-06-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "070fa13d-c463-406b-8cde-24eb6929bdbb",
+      "title": "2026.06.16: Polyavarice",
+      "published": "2026-06-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b5febdd3-a92b-41ff-8776-9b96b791a461",
+      "title": "2026.06.15: The C Stands For sCotland",
+      "published": "2026-06-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0cc8ff5a-4cb2-4ae8-8e02-728bea7a6fbc",
+      "title": "2026.06.12: The Protein Wars",
+      "published": "2026-06-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0ed89a01-a1ef-466a-91a4-a8ab890e481f",
+      "title": "2026.06.11: Feral Child Lunch",
+      "published": "2026-06-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1869d0c5-529e-402b-a25a-b90ae5f5bc1a",
+      "title": "2026.06.10: The Engine Is Life",
+      "published": "2026-06-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2e9003e9-13a6-442a-9cb0-96a676c98c36",
+      "title": "2026.06.09: That Clear Aesthetic",
+      "published": "2026-06-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "eb77c91c-7e2c-45d6-ba7a-63577e85a2d4",
+      "title": "2026.06.08: Star Warts",
+      "published": "2026-06-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "51033486-04d4-4f17-9d6a-ab2411836050",
+      "title": "2026.06.05: Just Too Much",
+      "published": "2026-06-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e9333823-292b-4eae-a3e1-84537e16a65a",
+      "title": "2026.06.04: Ashley Burns, Swordsell",
+      "published": "2026-06-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cfdd57d0-5dab-4f91-9579-28e6ea7cf4de",
+      "title": "2026.06.03: Singled Out",
+      "published": "2026-06-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7a3147c3-9249-4510-aa27-73dce91bc272",
+      "title": "2026.06.02: Now Just The Worse Case Scenario",
+      "published": "2026-06-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "08b506c5-d486-4296-86c1-14e6c246aec8",
+      "title": "2026.06.01: Killing At The Box Office",
+      "published": "2026-06-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "522b4501-47dc-47b8-ba5f-18043af8de4c",
+      "title": "2026.05.29: The Good Kind of Vampire",
+      "published": "2026-05-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "56df3f46-95f5-4ec1-97c6-012f7fe67f80",
+      "title": "2026.05.28: Excel Senior",
+      "published": "2026-05-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d151cfac-cb5e-4136-9139-154c76086101",
+      "title": "2026.05.27: Bottoms Up And The Devil Laughs",
+      "published": "2026-05-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "16c58f45-0123-4b51-b538-e35fac9bde69",
+      "title": "2026.05.26: Daylight Saved",
+      "published": "2026-05-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4c71d011-ffe7-4e51-8a90-44a39fe2e542",
+      "title": "2026.05.25: Enhanced Podcasting",
+      "published": "2026-05-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ec03d00c-9b6a-453f-b138-aaad981048e1",
+      "title": "2026.05.22: Tripling Down",
+      "published": "2026-05-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2717c035-1130-43ee-b866-8637a3f53d29",
+      "title": "2026.05.21: Barnes & Noble & Dalton & Claude",
+      "published": "2026-05-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "54d69acb-f0f7-4863-ad5a-2ef3c1017bc2",
+      "title": "2026.05.20: The Predictability Paradox",
+      "published": "2026-05-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "177912e3-7507-45da-9a34-2cbb136d6e3f",
+      "title": "2026.05.19: Influencer Fatigue",
+      "published": "2026-05-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3fc8a4f4-3047-447d-97d5-64fe575845a6",
+      "title": "2026.05.18: Deal Gets Worse All The Time",
+      "published": "2026-05-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "de7234d6-f534-4f3d-aaa3-6e55355cf018",
+      "title": "2026.05.15: Hadoukened When I Should Have Shoryukened",
+      "published": "2026-05-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7fe62de1-dba3-4b6f-9077-5cd0050e080d",
+      "title": "2026.05.14: SATs ACTs & GPAs",
+      "published": "2026-05-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7edcd207-c494-4dc3-bd6a-42631f52786e",
+      "title": "2026.05.13: An Independent Fort Worth",
+      "published": "2026-05-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e20a6c61-d497-4657-9601-cbda2ac85dc2",
+      "title": "2026.05.12: Irish Maligned",
+      "published": "2026-05-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d48ff4f6-92d2-42d3-8798-7860692e06b5",
+      "title": "2026.05.11: Never Say Goodbye bye bye",
+      "published": "2026-05-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fc7d3d53-2d18-4979-901b-d07216e9ebb0",
+      "title": "2026.05.08: Inspiring No Names",
+      "published": "2026-05-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d4f3a575-fd4c-46c4-8e7c-6e766a272b89",
+      "title": "2026.05.07: German Guy Gets It Done",
+      "published": "2026-05-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4f7851a2-7ac9-40ee-82f3-3caa81b64bb7",
+      "title": "2026.05.06: Not Financial Advice",
+      "published": "2026-05-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e15d3715-0c37-44c3-a51f-6421bb1011de",
+      "title": "2026.05.05: Pam Ruins Everything",
+      "published": "2026-05-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d886b264-6633-41e5-ac8b-8c70b29f06e7",
+      "title": "2026.05.04: The Free Refills Era",
+      "published": "2026-05-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "06dd4551-e815-4eb7-8e04-a37e2b12cd40",
+      "title": "2026.05.01: For Whom The Barnacle Dongs",
+      "published": "2026-05-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dd1c970c-597a-4952-b325-172bf333248d",
+      "title": "2026.04.30: Leaving No Trace",
+      "published": "2026-04-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4b63982c-64de-4923-8051-8c354c0cc307",
+      "title": "2026.04.29: Splitting Gs",
+      "published": "2026-04-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1fb8eb1e-db72-4d4b-ae7e-9fa58c20dc2a",
+      "title": "2026.04.27: Good Run All Around",
+      "published": "2026-04-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e028bade-ab9b-46f5-bd83-48c1cec774cf",
+      "title": "2026.04.24: Roar Shark Test",
+      "published": "2026-04-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1b15cfcb-4158-41f4-a5ca-9d786f05b15c",
+      "title": "2026.04.23: Reference Nudes",
+      "published": "2026-04-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b2970336-4282-4321-aa3c-279ef7a1aa0d",
+      "title": "2026.04.22: The World Share",
+      "published": "2026-04-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2e5ebea6-744a-4213-9f1c-a670d155fb3f",
+      "title": "2026.04.21: Turtles All The Way Down",
+      "published": "2026-04-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "70156739-f5d7-4f91-9f35-29a6d7a26b18",
+      "title": "2026.04.20: Our Anti-Science Era",
+      "published": "2026-04-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "31ffc971-0af5-44fd-8d95-3b5b935ce45c",
+      "title": "2026.04.17: Always Chasing Life",
+      "published": "2026-04-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2d3d8c10-c51f-4f4e-a2b3-951b4db5ed4e",
+      "title": "2026.04.16: Theater of War",
+      "published": "2026-04-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e8e195de-9127-467a-ba8c-2c7dd41e8193",
+      "title": "2026.04.15: Let's Talk About The Moon",
+      "published": "2026-04-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0b44b5de-8359-4e50-b721-deb64eb5d746",
+      "title": "2026.04.14: Missed Information",
+      "published": "2026-04-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "38e7b5e1-27a5-4004-a90f-12739cdde9d4",
+      "title": "2026.04.13: Found Family Plan",
+      "published": "2026-04-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3a280741-e120-44fa-99ea-c9e28d9530f7",
+      "title": "2026.04.10: All The Free Games",
+      "published": "2026-04-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "28780594-7dca-4e15-946b-1fb72f254c9b",
+      "title": "2026.04.09: Retention Problems",
+      "published": "2026-04-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "654177a5-7151-4590-bd63-5ad5624dbaa0",
+      "title": "2026.04.08: Fidelity Plateau",
+      "published": "2026-04-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f8eab1b8-447b-4480-82f5-430a972301fd",
+      "title": "2026.04.07: Weaponized Peacocking",
+      "published": "2026-04-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b12f1c0d-64f4-4506-aad4-3a683a6f783d",
+      "title": "2026.04.06: 90 Minute Post Credit Scene",
+      "published": "2026-04-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8b0fe8ed-6787-4a84-b290-e645461694e4",
+      "title": "2026.04.03: Public Math",
+      "published": "2026-04-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "35033961-494c-4173-bec7-4ef4e366cc6d",
+      "title": "2026.04.02: Prepper's Amazon Cart",
+      "published": "2026-04-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3ecf5ff9-6c99-4e0c-8ebc-3cde5d0fe273",
+      "title": "2026.04.01: To The Moon",
+      "published": "2026-04-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1bba3295-641f-4c1f-a895-2675251f05ee",
+      "title": "2026.03.31: Stimulus Response",
+      "published": "2026-03-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1938df19-176c-4945-a666-d181a3ba5280",
+      "title": "2026.03.30: Just Too Much",
+      "published": "2026-03-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7c82a2d4-2e46-423f-acc0-e74bdd80b30e",
+      "title": "2026.03.27: The Barber Paradigm",
+      "published": "2026-03-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1e5dcbba-a5f2-443c-b47d-42e81ef8202f",
+      "title": "2026.03.26: That Book Smell",
+      "published": "2026-03-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "64320d76-2792-4c3d-a91c-63ebaeb35d1d",
+      "title": "2026.03.25: Lion In Court",
+      "published": "2026-03-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "85e90cc8-67e4-4c88-a807-3da81df162c9",
+      "title": "2026.03.24: Upright Position",
+      "published": "2026-03-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f21c8b2e-e160-40a1-b051-f4d08f51c58f",
+      "title": "2026.03.23: Juggle Who",
+      "published": "2026-03-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6ca6b871-f8fd-4cd9-ba0e-940947fb5a3c",
+      "title": "2026.03.20: Level Collapse",
+      "published": "2026-03-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "937dd81b-25b9-4226-a50e-ee1345b6df6e",
+      "title": "2026.03.19: Slop All The Way Down",
+      "published": "2026-03-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e93f3f67-e1bf-492d-b4ae-3941de160cca",
+      "title": "2026.03.18: Uncannie Vallie",
+      "published": "2026-03-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "da2adfb5-8569-4ff1-bafc-5d92a198ac98",
+      "title": "2026.03.17: Butter Runnin'",
+      "published": "2026-03-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d913aeab-815d-454e-82df-45510a830826",
+      "title": "2026.03.16 Patrick's Eve",
+      "published": "2026-03-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0b7d70e3-7498-4497-9ad9-15f45a84fccc",
+      "title": "2026.03.13: Of Its Time",
+      "published": "2026-03-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "038023da-00a4-46f6-9fba-f0e91189e99a",
+      "title": "2026.03.12: Labubu Strays",
+      "published": "2026-03-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c3f9aaf7-3d13-43ac-ad86-70701e653663",
+      "title": "2026.03.11 The Fried Dough Debate",
+      "published": "2026-03-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4403d8ff-ce5d-42a6-b843-56277d1ec2a1",
+      "title": "2026.03.10: Crowns For Horses",
+      "published": "2026-03-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "57518ecd-a987-48f1-9baf-0107d3ec1385",
+      "title": "2026.03.09: Pokisode",
+      "published": "2026-03-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2b39a7da-9f32-4e12-8c02-388f42ad2dbc",
+      "title": "2026.03.06: Inside Names",
+      "published": "2026-03-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e114e3d7-e79e-42db-b8f1-cacf04630308",
+      "title": "2026.03.05: Apocaparalysis",
+      "published": "2026-03-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b22952bc-7a3c-4f55-9d63-5b28f38db3b0",
+      "title": "2026.03.04: Butterfingers",
+      "published": "2026-03-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2a465db4-6154-44b3-82e0-f4033b84b566",
+      "title": "2026.03.03: SpiceCoin",
+      "published": "2026-03-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3094ba47-b019-4f41-a49b-7e1e522324b9",
+      "title": "2026.03.02: Doublespeakin'",
+      "published": "2026-03-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "219fc48a-9aee-4ae9-a060-a2d8e1f77211",
+      "title": "2026.02.27: Gardeners Wanted",
+      "published": "2026-02-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c157bca2-26ae-407f-af47-0b6b2ce2857d",
+      "title": "2026.02.26: Stacking Wins",
+      "published": "2026-02-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cfcb81ee-6481-4bc9-ad76-7b6eee03b01a",
+      "title": "2026.02.25: Shake Ups",
+      "published": "2026-02-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "af875da2-3712-4a17-93d5-c668e86031d4",
+      "title": "2026.02.24: Mom Went Out For Cocaine",
+      "published": "2026-02-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "21d812eb-f732-40fb-90b1-0202330c75d3",
+      "title": "2026.02.23: Consolation Prides",
+      "published": "2026-02-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "04e275c0-aac9-4781-9227-fd4aab2472c3",
+      "title": "2026.02.20: Poketopia",
+      "published": "2026-02-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "997c184b-4e1e-4414-a018-7275149f8d0e",
+      "title": "2026.02.19: Genetic Honeypot",
+      "published": "2026-02-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4ab3c73a-a309-4953-86b1-00281d755c89",
+      "title": "2026.02.18: Not The Luge",
+      "published": "2026-02-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "91c900d5-6127-43b0-9cdb-5b06df90ea59",
+      "title": "2026.02.17: Seeded",
+      "published": "2026-02-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1b8356bf-f922-4719-b778-f54f46ded10a",
+      "title": "2026.02.16: Fingered Hog Lines",
+      "published": "2026-02-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "bbb16394-349c-42ea-9d3d-aa513967bfb9",
+      "title": "2026.02.13: All Valen's Eve",
+      "published": "2026-02-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7e133f78-8e5f-4382-8ef5-ce3cb320688d",
+      "title": "2026.02.12: Drone Adjacent",
+      "published": "2026-02-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0a82c9df-c95f-4bcb-9774-4dd314b148d0",
+      "title": "2026.02.11: Discordant",
+      "published": "2026-02-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3d82c80e-5466-4b55-b60e-b7112637e33e",
+      "title": "2026.02.10: Savoring Anticipation",
+      "published": "2026-02-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "32e3ff07-6890-438d-97fa-ec3a91d52500",
+      "title": "2026.02.09: Bowling For Dollars",
+      "published": "2026-02-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5bcb3e33-0e80-4fa8-8f9b-2b89570075d8",
+      "title": "2026.02.06: Standardized Crotches",
+      "published": "2026-02-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3dc057a7-b053-4bb9-be0a-84899982a5a3",
+      "title": "2026.02.05: Rumored By AMD",
+      "published": "2026-02-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "09e3432d-5eb7-40ca-8226-995cf5890e20",
+      "title": "2026.02.04: Disney Adulting",
+      "published": "2026-02-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fec2c0d5-1b4f-46c9-82a8-33bd938e108b",
+      "title": "2026.02.03: Double By Halving",
+      "published": "2026-02-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "29c5c405-c3f8-4283-8093-270d73992282",
+      "title": "2026.02.02: Gold, Silver & Iron",
+      "published": "2026-02-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7f707005-9ca2-42f5-a1fe-fc229543e1d8",
+      "title": "2026.01.29: Boomer Roleplay",
+      "published": "2026-01-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "73f5f456-2bc8-48db-bc28-c32a34a4265f",
+      "title": "2026.01.28: Applicable Generally",
+      "published": "2026-01-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9c00c991-1652-4e8f-a5a5-89a6ac0703a2",
+      "title": "2026.01.27: Stealth Drop",
+      "published": "2026-01-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "67800d25-2561-4729-9780-f01028466a28",
+      "title": "2026.01.26: The Prequel Problem",
+      "published": "2026-01-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "09b00790-b6f1-40f8-935f-9174fc382ff1",
+      "title": "2026.01.23: You Know What You Did",
+      "published": "2026-01-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "441e7500-3127-4c07-8762-1a136d564a48",
+      "title": "2026.01.22: The Terrible Secret of Space",
+      "published": "2026-01-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "85205a10-1a15-45db-a36a-1296063ba1be",
+      "title": "2026.01.21: Not Wrong Just Early",
+      "published": "2026-01-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4aeb8d6e-37dd-4299-9fe0-e5301b29656b",
+      "title": "2026.01.20: What Is A Hoosier",
+      "published": "2026-01-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fa7cd322-fd0f-4b2f-ba12-3f97a59b92ca",
+      "title": "2026.01.19: Slow News Year",
+      "published": "2026-01-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "859b0504-955c-4afd-a162-1660aebd3421",
+      "title": "2026.01.16: Nothing But Lies",
+      "published": "2026-01-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3eaa7286-202d-4953-b6ec-e06bbe4d4370",
+      "title": "2026.01.15: Xray Spectators",
+      "published": "2026-01-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "783d3b84-ebc9-4b6f-8cd1-acd410ed9a7b",
+      "title": "2026.01.14: Bif Bam Powell",
+      "published": "2026-01-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "efa339f0-b64c-4e22-9699-27fc7c151fd1",
+      "title": "2026.01.13: A Wealth Of Monkeys",
+      "published": "2026-01-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a90f68a9-2582-4158-a067-7f325eb33bcc",
+      "title": "2026.01.12: Honor To Not Be Nominated",
+      "published": "2026-01-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e696b7d9-7148-4971-80d7-f3f879a313a5",
+      "title": "2026.01.09: Agitatored",
+      "published": "2026-01-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "37aef86c-0271-47f3-b549-8e5f252dc914",
+      "title": "2026.01.08: Pause",
+      "published": "2026-01-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2efcd933-cd4d-446d-ae46-f37d9e2040b7",
+      "title": "2026.01.07: Two Ingredient Podcast",
+      "published": "2026-01-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9c2507ad-dbba-4836-baa6-1def4c17fcd8",
+      "title": "2026.01.06: Helicopterable",
+      "published": "2026-01-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2818d368-89e3-4546-9e03-721e7ee26395",
+      "title": "2026.01.05: Starting Line",
+      "published": "2026-01-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8c1613fc-b84b-40c9-b854-ce4b47b48ba3",
+      "title": "2026.01.02: Have We Met?",
+      "published": "2026-01-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f4c5188a-5005-4e6f-bbce-345d9b468ca4",
+      "title": "2026.01.01: It's About Old Friends",
+      "published": "2026-01-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c1ce4da8-23b9-4ef2-bbfc-edf518a4d1a1",
+      "title": "2025.12.31: The Last Hurrah",
+      "published": "2025-12-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cf56ac6f-18a6-4b4c-8d7c-dddca9203cd8",
+      "title": "2025.12.30: Penultimation",
+      "published": "2025-12-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "882706f4-fb88-4d81-94f2-dd5fbe8da152",
+      "title": "2025.12.29: Tap To Play",
+      "published": "2025-12-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d333537d-996b-418f-80c0-31b07933d4d4",
+      "title": "2025.12.26: Gift Entropy",
+      "published": "2025-12-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7c276d07-c45f-4c97-a503-6749a5d4ae6b",
+      "title": "2025.12.25: Merry Chrysler",
+      "published": "2025-12-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6e7fed58-30d6-469a-8d89-67c4d77d3157",
+      "title": "2025.12.24: Carry On Rug",
+      "published": "2025-12-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "db0238c6-d107-4a2b-941f-608ddfc99676",
+      "title": "2025.12.23 Last American Virgin Pennies",
+      "published": "2025-12-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d87577c3-1e17-41eb-9ce7-6d58206b7655",
+      "title": "2025.12.22: Blast Off",
+      "published": "2025-12-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a2063d9c-6a81-4e44-95ca-e98bc07c2e28",
+      "title": "2025.12.19: Made In China",
+      "published": "2025-12-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6e57c34a-74df-40e0-8ef7-3e7ba11e2ceb",
+      "title": "2025.12.18: Waiting To Get Physical",
+      "published": "2025-12-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e78c7748-d95d-48e2-89ab-9aeeed40e579",
+      "title": "2025.12.17: The President Is A Loser",
+      "published": "2025-12-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2fcfce8e-adf7-4af9-826c-0562b9abd613",
+      "title": "2025.12.16: How Quick Is Quicksand",
+      "published": "2025-12-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "182b30ac-ecbc-4ee7-97d1-48f549f8a655",
+      "title": "2025.12.15: Reality Check",
+      "published": "2025-12-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ac326d04-ec91-4450-9753-0baffb203343",
+      "title": "2025.12.12: Anybody But Me",
+      "published": "2025-12-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7aa86c27-683b-47ac-be8a-b460408824f1",
+      "title": "2025.12.11: You're Beautiful",
+      "published": "2025-12-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5b1a022e-7528-4339-9cba-c8ffcb2361d9",
+      "title": "2025.12.10 Double Digit Dog Days",
+      "published": "2025-12-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a3d09e10-f00b-40f3-b306-fada3f22568b",
+      "title": "2025.12.09: The Devils You Know",
+      "published": "2025-12-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d71279f0-bb2b-4fd7-84d9-61026aa5271f",
+      "title": "2025.12.08: Church For Sale",
+      "published": "2025-12-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "58d6e8a3-294b-4968-abee-984202335a29",
+      "title": "2025.12.05: Getting Some Data Back",
+      "published": "2025-12-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "43dbec90-a1e7-44fa-bb4e-fc3607c34ffe",
+      "title": "2025.12.04: Serial Storyline",
+      "published": "2025-12-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "03d7aec3-d5f7-4e19-936e-a7daf76289b3",
+      "title": "2025.12.03: Not Doing The Voice Anymore",
+      "published": "2025-12-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "76ebd5e5-9d29-47a7-a84b-05ad724f052f",
+      "title": "2025.12.02: These Dogs Are Raw",
+      "published": "2025-12-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5d4f5d8d-1989-4a61-b2b9-6ebeb82b05e4",
+      "title": "2025.12.01: Mature Behavior",
+      "published": "2025-12-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "472fa00f-1656-4d85-a238-5b92876192eb",
+      "title": "2025.11.28: Holiday Lessons",
+      "published": "2025-11-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1c37ade4-bc0c-40a2-8f72-0eb078daeab3",
+      "title": "2025.11.27: Unthanksgiving",
+      "published": "2025-11-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b7bb1b2c-009c-44ca-9845-467623dca7c5",
+      "title": "2025.11.26: The Gooner Ending",
+      "published": "2025-11-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0829f929-a44d-4372-aab1-cbf7eb3cb91f",
+      "title": "2025.11.25: Chomp On A Cow",
+      "published": "2025-11-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6d8a8dde-c09b-4184-bf66-601c65f28f53",
+      "title": "2025.11.24: The Burden of Originality",
+      "published": "2025-11-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fca1c7cf-8e57-4918-84a3-c202dbbf22ca",
+      "title": "2025.11.21: Pocket Joey",
+      "published": "2025-11-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "38c3d89d-cd66-452e-8073-8616eb0ddb55",
+      "title": "2025.11.20: The End Of The Start Of The Conclusion",
+      "published": "2025-11-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8d9d6ad1-c3b4-4e92-b05a-7c6c7f9ee518",
+      "title": "2025.11.19: The Backlog Of The Year Awards",
+      "published": "2025-11-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2b32efce-4851-4610-8c05-7cf15a7110cb",
+      "title": "2025.11.18: Lego Blockchain",
+      "published": "2025-11-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f908c1fc-9f2f-470c-bc2d-f19d672497cc",
+      "title": "2025.11.17: The HUCTOFCHVSOTTEAHUBOW Award",
+      "published": "2025-11-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "15ca5442-9d6a-4b58-9ae1-c6a97adcd2fd",
+      "title": "2025.11.14: Funding The AI Arts",
+      "published": "2025-11-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "974a43f9-53c8-4403-9f3d-4031d3d9681c",
+      "title": "2025.11.13: That Shallow End Crouch",
+      "published": "2025-11-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "bdb5e4d5-78e6-404c-9f20-c639d62bd2cf",
+      "title": "2025.11.12: Yes and... Finger",
+      "published": "2025-11-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d7df74f6-b7c8-46e0-a002-212971794475",
+      "title": "2025.11.11: Bananapocalypses",
+      "published": "2025-11-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4146dae0-7b4a-4001-8645-83330eb1ba4a",
+      "title": "2025.11.10: Part One of Thirty-five",
+      "published": "2025-11-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0076f290-6bee-43f5-8bb5-1527c4ef6a87",
+      "title": "2025.11.07: Responsible Cuts",
+      "published": "2025-11-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4e1cd977-803b-4576-a834-f51a3645a2cc",
+      "title": "2025.11.06: Mush Part II",
+      "published": "2025-11-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7c9f6a2f-ed2c-4302-9f34-b6281d50d01e",
+      "title": "2025.11.05: From A Hole In The Ground",
+      "published": "2025-11-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e3f9003b-b103-411d-86f1-62bf7422b3f4",
+      "title": "2025.11.04: Proper Props",
+      "published": "2025-11-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ed8a53b0-047b-4397-8f5a-eac7df5397dd",
+      "title": "2025.11.03: Everything Gets A Date",
+      "published": "2025-11-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c0f89efd-cfe4-425e-82b0-969a6f0b156c",
+      "title": "2025.10.31: No More Days Til Halloween",
+      "published": "2025-10-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4a9405eb-7b7b-448e-a309-64be1ec7cf15",
+      "title": "2025.10.30: Hallow's Eve Eve",
+      "published": "2025-10-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "48974bd1-a47a-4b69-98fd-a44baec52d5b",
+      "title": "2025.10.29: Join The Club",
+      "published": "2025-10-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6cdc35b3-ffed-41a4-8139-fcd9b5ba7c3f",
+      "title": "2025.10.28: Waking Up To Baseball",
+      "published": "2025-10-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7de5efe8-ed8d-415c-83ca-b0c6dedd7353",
+      "title": "2025.10.27: Jonas Bonus",
+      "published": "2025-10-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ad00b842-e87e-4bab-91ee-4411eb0974ad",
+      "title": "2025.10.24: The Puppy Timeline",
+      "published": "2025-10-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4790a73f-4b14-41d0-8184-5db94ed5a462",
+      "title": "2025.10.23: Saving Your Place",
+      "published": "2025-10-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "90aa9547-6193-44ab-9d25-78a0565287d1",
+      "title": "2025.10.22: Locally Sourced Content",
+      "published": "2025-10-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c74fb4c3-5c7c-405c-819d-88755660f28c",
+      "title": "2025.10.21: Hating The Game",
+      "published": "2025-10-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5028ffb2-9d07-4ec2-82c1-26643d3ae822",
+      "title": "2025.10.20: Da Loove",
+      "published": "2025-10-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2fc93740-266b-4068-becc-497fe28029d1",
+      "title": "2025.10.17: Watching On Delay",
+      "published": "2025-10-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b3e8942c-202a-4d32-9c29-80dcf115790b",
+      "title": "2025.10.16: Sleep Cycling",
+      "published": "2025-10-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3fb403dd-e36a-4d10-b1aa-309b28f2f6f7",
+      "title": "2025.10.15: Whether You Should",
+      "published": "2025-10-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "21acee18-f7dd-4373-bf2a-d32db901775c",
+      "title": "2025.10.14: That Auto Aim Life",
+      "published": "2025-10-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6698a6d2-09ea-4b6b-9d2a-38838dad27e0",
+      "title": "2025.10.13: Monday The 13th",
+      "published": "2025-10-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "803bed33-b657-4076-83d8-2df07167186b",
+      "title": "2025.10.10: Dark Web Dept",
+      "published": "2025-10-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a1b37108-15aa-461d-942d-9bda90971f6c",
+      "title": "2025.10.09: Doing It Dry",
+      "published": "2025-10-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8ac22597-ffa0-48e6-ba52-357d23b21d3a",
+      "title": "2025.10.08: The Cool Teacher",
+      "published": "2025-10-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0aba3fc2-47db-442f-8e4d-44326e538786",
+      "title": "2025.10.07: Reading By Color",
+      "published": "2025-10-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "63dbcdb6-87c9-4efc-8c0c-ab76635765e0",
+      "title": "2025.10.06: Take Us Back To 2025",
+      "published": "2025-10-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "61bab2b3-ae0c-4429-b30e-7e71e2c5a9e7",
+      "title": "2025.09.26: The Robot from Star Wars",
+      "published": "2025-09-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3a01d65e-3546-4b71-b05c-36cb1e082724",
+      "title": "2025.09.25: Never Swallow The Worm",
+      "published": "2025-09-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c1902f4f-168b-44a1-b614-98b2d8c2f8b3",
+      "title": "2025.09.24: Daily Worldly News",
+      "published": "2025-09-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d568d6b1-6918-495b-9ffa-c7888aef1de3",
+      "title": "2025.09.23: Enraptured",
+      "published": "2025-09-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "106ea78f-979a-49aa-aae6-d6ec69258b91",
+      "title": "2025.09.22: Burned In Imagery",
+      "published": "2025-09-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f262a114-4567-4136-b24f-af003f657e62",
+      "title": "2025.09.19: Bricked Eyeballs",
+      "published": "2025-09-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3c1d06db-52ac-4be1-b302-17091a39ce5c",
+      "title": "2025.09.18: Served Cold",
+      "published": "2025-09-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "32da4de0-b510-45ba-9a89-edd8dd545def",
+      "title": "2025.09.17: Hitting The Post",
+      "published": "2025-09-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "bfe6c1a9-495c-4be5-972f-112f573e4351",
+      "title": "2025.09.16: The Plight of the Click Farmers",
+      "published": "2025-09-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "82c96613-c52e-4c8c-a32e-fa319c8ea37c",
+      "title": "2025.09.15: Inescapable Cringe",
+      "published": "2025-09-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "82af58e5-6dab-4084-9079-0e8082240fb3",
+      "title": "2025.09.12: Take J2 And Shove It",
+      "published": "2025-09-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "10cd6d7a-9d3f-4dc6-be7a-5bc01dcf7418",
+      "title": "2025.09.11: The Cycle",
+      "published": "2025-09-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d314e5f0-be6e-480a-9372-bac448bfa23b",
+      "title": "2025.09.10: Pimps Learn Mandarin",
+      "published": "2025-09-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2629dbcd-52aa-4a28-9042-882d685c3baf",
+      "title": "2025.09.09: Engineering Our Own Demise",
+      "published": "2025-09-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8d53e1c3-fd09-446e-9f5f-47a9a5b5045e",
+      "title": "2025.09.08: Two Degrees To Boiling",
+      "published": "2025-09-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f839328a-70e1-4dd5-b276-7c3761503b90",
+      "title": "2025.09.05: That Lucas Bump",
+      "published": "2025-09-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7d42659f-0a45-40fa-accc-d8934cd8b64f",
+      "title": "2025.09.04: Insnails",
+      "published": "2025-09-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9540eb2b-9657-4684-8f6a-862fb6b957c0",
+      "title": "2025.09.03: Skye Fault",
+      "published": "2025-09-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dc89b0cc-36df-4456-a1b1-3dcad9da7db1",
+      "title": "2025.09.02: Weird Beard",
+      "published": "2025-09-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "abe2a7a9-9f3e-4dbc-9a20-590624adb0d5",
+      "title": "2025.09.01: Pop Up Blocker",
+      "published": "2025-09-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8fffb8e8-1baf-4e95-84d7-5e139a8700b1",
+      "title": "2025.08.29: Easy A",
+      "published": "2025-08-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0f60f778-d472-413b-a40d-6dd901fd0bfc",
+      "title": "2025.08.28: Long Term To Do",
+      "published": "2025-08-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ad019fed-541a-43de-bba3-eb6ba60ad8c7",
+      "title": "2025.08.27: Those Without Sn",
+      "published": "2025-08-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e096c2fe-4aa7-4f11-ac2f-b52c4cf33834",
+      "title": "2025.08.26: Skinfluencers",
+      "published": "2025-08-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d14719be-b045-41ab-9a1e-3950eab877a1",
+      "title": "2025.08.25: G.L.O.P.",
+      "published": "2025-08-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "37bd4ccf-88d1-4190-9c2a-3ac2a586e3c2",
+      "title": "2025.08.22: Bautista Backup",
+      "published": "2025-08-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dfcb439b-53b5-4e70-88ca-f48169ced201",
+      "title": "2025.08.21: Brain Drain",
+      "published": "2025-08-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "372ca5b6-429c-4d46-ada2-c10abe19ea3e",
+      "title": "2025.08.20: SCOBY Don't",
+      "published": "2025-08-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8ab0762d-67a9-4076-99c4-c064ddf6c760",
+      "title": "2025.08.19: One Big TV Network",
+      "published": "2025-08-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f0f1def7-c5b3-4c84-8306-105bbc1d3088",
+      "title": "2025.08.18: Made For The Stage",
+      "published": "2025-08-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7f6c93f3-35a7-4314-a794-768e04e88bff",
+      "title": "2025.08.15: Switcheroo",
+      "published": "2025-08-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "96e7a89b-d66d-4aee-8d84-aa3a08ee6d7b",
+      "title": "2025.08.14: Metrics Addiction",
+      "published": "2025-08-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cf608e4f-09f5-4341-8ed9-4ad7c4f9f8a3",
+      "title": "2025.08.13: Xenomork & Mindy",
+      "published": "2025-08-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0e8acb3e-f9a9-466c-82f6-53f722cb1c2a",
+      "title": "2025.08.12: Don't Talk Back In Anger",
+      "published": "2025-08-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "68011a95-7de3-46bf-a335-5ae9638031ae",
+      "title": "2025.08.11: Weaponized",
+      "published": "2025-08-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fd041625-ce1c-4630-b6d4-a3c4df25eccc",
+      "title": "2025.08.08: The Long Game",
+      "published": "2025-08-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "85eb3473-61b2-4899-b99d-3efe9648652e",
+      "title": "2025.08.07: All Our Base",
+      "published": "2025-08-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "701d7eaf-415a-4d6a-9088-59cbf122cbe5",
+      "title": "2025.08.06: Consentual Wordplay",
+      "published": "2025-08-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a08ae88e-959a-460e-8320-302d195434de",
+      "title": "2025.08.05: Stashed Cucumbers",
+      "published": "2025-08-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "121c0f45-91e7-4a96-9668-943b70b93190",
+      "title": "2025.08.04: War Of The Worst",
+      "published": "2025-08-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b2ab56c4-1c0d-4ba6-ae31-27e194ef4064",
+      "title": "2025.08.01: Episode Title Reveal",
+      "published": "2025-08-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6246a647-3526-4a97-a70e-0efa786749d2",
+      "title": "2025.07.31: Dong Radar",
+      "published": "2025-07-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "662a0efc-84aa-4d4e-a708-e6393972c0f1",
+      "title": "2025.07.30: Scale Problems",
+      "published": "2025-07-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "38ac0166-b2b7-44d9-b432-dff26dd21b47",
+      "title": "2025.07.29: Women and Age Unverified People First",
+      "published": "2025-07-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "427b43dc-7e90-4908-bd35-ed6fed3ffd69",
+      "title": "2025.07.28: Reedus By Proxy",
+      "published": "2025-07-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a761fa0c-0e08-41bf-befc-7e88af34b63e",
+      "title": "2025.07.25: Chuck E Cheater",
+      "published": "2025-07-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4fb40c41-3082-4aa8-81f1-99bba715631c",
+      "title": "2025.07.24: Elbows Deep",
+      "published": "2025-07-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3514b474-da49-4271-ac88-02c5d7f9f09d",
+      "title": "2025.07.23: Assume Stealing Posture",
+      "published": "2025-07-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5b4863ca-eb66-4c21-b99a-6a7b8fdc7b38",
+      "title": "2025.07.22: Milk Flight",
+      "published": "2025-07-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e3305052-096f-4b2d-8016-fc042a01d6e1",
+      "title": "2025.07.21: Let's See Some ID",
+      "published": "2025-07-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4d5ee6df-2c79-498b-b1b5-fc0420ff12e4",
+      "title": "2025.07.18: Social Killed The Reality Star",
+      "published": "2025-07-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "196038ba-60b6-4028-900e-1e26d3de7a85",
+      "title": "2025.07.17: Planet Shopping",
+      "published": "2025-07-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "83958366-0758-4b50-954b-7f99f6c6a7c5",
+      "title": "2025.07.16: That's MRS. Durnkensnerk To You",
+      "published": "2025-07-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8191e876-892b-4dcd-984c-b6f5209daba6",
+      "title": "2025.07.15: Elmo's Racist Weekend",
+      "published": "2025-07-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "972fc780-0e4f-43fe-b257-66a808be2e0d",
+      "title": "2025.07.14: The Life We Chose",
+      "published": "2025-07-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9cf92fa9-a565-4a2a-98a3-5a2b25beb64f",
+      "title": "2025.07.11: Let's Go Brandon",
+      "published": "2025-07-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f507423e-179d-46e7-a8e7-fef982dd1864",
+      "title": "2025.07.10: Fufu-ing Your Bubu",
+      "published": "2025-07-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c519788d-2bb4-41c7-853b-47296b521879",
+      "title": "2025.07.09: Life As A Barn Cat",
+      "published": "2025-07-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "01458e3e-4757-4220-b724-31f4d92db89b",
+      "title": "2025.07.08: Pas De Poop",
+      "published": "2025-07-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "354b3a97-2f9b-47b8-a208-9928a84d2931",
+      "title": "2025.07.07: First Time Caller",
+      "published": "2025-07-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1be6eb50-d55f-4d24-bc25-ebfb9919c00e",
+      "title": "2025.07.04: The Bad Pickle",
+      "published": "2025-07-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dc5f269e-d1c3-4688-bb2e-39418abf1a91",
+      "title": "2025.07.03: Everything Is Cylons",
+      "published": "2025-07-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "704cc85e-acc9-46aa-8ce6-fa0cea7167de",
+      "title": "2025.07.02: Squid Most Likely To Succeed",
+      "published": "2025-07-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3a732f67-8df8-46dc-9b26-3b953fa378f9",
+      "title": "2025.07.01: Pit Slop",
+      "published": "2025-07-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "614701f9-23ef-424b-9de7-bf25771e75a2",
+      "title": "2025.06.30: Project Prevent Defense",
+      "published": "2025-06-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6bf9c1e6-8e5c-49e7-b935-a9338de24bbe",
+      "title": "2025.06.27: Homemade Souvenir",
+      "published": "2025-06-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b80021e9-7249-4c16-a40d-5c599f5c3ec6",
+      "title": "2025.06.26: Gone Fishing",
+      "published": "2025-06-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c119f844-d430-417c-9784-592be10b9df0",
+      "title": "2025.06.25: Top Gun World",
+      "published": "2025-06-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4441b95f-8e38-4b89-a7e9-ec3b7da8e2ac",
+      "title": "2025.06.24: A Few More Tears",
+      "published": "2025-06-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0b350069-001d-4d10-8e58-18bb06aca731",
+      "title": "2025.06.23: Our Pants Era",
+      "published": "2025-06-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cd39ba5a-5e26-4f56-a076-4fecf6139106",
+      "title": "2025.06.20: Plastic Comfort Food",
+      "published": "2025-06-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "aa6924d6-49d5-40fa-95d9-1ec195d2b5e6",
+      "title": "2025.06.19: Pangolin Supply Chain",
+      "published": "2025-06-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "438f62ab-6dff-4702-8e27-37e94de7ca9b",
+      "title": "2025.06.18: Urban Legend",
+      "published": "2025-06-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "986cbee1-e681-4a58-8dc5-a7cf14740d17",
+      "title": "2025.06.17: CEO In A Box",
+      "published": "2025-06-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9eebcdd7-1e32-486b-babe-d5af6bf6dc3e",
+      "title": "2025.06.16: Beta Mail",
+      "published": "2025-06-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ee48bcd9-8869-47c5-88ae-88052618ce93",
+      "title": "2025.06.13: Pugh Pugh Pugh",
+      "published": "2025-06-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d09e4688-363b-4d1c-a9da-058cb5afc1bb",
+      "title": "2025.06.12: The Damage Has Value",
+      "published": "2025-06-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a03f0057-9fe2-49f0-a6a1-0e77a24aee6c",
+      "title": "2025.06.11: Shame Set To Private",
+      "published": "2025-06-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a3bcfa26-b232-497c-9a9f-81061f68a4aa",
+      "title": "2025.06.10: Sydney Sweetheart Deals",
+      "published": "2025-06-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "66f6ab0c-2536-4994-a987-5d850f810ad5",
+      "title": "2025.06.09: Seven More Things",
+      "published": "2025-06-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ad632789-1c86-48c1-aedd-cafcf6dff240",
+      "title": "2025.06.06: Jumping Ship",
+      "published": "2025-06-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4426fbd1-0475-4d0a-93e0-754a1d9758b2",
+      "title": "2025.06.05: Switch Therapy",
+      "published": "2025-06-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ac8e81ee-b96c-45dc-b74b-6ab6f7723856",
+      "title": "2025.06.04: Doctor Whom",
+      "published": "2025-06-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b2aea6a6-cef4-4381-8ca3-8072158de301",
+      "title": "2025.06.03: 700 Engineers In A Trenchcoat",
+      "published": "2025-06-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8e7b5764-8712-4ea0-adb0-963a7ba130cd",
+      "title": "2025.06.02: All Bikes, No Helmet",
+      "published": "2025-06-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9b253e5a-3ffc-4816-9e98-9ef9f3a1b80c",
+      "title": "2025.05.30: Dutchland",
+      "published": "2025-05-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "43405726-1b85-46ec-9b40-e915a25d24da",
+      "title": "2025.05.29: Redoing All The Bugs",
+      "published": "2025-05-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c69015a2-e175-45be-8b58-af79b592b560",
+      "title": "2025.05.28: Actuarial Body Shaming",
+      "published": "2025-05-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "74aa3086-8b02-4510-bd12-666c00d42f60",
+      "title": "2025.05.27: The One With All The Copyright Claims",
+      "published": "2025-05-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a601d163-12c6-455b-b2cb-8f263ceca6da",
+      "title": "2025.05.26: Live Action Adaptation",
+      "published": "2025-05-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d8bc7815-ec41-4c36-be99-e07f1051dfde",
+      "title": "2025.05.23: Little Rules",
+      "published": "2025-05-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b9912acc-e90e-4e95-9879-51b6dda77de4",
+      "title": "2025.05.22: Life In The Uncanny Valley",
+      "published": "2025-05-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7a81cdae-546e-48d2-9f2a-58667161ae55",
+      "title": "2025.05.21: NSFW Tush Pushin",
+      "published": "2025-05-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2cd1b325-b5e8-4c5a-b487-ff4b39beb159",
+      "title": "2025.05.20: You Are Here",
+      "published": "2025-05-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5af7908a-74cc-464e-b290-0e53cb3bf8fe",
+      "title": "2025.05.19: Parody Account Ability",
+      "published": "2025-05-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0904ad50-b89b-423b-8319-d9991d2c1b51",
+      "title": "2025.05.16: Avril Lavigne Theory",
+      "published": "2025-05-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a7f26074-f5ef-46ed-bb92-dd20d9d14613",
+      "title": "2025.05.15: Maxed Out",
+      "published": "2025-05-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ff09bc55-5f49-4748-92d4-95d71d8bb18f",
+      "title": "2025.05.14: Good To Be Bad",
+      "published": "2025-05-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c8e91d53-4940-4862-8400-7b76b0dd01df",
+      "title": "2025.05.13 Voluminous Volume",
+      "published": "2025-05-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4cbbffc1-da2a-4693-a60d-16a19993c1e5",
+      "title": "2025.05.12: Real World Examples",
+      "published": "2025-05-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5708c2fd-c77c-4b24-9bcd-18146383f8bb",
+      "title": "2025.05.09: Forgive Me Father, I Have Sinead",
+      "published": "2025-05-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "28bf0685-174e-4802-8061-260bb9ce26b5",
+      "title": "2025.05.08: GTA VI",
+      "published": "2025-05-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dd349618-317d-4337-bc33-857fda1bd121",
+      "title": "2025.05.07: Calvin & Hobbes & Shaw",
+      "published": "2025-05-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9997d654-06ac-4117-b94f-253a7783d47b",
+      "title": "2025.05.06: Podcast Title*",
+      "published": "2025-05-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "215f34d1-9533-4e4a-85c8-37bc25a0d962",
+      "title": "2025.05.05: Secretariat's Come Back",
+      "published": "2025-05-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0f1a9fce-6dd5-4432-9638-2590139f8f77",
+      "title": "BONUS 2025.05.02: Robert Rodriguez",
+      "published": "2025-05-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8091540d-d872-490f-9f26-796c1f3b2478",
+      "title": "2025.05.02: Very Very Frightening",
+      "published": "2025-05-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c63ab214-b9b6-4db2-a860-ec5e4f01513c",
+      "title": "2025.05.01: Enough Dimes",
+      "published": "2025-05-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3236d26b-ff56-4609-aa0f-220174ac92ed",
+      "title": "2025.04.30: Blaming Lag",
+      "published": "2025-04-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "038573b6-7ad7-42ab-9be7-c12eefa6bc50",
+      "title": "2025.04.29: Digging Deep",
+      "published": "2025-04-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1e7af73c-ed8e-41b7-878a-a81e4bbddb9e",
+      "title": "2025.04.28: Now Pronouncing",
+      "published": "2025-04-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "baef49f6-1e68-4bdc-ae79-684e74a67f42",
+      "title": "2025.04.25: Steve Jacksons All The Way Down",
+      "published": "2025-04-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dd191ccf-5a75-4b8e-8608-99792566332d",
+      "title": "2025.04.24: Physical Backup",
+      "published": "2025-04-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d5a2a5b5-473c-4ef8-afa8-54928365612d",
+      "title": "2025.04.23: Chaotic Neutral Horse Girls",
+      "published": "2025-04-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c01da290-a8bb-426d-9665-f10ee3a885c9",
+      "title": "2025.04.22: Tech Taste Test",
+      "published": "2025-04-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "00a7e01f-246a-42ce-8dc5-2bd660fcdd2f",
+      "title": "2025.04.21: Shush Shush Stab",
+      "published": "2025-04-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cf3e8eea-837d-4982-a7f7-ae9ef0283948",
+      "title": "2025.04.18: Pretty Pretty Pretty Good Friday",
+      "published": "2025-04-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e0596127-40ae-41c3-92e8-5f362104efb4",
+      "title": "2025.04.17: One Minute At A Time",
+      "published": "2025-04-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4aabaeb8-0ce7-4a12-964b-a0b9434a1836",
+      "title": "2025.04.16: Kids Eat Batteries",
+      "published": "2025-04-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "bf38cdca-fb90-476d-9e8e-0e6b97b4e11e",
+      "title": "2025.04.15: Waymo Than You Realize",
+      "published": "2025-04-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b6689357-9e53-424e-9523-c998b122683a",
+      "title": "2025.04.14: Turns Out There Were Some More Of Us",
+      "published": "2025-04-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0a3e321f-e03c-4e7f-a123-bc6dce64a7a6",
+      "title": "2025.04.11: CHUD Money",
+      "published": "2025-04-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ce861238-ec09-4f40-b28f-02e7c2c08e50",
+      "title": "2025.04.10: Edgar Suit",
+      "published": "2025-04-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4c1afecd-f191-44df-b9cc-f71a98e88287",
+      "title": "2025.04.09: Sweet Tea",
+      "published": "2025-04-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "bffc4810-a41c-4ddc-a366-fb09593b9a7a",
+      "title": "2025.04.08: The Second To Last Of Us",
+      "published": "2025-04-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8a547766-0680-4a20-a6c4-d305c6245f6c",
+      "title": "2025.04.07: Brace Positions",
+      "published": "2025-04-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d5923685-0d43-4528-b0fa-8eead91ddec8",
+      "title": "2025.04.04: Five Minute Reunion",
+      "published": "2025-04-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0260fa8d-cde2-4666-95a3-b1c3230eaf8d",
+      "title": "2025.04.03: Turnip Tariff",
+      "published": "2025-04-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c4047cf0-b9a6-45df-a9f7-e6bcf16dd6ca",
+      "title": "2025.04.02: Four Of Hearts",
+      "published": "2025-04-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "65f42553-0c93-46ad-a69c-641789d1287f",
+      "title": "2024.04.01: High Rules",
+      "published": "2025-04-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1c702111-87b0-40e8-a870-c4ee3a5a245e",
+      "title": "2025.03.31: Compatibility Issues",
+      "published": "2025-03-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "059dfe88-ad5c-48f4-9d0e-d6a118da357d",
+      "title": "2025.03.28: In Defense Of The Swat Sticker",
+      "published": "2025-03-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b1784d21-a429-44b0-89f9-48a213955bc7",
+      "title": "2025.03.27: Time To Burger",
+      "published": "2025-03-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "429d46b6-059b-4c1a-aeb1-5edf31c9fc14",
+      "title": "2025.03.26: Mixed Tapes",
+      "published": "2025-03-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "14bec82b-0853-4df0-9ea1-257499857928",
+      "title": "2025.03.25: Reputation Destroyer",
+      "published": "2025-03-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c4372546-beb2-4683-b23b-46026120823e",
+      "title": "2025.03.24: Snow Why",
+      "published": "2025-03-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2c21881d-84a1-43ca-bd9a-b388c7b3babe",
+      "title": "2025.03.21: The Brusque Bus",
+      "published": "2025-03-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3461a9a9-6e55-4f37-89e5-32f5a733b46f",
+      "title": "2025.03.20: The Middle Seat",
+      "published": "2025-03-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3e3213fd-c847-4655-8e2a-3c35f427fb9e",
+      "title": "2025.03.19: Raw Dogging The Cell Network",
+      "published": "2025-03-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ec624841-3391-42e9-a593-03ed1ae4d64f",
+      "title": "2025.03.18: Coming Home",
+      "published": "2025-03-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "153485dc-3ba8-4f02-85de-c6aef4a3eace",
+      "title": "2025.03.17: Tech Crab Bucket",
+      "published": "2025-03-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f35e360c-bad0-4ae5-b884-840f17f18fc9",
+      "title": "2025.03.14: Goats All The Way Down",
+      "published": "2025-03-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "a81a04fe-6fd3-48d8-9e9c-0b0924adc6b7",
+      "title": "2025.03.13: Smooth, Beautiful Feet",
+      "published": "2025-03-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "def6a007-db67-403c-8d16-fa86342c948f",
+      "title": "2025.03.12: Survivorship Bias",
+      "published": "2025-03-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cc58603c-3895-4720-8fab-795c13ebd48b",
+      "title": "2025.03.11: Crying At The Party",
+      "published": "2025-03-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "71c52c65-ed1e-4d95-aa33-91075e1f975a",
+      "title": "2025.03.10: Time To Change",
+      "published": "2025-03-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "77935db4-f336-4cd7-a35a-85ae592253b3",
+      "title": "2025.03.07: eGOAT",
+      "published": "2025-03-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d8dc751e-239f-49ec-8dcd-81e8c0d270c1",
+      "title": "2025.03.06: Pressed For Time",
+      "published": "2025-03-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "be112d05-bda9-4bae-a039-facffe2eaa5a",
+      "title": "2025.03.05: Countdown To Jesus",
+      "published": "2025-03-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "81f64b66-53ac-4721-b306-8499376b15a6",
+      "title": "2025.03.04: Coop Co-op Corp",
+      "published": "2025-03-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cf9eddca-4444-49e4-aaee-3921ec3c0d82",
+      "title": "2025.03.03: Crab Elixir",
+      "published": "2025-03-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6eac11e2-b7d1-4fd1-a737-afe2064a513d",
+      "title": "2025.02.28: Ladies Night In Space",
+      "published": "2025-02-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9e94ae28-c47b-4211-8404-ef86adc7251a",
+      "title": "2025.02.27: Bygone Era",
+      "published": "2025-02-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e153f534-2bc7-481b-9f85-09b734ef4534",
+      "title": "2025.02.26: Dumb & Dumbledore",
+      "published": "2025-02-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b3bc0548-ffd9-4dac-8399-5f3ea06e9592",
+      "title": "2025.02.25: Dare To Devil",
+      "published": "2025-02-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "fcb986f3-2f99-412a-b47a-bca5027f63d1",
+      "title": "2025.02.24: Patent Toll",
+      "published": "2025-02-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dfb2fdfc-5806-4774-93b8-7810865288c7",
+      "title": "2025.02.21: Chopping Broccolis",
+      "published": "2025-02-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f9188c61-9dff-4049-9016-e958bb12868f",
+      "title": "2025.02.20: Rookie Numbers",
+      "published": "2025-02-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "54c6e5b2-5a65-40d5-ad5c-3ec7e1f59434",
+      "title": "2025.02.19: Where We Dropping",
+      "published": "2025-02-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "37186b3b-1a92-4f86-aebc-9c153ddd6868",
+      "title": "2025.02.18: Want Some Candy?",
+      "published": "2025-02-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "de9bc992-b34a-406a-93c2-d39904a25e2a",
+      "title": "2025.02.17: Half A Century",
+      "published": "2025-02-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "af0a0bb1-3576-40a7-accd-8a5a767aba53",
+      "title": "2025.02.14: Heart Eyes",
+      "published": "2025-02-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "873f653c-aafe-4644-bb86-bcd0e74ae188",
+      "title": "2025.02.13: El Morte De Los Owlito Verde",
+      "published": "2025-02-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "27b67391-fbff-4c03-a439-3b88f7bdcda2",
+      "title": "2025.02.12: The Hate Era",
+      "published": "2025-02-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ad9fb377-3acb-42be-b63c-02f2b4217302",
+      "title": "2025.02.11: Tight Five",
+      "published": "2025-02-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "bc9d4428-bd83-40ac-8733-715a2e821283",
+      "title": "2025.02.10: That Film Smell",
+      "published": "2025-02-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "30c5af6d-6182-49a5-a65a-8b4622359056",
+      "title": "2025.02.07: Billion Dollar Drama",
+      "published": "2025-02-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c3b5a3ca-84c9-444b-a5b6-2ab46e4e813b",
+      "title": "2025.02.06: Run It Back",
+      "published": "2025-02-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f4d09957-a006-467c-a86b-f74747844295",
+      "title": "2025.02.05: Homecoming",
+      "published": "2025-02-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2804078d-492d-42cd-9497-f672d2a31f41",
+      "title": "2025.02.04: Gibbles",
+      "published": "2025-02-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dc830cb2-f7b2-4746-8740-14a465a6fbca",
+      "title": "2025.02.03: Groundbog",
+      "published": "2025-02-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "99d1ef9f-fd44-412f-81e9-dcc3b6a8372e",
+      "title": "2025.01.31: It All Comes Together",
+      "published": "2025-01-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0a21d795-90be-4b91-80fd-8eb23e3e7200",
+      "title": "2025.01.30: Trade Dressed",
+      "published": "2025-01-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d1e4b6bc-328b-4412-b4a2-10884d31b491",
+      "title": "2025.01.29: Zero Point Tolerance",
+      "published": "2025-01-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "420d6723-eb23-4d4a-ac21-5a4ba15e37b7",
+      "title": "2025.01.28: Declining Relevancy",
+      "published": "2025-01-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "b4829091-e262-439f-a8ba-f33f1641ef77",
+      "title": "2025.01.27: Marked Safe",
+      "published": "2025-01-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "aa628e04-6a36-406f-989a-b9809f6accab",
+      "title": "2025.01.24: Mind The Gaap",
+      "published": "2025-01-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3b4b645e-1629-4dcb-9b84-47dd83b4ab22",
+      "title": "2025.01.23: Deliciously Inaccurate",
+      "published": "2025-01-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "009727e7-688d-4933-b7e8-4c629ff944e0",
+      "title": "2025.01.22: Razzing",
+      "published": "2025-01-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "14e4e4e6-c37e-4059-a4cd-47760b46dbb5",
+      "title": "2025.01.21: Crown 'em",
+      "published": "2025-01-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "40837953-a135-49b3-80bb-4f7e0980b9f1",
+      "title": "2025.01.20: Dummest Timelion",
+      "published": "2025-01-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7957e521-2974-4c47-b504-2b4ff69538bf",
+      "title": "2025.01.17: On Innies & Outies",
+      "published": "2025-01-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "320050de-0641-4767-96f0-e297942737bb",
+      "title": "2025.01.16: Hallway Fighting",
+      "published": "2025-01-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "21da9d32-2fee-405f-a8a1-d3c5f6eaf506",
+      "title": "2025.01.15: Dunked",
+      "published": "2025-01-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e977cec7-bbc3-4d80-b31e-31d400b55f0b",
+      "title": "2025.01.14: Real Girls",
+      "published": "2025-01-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c4b036f7-7e15-4137-ab4e-596c8e88190b",
+      "title": "2025.01.13: The People's Episode",
+      "published": "2025-01-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "cc919b04-8cde-4b07-85b6-bd890695e774",
+      "title": "2025.01.10: Finding Out",
+      "published": "2025-01-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9246b8ba-bf4c-4be6-9d3d-47be9233c56c",
+      "title": "2025.01.09: The Cool Parents",
+      "published": "2025-01-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c8950e98-9ff0-4eb4-95e9-aadd9513f1c8",
+      "title": "2025.01.08: Popping Your K",
+      "published": "2025-01-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "990b36e5-6d6b-47e4-aab9-b6b6c18058c5",
+      "title": "2025.01.07: Bad Patterns",
+      "published": "2025-01-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c071185f-fc79-4d4b-b7ea-616de27801fe",
+      "title": "2025.01.06: Globally Golden",
+      "published": "2025-01-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7d813b31-3d2b-42b0-a6c9-2b639130d779",
+      "title": "2025.01.03: Very Small Fish",
+      "published": "2025-01-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "dcd9d36c-ad5f-47c7-8492-1167281400b1",
+      "title": "2025.01.02: Peachy",
+      "published": "2025-01-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "83af7359-dbd8-46ca-8c0e-340b4c620ca8",
+      "title": "2025.01.01: Resoluting",
+      "published": "2025-01-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "68905080-bdbd-4a2e-9862-0091051136a6",
+      "title": "2024.12.31: Ultimate 2024",
+      "published": "2024-12-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ba232af0-c879-4d22-8757-e3754add66f2",
+      "title": "2024.12.30: Strawburied",
+      "published": "2024-12-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "54f3f758-3c83-4921-a1b0-b532a208e2bf",
+      "title": "2024.12.27: One",
+      "published": "2024-12-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "c8bcca43-17e9-4c93-8c3b-2d84a75c4932",
+      "title": "2024.12.26: Boxing Out",
+      "published": "2024-12-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "1eb791c0-1fe5-40ec-98a5-6fdfd3e5ae26",
+      "title": "2024.12.25: Jingling",
+      "published": "2024-12-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "edcf6f16-7c42-4568-b482-4829b1f2c535",
+      "title": "2024.12.24: Black Widower",
+      "published": "2024-12-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "4bb89628-a39e-4230-91df-14e66ded9509",
+      "title": "2024.12.23: Occupational Occolades",
+      "published": "2024-12-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "d0f41041-2e64-4bcd-a45b-facc5c1ebf39",
+      "title": "2024.12.20: The Podcast That Played Beast",
+      "published": "2024-12-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "31ac042c-a318-4adb-9dd5-d84faf664a01",
+      "title": "2024.12.19: Starting Now",
+      "published": "2024-12-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "168447d1-524c-4173-a6a0-77747df1ce4c",
+      "title": "2024.12.18: Person Of The Year",
+      "published": "2024-12-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "62d4724e-a616-4d53-8d2e-de30d57a3536",
+      "title": "2024.12.17: These Lying Kids",
+      "published": "2024-12-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "bb722a78-fbff-49dd-8038-6bcef03a5a2d",
+      "title": "2024.12.16: The Worst Of All Time",
+      "published": "2024-12-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f06658f3-92de-4611-9c85-74088287ef29",
+      "title": "2024.12.13: Of Pattillos & Dillos",
+      "published": "2024-12-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2718135c-0e44-414a-8dfb-37b4f5f6c96e",
+      "title": "2024.12.12: Eyebrow Club",
+      "published": "2024-12-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "879a759e-6943-4d77-9d0c-b6d9223dc293",
+      "title": "2024.12.11: Good Morning Geoff",
+      "published": "2024-12-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "0cad387b-4514-421d-a223-0bc4b59a82d4",
+      "title": "2024.12.10: The Anti Elden Ring",
+      "published": "2024-12-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "263360bd-934b-438e-8ab0-c2d3a026a3a2",
+      "title": "2024.12.09: Bracketing",
+      "published": "2024-12-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "7b1fd68f-bbad-44e2-8768-cbad6b468221",
+      "title": "2024.12.06: The Nominees Are",
+      "published": "2024-12-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "22710759-6737-48d9-a0d6-61aa93a2388f",
+      "title": "2024.12.05: Moon",
+      "published": "2024-12-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e9f31178-293f-4440-9ee3-0279757f3625",
+      "title": "2024.12.04: Deep Fried Disaster",
+      "published": "2024-12-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "11f1f200-2c37-4989-bd53-c7105ed263a8",
+      "title": "2024.12.03: Ask Your Doctor About Morning Somewhere",
+      "published": "2024-12-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "79e799dc-d374-4297-b6d2-b098b7378ced",
+      "title": "2024.12.02: Year Of The Word",
+      "published": "2024-12-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8e1f4caf-e00f-466f-ac95-86798fbd5b22",
+      "title": "2024.11.29: Name A Woman",
+      "published": "2024-11-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "211d3a20-aa45-4132-9129-46b656db137e",
+      "title": "2024.11.28: Thanksgriefing",
+      "published": "2024-11-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2f43e971-091b-4135-ad51-c3d9d52b9bde",
+      "title": "2024.11.27: Bog Spiders",
+      "published": "2024-11-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e0c24808-bd54-4493-9d9e-307c676f7af1",
+      "title": "2024.11.26: Making Glicked Happen",
+      "published": "2024-11-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "f62eb25d-2b62-4b38-bbba-850a9cc5d74b",
+      "title": "2024.11.25: Intermittency",
+      "published": "2024-11-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "9a558aa6-d189-4327-8359-892ef8b86a91",
+      "title": "2024.11.22: Donkey Envy",
+      "published": "2024-11-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e87e544c-6316-41f5-9d19-f2370f88c7d3",
+      "title": "2024.11.21: Wicked Ways",
+      "published": "2024-11-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "6c299bef-65e4-4dda-85e7-197a862f3b7e",
+      "title": "2024.11.20: Podcast McPodcastFace",
+      "published": "2024-11-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ca67c0a7-0342-468f-b4f6-8bdcd5208643",
+      "title": "2024.11.19: Body Horrified",
+      "published": "2024-11-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "5ff060fe-6c4f-4e3a-a2a5-aa6215741066",
+      "title": "2024.11.18: Don't Beat Yourself Up",
+      "published": "2024-11-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "2ef1a996-002a-4579-b41e-f0f4bd7ad5c4",
+      "title": "2024.11.15: Dumb Friday",
+      "published": "2024-11-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "8e5cbd9a-8612-4623-9db6-c7885b7ce3d9",
+      "title": "2024.11.14: The Group Chat Goes To Prison",
+      "published": "2024-11-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "004f285a-54bf-4d88-977a-46c0c42906a5",
+      "title": "2024.11.13: Black Wednesday",
+      "published": "2024-11-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "ddd0242f-3448-45fa-9f7a-f4ab3699803f",
+      "title": "2024.11.12: Schmart Glasses",
+      "published": "2024-11-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "3e7b91f7-acdf-4b7d-9d46-d41f7a0e57bf",
+      "title": "2024.11.11: Package Stimulation",
+      "published": "2024-11-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "e214b6c2-994c-4fed-bc5a-1869eab1eb5a",
+      "title": "2024.11.08: United States of Whatever",
+      "published": "2024-11-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-16063999",
+      "title": "2024.11.07: Link In The Bio",
+      "published": "2024-11-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-16057921",
+      "title": "2024.11.06: Hungover",
+      "published": "2024-11-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-16051633",
+      "title": "2024.11.05: Long Haul",
+      "published": "2024-11-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-16044204",
+      "title": "2024.11.04: Fascist Anime Girls",
+      "published": "2024-11-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-16030981",
+      "title": "2024.11.01: The Living Fart",
+      "published": "2024-11-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-16025053",
+      "title": "2024.10.31: Finishing A Series",
+      "published": "2024-10-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-16017716",
+      "title": "2024.10.30: A Google Rubles",
+      "published": "2024-10-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-16010063",
+      "title": "2024.10.29: Huge In Japan",
+      "published": "2024-10-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-16002738",
+      "title": "2024.10.28: Listen By Group Number",
+      "published": "2024-10-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15989435",
+      "title": "2024.10.25: Hands On A Hardball",
+      "published": "2024-10-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15983513",
+      "title": "2024.10.24: Zombie Boxes",
+      "published": "2024-10-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15975511",
+      "title": "2024.10.23: Hologram Ladies",
+      "published": "2024-10-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15967486",
+      "title": "2024.10.22: Gavin's Dumb Brain",
+      "published": "2024-10-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15961124",
+      "title": "2024.10.21: Collins, Mixed",
+      "published": "2024-10-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15947206",
+      "title": "2024.10.18: Cereal Criminal",
+      "published": "2024-10-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15941074",
+      "title": "2024.10.17: Vegas, Bhabie!",
+      "published": "2024-10-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15935604",
+      "title": "2014.10.16: Salary Negotiation Barbie",
+      "published": "2024-10-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15928743",
+      "title": "2024.10.15: The Klandle",
+      "published": "2024-10-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15921953",
+      "title": "2024.10.14: Better In Your Memories",
+      "published": "2024-10-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15908389",
+      "title": "2024.10.11: Our Tony Stark Era",
+      "published": "2024-10-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15902379",
+      "title": "2024.10.10: Zombies All The Way Down",
+      "published": "2024-10-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15896242",
+      "title": "2024.10.09: Nature Is Terrible",
+      "published": "2024-10-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15888655",
+      "title": "2024.10.08: Waiting Game",
+      "published": "2024-10-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15881482",
+      "title": "2024.10.07: Clown Prince of Nigeria",
+      "published": "2024-10-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15868086",
+      "title": "2024.10.04: Walkabout",
+      "published": "2024-10-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15861349",
+      "title": "2024.10.03: One Word... Plastics",
+      "published": "2024-10-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15855327",
+      "title": "2024.10.02: Bear Shaming",
+      "published": "2024-10-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15847825",
+      "title": "2024.10.01: On God FPS",
+      "published": "2024-10-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15839887",
+      "title": "2024.09.30: Microlopolis",
+      "published": "2024-09-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15826392",
+      "title": "2024.09.27: Rise Of The Zuckerbro",
+      "published": "2024-09-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15820257",
+      "title": "2024.09.26: Old Folks Homies",
+      "published": "2024-09-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15812891",
+      "title": "2024.09.25: Blue Collar Cosplay",
+      "published": "2024-09-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15806338",
+      "title": "2024.09.24: Mawwiage",
+      "published": "2024-09-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15799146",
+      "title": "2024.09.23: Retreat To Your Castle",
+      "published": "2024-09-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15783971",
+      "title": "2024.09.20: Law Offices of Gene Horowitz, I Choose You",
+      "published": "2024-09-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15779947",
+      "title": "2024.09.19: Bec Again",
+      "published": "2024-09-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15773187",
+      "title": "2024.09.18: History in Real Time",
+      "published": "2024-09-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15766718",
+      "title": "2024.09.17: Lot Of Big Dudes",
+      "published": "2024-09-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15759746",
+      "title": "2024.09.16: Not Yo Cheese",
+      "published": "2024-09-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15746410",
+      "title": "2024.09.13: Bad Numbers",
+      "published": "2024-09-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15740423",
+      "title": "2024.09.12: Swinger States",
+      "published": "2024-09-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15733322",
+      "title": "2024.09.11: Debate II Election Boogaloo",
+      "published": "2024-09-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15726737",
+      "title": "2024.09.10: Go For Lunch",
+      "published": "2024-09-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15719279",
+      "title": "2024.09.09: Olympic Takebacks",
+      "published": "2024-09-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15706148",
+      "title": "2024.09.06: Slightly Demure",
+      "published": "2024-09-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15700368",
+      "title": "2024.09.05: No I In Team",
+      "published": "2024-09-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15693792",
+      "title": "2024.09.04: Only Murderballs In The Building",
+      "published": "2024-09-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15686732",
+      "title": "2024.09.03: The Chalkchain",
+      "published": "2024-09-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15681037",
+      "title": "2024.09.02: Laborious",
+      "published": "2024-09-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15667784",
+      "title": "2024.08.30: Toxic Workplace Edition",
+      "published": "2024-08-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15662218",
+      "title": "2024.08.29: Walk It Off",
+      "published": "2024-08-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15655901",
+      "title": "2024.08.28: Disconnecting",
+      "published": "2024-08-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15648933",
+      "title": "2024.08.27: Redsox vs Bluejays",
+      "published": "2024-08-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15641842",
+      "title": "2024.08.26: Fighting Bears In Space",
+      "published": "2024-08-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15628784",
+      "title": "2024.08.23: Recharge & Renew",
+      "published": "2024-08-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15623184",
+      "title": "2024.08.22: Utah Fried Chicken",
+      "published": "2024-08-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15617319",
+      "title": "2024.08.21: Enter The Molyneuniverse",
+      "published": "2024-08-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15611502",
+      "title": "2024.08.20: Windmillionaires",
+      "published": "2024-08-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15604805",
+      "title": "2024.08.19: Rom Com Dram",
+      "published": "2024-08-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15592806",
+      "title": "2024.08.16: Just Say Yes",
+      "published": "2024-08-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15587607",
+      "title": "2024.08.15: Full Color Beavers",
+      "published": "2024-08-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15581622",
+      "title": "2024.08.14: Disney Minus",
+      "published": "2024-08-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15575588",
+      "title": "2024.08.13: Too Deep",
+      "published": "2024-08-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15568667",
+      "title": "2024.08.12: Tom Cruise Captures The Flag",
+      "published": "2024-08-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15556258",
+      "title": "2024.08.09: Ribbon Nation",
+      "published": "2024-08-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15550588",
+      "title": "2024.08.08: Weight Making",
+      "published": "2024-08-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15544953",
+      "title": "2024.08.07: Science of Weird",
+      "published": "2024-08-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15538338",
+      "title": "2024.08.06: Locking In",
+      "published": "2024-08-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15531430",
+      "title": "2024.08.05: Bee Stands For Bronze",
+      "published": "2024-08-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15519288",
+      "title": "2024.08.02: Pillow Talk",
+      "published": "2024-08-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15513494",
+      "title": "2024.08.01: Instagraham Crackers",
+      "published": "2024-08-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15507616",
+      "title": "2024.07.31: Old Medalists",
+      "published": "2024-07-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15499246",
+      "title": "2024.07.30: Sticking Around",
+      "published": "2024-07-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15492601",
+      "title": "2024.07.29: Return To Form",
+      "published": "2024-07-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15479448",
+      "title": "2024.07.26: The Boy Who Cried Goof",
+      "published": "2024-07-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15470421",
+      "title": "2024.07.25: Rock Hard Feminism",
+      "published": "2024-07-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15466150",
+      "title": "2024.07.24: Thank You For Your Secret Service",
+      "published": "2024-07-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15460196",
+      "title": "2024.07.23: Cocaine Sharks",
+      "published": "2024-07-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15451742",
+      "title": "2024.07.22: Broken News",
+      "published": "2024-07-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15437656",
+      "title": "2024.07.19: Marvel Russorected",
+      "published": "2024-07-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15434222",
+      "title": "2024.07.18: NASDECKED",
+      "published": "2024-07-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15428483",
+      "title": "2024.07.17: Prime Time",
+      "published": "2024-07-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15421546",
+      "title": "2024.07.16: Thought Crimes",
+      "published": "2024-07-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15415198",
+      "title": "2024.07.15: Lost To Time",
+      "published": "2024-07-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15403260",
+      "title": "2024.07.12: Into The Blu-ray",
+      "published": "2024-07-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15397613",
+      "title": "2024.07.11: Streaming On The Horizon",
+      "published": "2024-07-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15391098",
+      "title": "2024.07.10: Whatabungle",
+      "published": "2024-07-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15384725",
+      "title": "2024.07.09: Smoothed Motions",
+      "published": "2024-07-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15377772",
+      "title": "2024.07.08: Despicable Meat",
+      "published": "2024-07-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15365311",
+      "title": "2024.07.05: Labour's Day",
+      "published": "2024-07-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15361268",
+      "title": "2024.07.04: Freedom Thursday",
+      "published": "2024-07-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15352646",
+      "title": "2024.07.03: Morning Somewhere: A Podcast Saga - Chapter 137",
+      "published": "2024-07-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15347324",
+      "title": "2024.07.02: Train Station Construction",
+      "published": "2024-07-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15339624",
+      "title": "2024.07.01: Tacos From Space",
+      "published": "2024-07-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15327409",
+      "title": "2024.06.28: Public Dys-course",
+      "published": "2024-06-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15321425",
+      "title": "2024.06.27: Coups All Around",
+      "published": "2024-06-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15315303",
+      "title": "2024.06.26: Sleep Deprived",
+      "published": "2024-06-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15308386",
+      "title": "2024.06.25: Hawk Tuasday",
+      "published": "2024-06-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15301173",
+      "title": "2024.06.24: Monday Is For Memes",
+      "published": "2024-06-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15288960",
+      "title": "2024.06.21: PIVOT!",
+      "published": "2024-06-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15282903",
+      "title": "2024.06.20: Stonehenge's Carbon Footprint",
+      "published": "2024-06-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15275741",
+      "title": "2024.06.19: Gigabucks In The Rear View",
+      "published": "2024-06-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15268754",
+      "title": "2024.06.18: Three Three Bodies",
+      "published": "2024-06-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15261770",
+      "title": "2024.06.17: Killjoy Kidneys",
+      "published": "2024-06-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15249602",
+      "title": "2024.06.14: The Spice Must Go",
+      "published": "2024-06-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15243101",
+      "title": "2024.06.13: Been Here For Years",
+      "published": "2024-06-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15235567",
+      "title": "2024.06.12: Surge Charge Your Phone",
+      "published": "2024-06-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15230534",
+      "title": "2024.06.11: Sunshine In My Pocket",
+      "published": "2024-06-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15222505",
+      "title": "2024.06.10: Return Of The Matt",
+      "published": "2024-06-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15209336",
+      "title": "2024.06.07: Squirrelly",
+      "published": "2024-06-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15202638",
+      "title": "2024.06.06: On Goes Frasier",
+      "published": "2024-06-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15195991",
+      "title": "2024.06.05: Tucker Did It",
+      "published": "2024-06-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15189307",
+      "title": "2024.06.04: One Eyed Wunderkind",
+      "published": "2024-06-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15179879",
+      "title": "2024.06.03: Crime Time",
+      "published": "2024-06-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15169287",
+      "title": "2024.05.31: Stepbros & Techbros",
+      "published": "2024-05-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15162576",
+      "title": "2024.05.30: More Monkeys, More Problems",
+      "published": "2024-05-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15156104",
+      "title": "2024.05.29: Avocado Ghost",
+      "published": "2024-05-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15148420",
+      "title": "2024.05.28: C Minus A Equals Bees",
+      "published": "2024-05-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15142080",
+      "title": "2024.05.27: Dogs on a Plane",
+      "published": "2024-05-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15128934",
+      "title": "2024.05.24: The Console War Has Ended",
+      "published": "2024-05-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15122739",
+      "title": "2024.05.23: That's Mister Soleil To You",
+      "published": "2024-05-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15114825",
+      "title": "2024.05.22: Creative Title",
+      "published": "2024-05-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15107234",
+      "title": "2024.05.21 Our Cousin Gro[n]k Era",
+      "published": "2024-05-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15099792",
+      "title": "2024.05.20: Furyousted",
+      "published": "2024-05-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15085549",
+      "title": "2024.05.17: Gerald of Riverside",
+      "published": "2024-05-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15079178",
+      "title": "2024.05.16: The Fetish & Phobias Episode",
+      "published": "2024-05-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15072703",
+      "title": "2024.05.15: Sometimes The Bull Wins",
+      "published": "2024-05-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15065468",
+      "title": "2024.05.14: Sexless Bumble",
+      "published": "2024-05-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15058102",
+      "title": "2024.05.13: Out Of Your Element",
+      "published": "2024-05-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15044869",
+      "title": "2024.05.10: Established 1898",
+      "published": "2024-05-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15038950",
+      "title": "2024.05.09: We Have A Legal Contract",
+      "published": "2024-05-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15032618",
+      "title": "2024.05.08: Let's Sue America",
+      "published": "2024-05-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15023736",
+      "title": "2024.05.07: Zendaya Zerged My Cloudsong",
+      "published": "2024-05-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15016253",
+      "title": "2024.05.06: An End To Shrimp",
+      "published": "2024-05-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-15001898",
+      "title": "2024.05.03: Doing a Runner",
+      "published": "2024-05-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14996421",
+      "title": "2024.05.02: Heisty",
+      "published": "2024-05-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14987859",
+      "title": "2024.05.01: How I Met Your Co-host",
+      "published": "2024-05-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14982306",
+      "title": "2024.04.30: Leave Britney Alone",
+      "published": "2024-04-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14973440",
+      "title": "2024.04.29: Morning Someone with Gavin Free",
+      "published": "2024-04-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14960410",
+      "title": "2024.04.26: Neutralized",
+      "published": "2024-04-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14953740",
+      "title": "2024.04.25: The World According To Mush",
+      "published": "2024-04-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14947538",
+      "title": "2024.04.24: A Snaggle of Topics",
+      "published": "2024-04-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14939700",
+      "title": "2024.04.23: Losing Mojo",
+      "published": "2024-04-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14931997",
+      "title": "2024.04.22: Keeping It Tight",
+      "published": "2024-04-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14917869",
+      "title": "2024.04.19: The Artist Formerly Known As Ogilvie",
+      "published": "2024-04-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14911774",
+      "title": "2024.04.18: Smoke Up, Kids",
+      "published": "2024-04-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14904876",
+      "title": "2024.04.17: Doing God's Work",
+      "published": "2024-04-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14898276",
+      "title": "2024.04.16: Sex on Sticks",
+      "published": "2024-04-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14890104",
+      "title": "2024.04.15: Hidden Gems",
+      "published": "2024-04-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14876351",
+      "title": "2024.04.12: Staying Ahead of the Wind",
+      "published": "2024-04-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14870040",
+      "title": "2024.04.11: Eat Your Fears",
+      "published": "2024-04-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14863327",
+      "title": "2024.04.10: Codependency",
+      "published": "2024-04-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14855558",
+      "title": "2024.04.09 Family Business",
+      "published": "2024-04-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14847546",
+      "title": "2024.04.08: Cloudy with a Chance of Eclipse",
+      "published": "2024-04-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14832872",
+      "title": "2024.04.05: Silver Surf-her",
+      "published": "2024-04-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14826106",
+      "title": "2024.04.04: Load the Jump Program",
+      "published": "2024-04-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14818822",
+      "title": "2024.04.03 Lambs On The Lam",
+      "published": "2024-04-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14812194",
+      "title": "2024.04.02: Power Balls",
+      "published": "2024-04-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14804905",
+      "title": "2024.04.01: Fool Me Can't Get Fooled Again",
+      "published": "2024-04-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14791391",
+      "title": "2024.03.29: Better Call Sol",
+      "published": "2024-03-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14785412",
+      "title": "2024.03.28: Wilding",
+      "published": "2024-03-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14777952",
+      "title": "2024.03.27: Transporting",
+      "published": "2024-03-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14769276",
+      "title": "2024.03.26: Bookworms",
+      "published": "2024-03-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14760985",
+      "title": "2024.03.25 Need To Know Basis",
+      "published": "2024-03-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14743364",
+      "title": "2024.03.22 The Great Wall of Garden",
+      "published": "2024-03-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14735916",
+      "title": "2024.03.21: Watchlist",
+      "published": "2024-03-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14729021",
+      "title": "2024.03.20: Million Dollar Butts",
+      "published": "2024-03-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14718732",
+      "title": "2024.03.19: International Relations",
+      "published": "2024-03-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14709859",
+      "title": "2024.03.18: Wind Powered Podcast",
+      "published": "2024-03-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14695237",
+      "title": "2024.03.15: Decentralized Shame",
+      "published": "2024-03-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14689009",
+      "title": "2024.03.14: Fellow Kids",
+      "published": "2024-03-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14682204",
+      "title": "2024.03.13: Ignorance Is Bliss",
+      "published": "2024-03-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14675234",
+      "title": "2024.03.12: Conceptual",
+      "published": "2024-03-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14666656",
+      "title": "2024.03.11: Right To Bear Arm",
+      "published": "2024-03-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14651973",
+      "title": "2024.03.08: Accidental Cow",
+      "published": "2024-03-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14645005",
+      "title": "2024.03.07: All Good Things",
+      "published": "2024-03-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14638304",
+      "title": "2024.03.06: Morning Someone with Barbara Dunkelman",
+      "published": "2024-03-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14630983",
+      "title": "2024.03.05: Criminal Geniuses",
+      "published": "2024-03-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14622655",
+      "title": "2024.03.04: Big Dumb Faces",
+      "published": "2024-03-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14607329",
+      "title": "2024.03.01: Wonked",
+      "published": "2024-03-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14600139",
+      "title": "2024.02.29: Climate Change Is Your Fault",
+      "published": "2024-02-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14592597",
+      "title": "2024.02.28: Tape Leg",
+      "published": "2024-02-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14584864",
+      "title": "2024.02.27: Splitting a \u00a31 Note?",
+      "published": "2024-02-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14576554",
+      "title": "2024.02.26: Cyber Flavored",
+      "published": "2024-02-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14560225",
+      "title": "2024.02.23: All Dogs Go To Investigation",
+      "published": "2024-02-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14550251",
+      "title": "2024.02.22: Poisoning The Well",
+      "published": "2024-02-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14545382",
+      "title": "2024.02.21: Borderland Personalities",
+      "published": "2024-02-21",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14537388",
+      "title": "2024.02.20: Inflated",
+      "published": "2024-02-20",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14529903",
+      "title": "2024.02.19: Fourgotten",
+      "published": "2024-02-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14515488",
+      "title": "2024.02.16: Followup 4iday",
+      "published": "2024-02-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14508670",
+      "title": "2024.02.15: Fantastic Forecasting",
+      "published": "2024-02-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14501210",
+      "title": "2024.02.14: Climate Reroll",
+      "published": "2024-02-14",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14493990",
+      "title": "2024.02.13: Written Off",
+      "published": "2024-02-13",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14485157",
+      "title": "2024.02.12: Grid Ironed",
+      "published": "2024-02-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14469832",
+      "title": "2024.02.09: Halo, World",
+      "published": "2024-02-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14463644",
+      "title": "2024.02.08: Tour Guise",
+      "published": "2024-02-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14455442",
+      "title": "2024.02.07: Putting the Ex in Exclusives",
+      "published": "2024-02-07",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14447955",
+      "title": "2024.02.06: Virtual Prostates",
+      "published": "2024-02-06",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14440355",
+      "title": "2024.02.05: Renewed",
+      "published": "2024-02-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14427138",
+      "title": "2024.02.02: Morning Someone with Eric Vespe",
+      "published": "2024-02-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14418827",
+      "title": "2024.02.01: Super Swift",
+      "published": "2024-02-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14411999",
+      "title": "2024.01.31: Rock Out With Macaque Out",
+      "published": "2024-01-31",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14404774",
+      "title": "2024.01.30 What is the U for?",
+      "published": "2024-01-30",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14396504",
+      "title": "2024.01.29: Cat Passports",
+      "published": "2024-01-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14382517",
+      "title": "2024.01.26: Deep Fried Apples",
+      "published": "2024-01-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14374437",
+      "title": "2024.01.25: Snack Police",
+      "published": "2024-01-25",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14365221",
+      "title": "2024.01.24: Take This Job & Compress It",
+      "published": "2024-01-24",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14360446",
+      "title": "2024.01.23: The Patch 2024",
+      "published": "2024-01-23",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14352662",
+      "title": "2024.01.22: Silver Meddling",
+      "published": "2024-01-22",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14338837",
+      "title": "2024.01.19: Housekeeping",
+      "published": "2024-01-19",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14332622",
+      "title": "2024.01.18: Pirate Radio",
+      "published": "2024-01-18",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14326077",
+      "title": "2024.01.17: Allegedly Cancelled",
+      "published": "2024-01-17",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14318089",
+      "title": "2024.01.16: Feeding The Trolls",
+      "published": "2024-01-16",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14311176",
+      "title": "2024.01.15: We Can See You",
+      "published": "2024-01-15",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14296846",
+      "title": "2024.01.12: Night Of The Living Comedian",
+      "published": "2024-01-12",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14290733",
+      "title": "2024.01.11: Buyer Beware",
+      "published": "2024-01-11",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14284617",
+      "title": "2024.01.10: Loud Quitting",
+      "published": "2024-01-10",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14277718",
+      "title": "2024.01.09: The Terrible Secret of Space",
+      "published": "2024-01-09",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14269803",
+      "title": "2024.01.08: The Side Falls Off",
+      "published": "2024-01-08",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14252463",
+      "title": "2024.01.05: Deepfake Til You Make It",
+      "published": "2024-01-05",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14246508",
+      "title": "2024.01.04: Amazon Needs More Money",
+      "published": "2024-01-04",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14239596",
+      "title": "2024.01.03: Steamed Roaches",
+      "published": "2024-01-03",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14233762",
+      "title": "2024.01.02: Played Off",
+      "published": "2024-01-02",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14229159",
+      "title": "2024.01.01: Happy New Year",
+      "published": "2024-01-01",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14218212",
+      "title": "2023.12.29: Yearly Wrap Up",
+      "published": "2023-12-29",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14213210",
+      "title": "2023.12.28: Coffee Mules",
+      "published": "2023-12-28",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14208670",
+      "title": "2023.12.27: Playing Catch Up",
+      "published": "2023-12-27",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "id": "Buzzsprout-14204378",
+      "title": "2023.12.26: Good Morning",
+      "published": "2023-12-26",
+      "status": "baseline",
+      "first_seen": "2026-12-15T19:27:27+00:00"
+    }
+  ],
+  "episodes_have_been_saved": true,
+  "last_new_episode_at": "2026-12-15",
+  "last_heartbeat_at": "2026-12-15",
+  "saved_at": "2026-12-15T19:27:27+00:00"
+}
