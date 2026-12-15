@@ -1,0 +1,189 @@
+{
+  "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
+  "episodes": [
+    {
+      "id": "aa02d412-aee3-41ca-89fd-9335a7c27946",
+      "title": "2026.12.14: Battle Damage",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "b1c40c18-0d70-4b90-a7c7-1c529e6d06f7",
+      "title": "2026.12.11: Reclaimed Vinyl",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "aedbb54c-15aa-44bf-8637-dccdeba769fa",
+      "title": "2026.12.10: Taxis Are The New Prostitutes",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "2218da60-2a8b-40e1-82ec-33321e8ddc98",
+      "title": "2026.12.09: Mush Topper",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "577b0ae1-3d3a-403c-9b95-5564758f1963",
+      "title": "2026.12.08: Yelling At Clouds",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "ad549d1a-a86b-4408-a043-d908f99cb5f8",
+      "title": "2026.12.07: Finger Cots",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "d0f81f65-b0c7-4f6e-ac34-bc995a3c4d21",
+      "title": "2026.12.04: I Fished Why No Fish",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "0c418d67-44a8-420a-a92f-f88a4a246338",
+      "title": "2026.12.03: Wrap It Up",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "880d3370-b14c-4a6d-b008-776019c48122",
+      "title": "2026.12.02: Ticker Taped Live",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "58db3827-56d1-4fc5-b79d-7f71a5d3b985",
+      "title": "2026.12.01: Bad Baby Horrible Baby",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "1b5059aa-886a-4ff6-b148-0c1b30fade1b",
+      "title": "2026.11.30: Please Do Not Feed The Wives",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "3036f2ad-e4d1-44e2-84a1-eae23d13d502",
+      "title": "2026.11.27: Mostly Vampire Lore For Some Reason",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "4aca398e-6bd5-4882-861d-fc199ea12485",
+      "title": "2026.11.26: Quirkout Playlist",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "2f8f5243-5bcc-43e3-959f-7139a9be69e3",
+      "title": "2026.11.25: Checking and Balancing",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "aae04c15-9c6c-49dc-97cd-4c925b6c5cb2",
+      "title": "2026.11.24: So That's How That Feels",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "59d40d8e-1245-4d51-a1ea-648120176e23",
+      "title": "2026.11.23: Incognito Run",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "7e937e66-cbc9-4a6f-a405-780a8a781635",
+      "title": "2026.11.20: Best Life Thug Life",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "3bc872bc-bb3b-4302-8393-4d56edb18754",
+      "title": "2026.11.19: Crown 'Em",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "7e54d9a5-a7aa-4dda-8960-267ebfb630ab",
+      "title": "2026.11.18 GTA Eve",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "d3c870b0-3008-4cd3-85d9-2bb4d1dc6d45",
+      "title": "2026.11.17: Bond v007 FINAL FINAL",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "4c3e11c6-dd29-4fc8-bdfa-ea76bf41cfa0",
+      "title": "2026.11.16: Hop On The Bus",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "388a5724-185a-4d02-a289-5e83200ccb08",
+      "title": "2026.11.13: The Spy Who Just Kind Of Liked Me",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "0272ea78-414c-4b32-b1d4-89393ca716fb",
+      "title": "2026.11.12: Hey! Listen!",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "b1236caa-8d6b-43c7-87ed-bd90b764cf69",
+      "title": "2026.11.11: Reorg The Org",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "15aabaab-6ea7-452e-962f-662f727ce7cd",
+      "title": "2026.11.10: Need Happy To Be Happy",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "9f411359-c5e9-4bad-880a-8f64a82af2b9",
+      "title": "2026.11.09: Failing The Sniff Test",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "8c3bd7fa-5838-49f8-92c4-542688198086",
+      "title": "2026.11.06: Open Mikes",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "60d7b15c-e861-438a-8802-c0b07a373b97",
+      "title": "2026.11.05: Machine Washable Machines",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "10cf108b-60ce-4ccb-9164-d0fb1b111b7b",
+      "title": "2026.11.04: Blue Ourselves",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    },
+    {
+      "id": "6bc5d5eb-4972-4d98-a49d-0ee243abbee2",
+      "title": "2026.11.03: Fat Controlling",
+      "status": "baseline",
+      "first_seen": "2026-12-15T09:01:04+00:00"
+    }
+  ],
+  "episodes_have_been_saved": true,
+  "last_new_episode_at": "2026-12-15",
+  "last_heartbeat_at": "2026-12-15",
+  "saved_at": "2026-12-15T09:01:04+00:00"
+}
