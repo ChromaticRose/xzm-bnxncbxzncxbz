@@ -1,110 +1,5 @@
 {
-  "posts": [
-    {
-      "title": "Halofest",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5914198",
-      "first_seen": "2026-12-15T05:34:37+00:00"
-    },
-    {
-      "title": "New RTAA, Sponsor Chat and More",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5913981",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Call for questions",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5913806",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Introducing Clips [BETA]",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5913678",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Linkdump Changes",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5913614",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "What year is it??",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5913571",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "New RTAA",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5913454",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Double episode of MS today",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5913416",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Flash Contest",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5913360",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Podcast Movement",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5913076",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Patreon Wonkadoo",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5912798",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Pardon our dust",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5912574",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "RvB Animated Concept Art",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5912448",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Crowdwork",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5912411",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "2026.05.25 Transcription Wiki Feature",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5912380",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Transcription Update",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5912189",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Updated feature",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5911939",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Spotify issues 2026.04.10",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5911887",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Good night sweet prince",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5911879",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    },
-    {
-      "title": "Update on Patreon-Sponsorship access",
-      "url": "https://roosterteeth.com/community/forum/rt-official-news/5911689",
-      "first_seen": "2026-12-15T05:33:15+00:00"
-    }
-  ],
-  "last_new_post_at": "2026-12-15",
-  "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-15T07:11:10+00:00",
-  "posts_have_been_saved": true,
+  "source": "STORE \u2014 RT Store, all products (https://store.roosterteeth.com/collections/all)",
   "products": [
     {
       "title": "Red vs Blue Zero Bluray",
@@ -217,5 +112,7 @@
       "first_seen": "2026-12-15T07:02:27+00:00"
     }
   ],
-  "last_new_product_at": "2026-12-15"
+  "products_have_been_saved": true,
+  "last_new_product_at": "2026-12-15",
+  "saved_at": "2026-12-15T07:18:34+00:00"
 }
