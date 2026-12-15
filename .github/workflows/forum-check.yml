@@ -41,6 +41,7 @@ jobs:
       # ── Source 2: the store ─────────────────────────────────────────────
       # 'if: always()' means the store still gets checked even when the
       # forum step above failed (e.g. challenge hiccup).
+      # The heartbeat also runs as part of this step (it needs both states).
       - name: Check store
         if: always()
         env:
@@ -50,7 +51,8 @@ jobs:
       # Writes a fresh timestamp EVERY run so the repo always has recent
       # activity. This prevents GitHub's 60-day "inactive repo" auto-disable
       # from ever triggering, even during months with no new posts.
-      # Tolerates posts_state.json not existing yet (failed run).
+      # Commits whichever state files exist, and removes the old combined
+      # posts_state.json once its contents live in the new files.
       - name: Save state and heartbeat
         if: always()
         run: |
@@ -58,5 +60,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .last_check
-          [ -f posts_state.json ] && git add posts_state.json || true
+          [ -f forum_state.json ] && git add forum_state.json || true
+          [ -f store_state.json ] && git add store_state.json || true
+          [ -f watcher_state.json ] && git add watcher_state.json || true
+          [ -f forum_state.json ] && git rm -q --ignore-unmatch posts_state.json || true
           git diff --cached --quiet || (git commit -m "watcher update [skip ci]" && git push)
