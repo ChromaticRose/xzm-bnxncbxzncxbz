@@ -3,20 +3,23 @@ Watches the Rooster Teeth "Official News" forum AND the RT Store for updates,
 posting new entries to Discord.
 
 Usage:
-    python check.py          # checks both (used for local testing)
-    python check.py forum    # forum only (workflow step 1)
-    python check.py store    # store only (workflow step 2)
+    python check.py          # checks both (local testing)
+    python check.py forum    # forum only   (workflow step 1)
+    python check.py store    # store only   (workflow step 2; heartbeat runs here)
 
 - Forum is fetched via Playwright (headless Chromium) because the site sits
   behind a JavaScript bot-challenge that plain HTTP clients cannot pass.
 - Store is a normal Shopify collection page, fetched with plain requests.
 
-Items on both sources are identified by URL. Run manually or via GitHub Actions
-(see .github/workflows/forum-check.yml). State is kept in posts_state.json,
-which the workflow commits back to the repo.
+State is kept in three self-describing files (committed back by the workflow):
 
-Log output for each source is wrapped in a banner and every line is tagged
-([FORUM]/[STORE]) so the Actions log is easy to read.
+    forum_state.json    — forum posts           ("FORUM" section)
+    store_state.json    — store products         ("STORE" section)
+    watcher_state.json  — heartbeat bookkeeping
+
+Each state file begins with a "source" header line describing what it holds.
+An older combined posts_state.json is migrated automatically on the first run;
+the workflow deletes it once the new files exist.
 """
 
 import datetime as dt
@@ -38,7 +41,22 @@ STORE_URL = "https://store.roosterteeth.com/collections/all?sort_by=created-desc
 STORE_SITE = "https://store.roosterteeth.com"
 STORE_PRODUCT_PATH = "/products/"
 
-STATE_FILE = "posts_state.json"
+FORUM_SOURCE_LABEL = (
+    "FORUM — RT Official News forum "
+    "(https://roosterteeth.com/community/forum/rt-official-news)"
+)
+STORE_SOURCE_LABEL = (
+    "STORE — RT Store, all products "
+    "(https://store.roosterteeth.com/collections/all)"
+)
+WATCHER_SOURCE_LABEL = "WATCHER — heartbeat bookkeeping for the whole run"
+
+# --- State files --------------------------------------------------------
+FORUM_STATE_FILE = "forum_state.json"
+STORE_STATE_FILE = "store_state.json"
+WATCHER_STATE_FILE = "watcher_state.json"
+LEGACY_STATE_FILE = "posts_state.json"   # old combined file, migrated then deleted
+
 DEBUG_FORUM_FILE = "debug_forum_last_page.html"
 DEBUG_STORE_FILE = "debug_store_last_page.html"
 MAX_STORED_POSTS = 100
@@ -283,14 +301,13 @@ def extract_products(html):
 
 def send_discord(payload):
     if not WEBHOOK_URL:
-        say("forum" if "forum" in str(payload).lower() else "store",
-            f"(no webhook set) would have sent: {payload}")
+        print("(no webhook set) would have sent:", str(payload)[:200])
         return
     r = requests.post(WEBHOOK_URL, json=payload, timeout=30)
     r.raise_for_status()
 
 
-def _notify_group(new_items, content_line, footer, source):
+def _notify_group(new_items, content_line, footer):
     for i in range(0, len(new_items), 10):  # Discord allows max 10 embeds/message
         chunk = new_items[i : i + 10]
         embeds = [
@@ -311,21 +328,19 @@ def _notify_group(new_items, content_line, footer, source):
 def notify_new_posts(new_posts):
     _notify_group(new_posts,
                   f"{mention_prefix()}{len(new_posts)} new post(s) in the RT Official News forum",
-                  "RT Official News watcher",
-                  "forum")
+                  "RT Official News watcher")
 
 
 def notify_new_products(new_products):
     _notify_group(new_products,
                   f"{mention_prefix()}{len(new_products)} new product(s) added to the RT Store",
-                  "RT Store watcher",
-                  "store")
+                  "RT Store watcher")
 
 
 def notify_heartbeat(days_idle, checked_at):
     send_discord({
         "content": (
-            f" **Watcher heartbeat** — still running. "
+            f"🫀 **Watcher heartbeat** — still running. "
             f"No new posts or products in the last {days_idle} day(s). "
             f"Last successful check: {checked_at} UTC.\n"
             f"_If you ever stop receiving these every ~{HEARTBEAT_DAYS} days during a quiet "
@@ -351,22 +366,20 @@ def product_key(p):
     return item_key(p, "")
 
 
-def load_state():
-    if not os.path.exists(STATE_FILE):
+def load_json(path):
+    if not os.path.exists(path):
         return None
     try:
-        with open(STATE_FILE) as f:
-            state = json.load(f)
+        with open(path) as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else None
     except (json.JSONDecodeError, OSError):
         return None
-    if not isinstance(state, dict) or "posts" not in state:
-        return None
-    return state
 
 
-def save_state(state):
-    with open(STATE_FILE, "w") as f:
-        json.dump(state, f, indent=2)
+def save_json(path, data):
+    with open(path, "w") as f:
+        json.dump(data, f, indent=2)
         f.write("\n")
 
 
@@ -382,6 +395,68 @@ def carry_forward_first_seen(old_items, key_func, new_items, now_iso):
         }
         for item in new_items
     ]
+
+
+def load_forum_state(today):
+    """Forum state, migrating from the legacy combined file if needed."""
+    state = load_json(FORUM_STATE_FILE)
+    if state is None or "posts" not in state:
+        legacy = load_json(LEGACY_STATE_FILE)
+        if legacy and (legacy.get("posts_have_been_saved") or legacy.get("posts")):
+            state = {
+                "source": FORUM_SOURCE_LABEL,
+                "posts": legacy.get("posts", []),
+                "posts_have_been_saved": True,
+                "last_new_post_at": legacy.get("last_new_post_at", today),
+            }
+            say("forum", f"state migrated from old {LEGACY_STATE_FILE}")
+        else:
+            state = {
+                "source": FORUM_SOURCE_LABEL,
+                "posts": [],
+                "posts_have_been_saved": False,
+                "last_new_post_at": today,
+            }
+    state.setdefault("source", FORUM_SOURCE_LABEL)
+    return state
+
+
+def load_store_state(today):
+    """Store state, migrating from the legacy combined file if needed."""
+    state = load_json(STORE_STATE_FILE)
+    if state is None or "products" not in state:
+        legacy = load_json(LEGACY_STATE_FILE)
+        if legacy and legacy.get("products"):
+            state = {
+                "source": STORE_SOURCE_LABEL,
+                "products": legacy.get("products", []),
+                "products_have_been_saved": True,
+                "last_new_product_at": legacy.get("last_new_product_at", today),
+            }
+            say("store", f"state migrated from old {LEGACY_STATE_FILE}")
+        else:
+            state = {
+                "source": STORE_SOURCE_LABEL,
+                "products": [],
+                "products_have_been_saved": False,
+                "last_new_product_at": today,
+            }
+    state.setdefault("source", STORE_SOURCE_LABEL)
+    return state
+
+
+def load_watcher_state(today):
+    state = load_json(WATCHER_STATE_FILE)
+    if state is None:
+        legacy = load_json(LEGACY_STATE_FILE)
+        hb = legacy.get("last_heartbeat_at", today) if legacy else today
+        state = {
+            "source": WATCHER_SOURCE_LABEL,
+            "last_heartbeat_at": hb,
+        }
+    state.setdefault("source", WATCHER_SOURCE_LABEL)
+    state.setdefault("last_heartbeat_at", today)
+    return state
 
 
 def dump_debug(source, html, debug_file, text_sample_limit=600):
@@ -401,25 +476,24 @@ def dump_debug(source, html, debug_file, text_sample_limit=600):
     say(source, f"debug: first {text_sample_limit} chars of text: {text_sample!r}")
 
 
-# --- Per-source check runs -------------------------------------------------
+# --- Per-source checks ------------------------------------------------------
 
 def check_forum(state, now):
-    """Returns (state, new_posts, error_occurred)."""
-    source = "forum"
+    """Returns (new_posts, error_occurred). Mutates state."""
     try:
         html = fetch_forum_html()
     except Exception as e:
-        say(source, f"fetch failed entirely: {e}")
-        send_discord({"content": f"⚠️ Could not load the forum page: `{e}`"})
-        return state, [], True
+        say("forum", f"fetch failed entirely: {e}")
+        send_discord({"content": f" Could not load the forum page: `{e}`"})
+        return [], True
 
     current = extract_posts(html)
     if not current:
         msg = "Could not extract any forum posts — layout may have changed."
-        say(source, msg)
-        dump_debug(source, html, DEBUG_FORUM_FILE)
-        send_discord({"content": f"⚠️ {msg}\n(check the run log for debug details)"})
-        return state, [], True
+        say("forum", msg)
+        dump_debug("forum", html, DEBUG_FORUM_FILE)
+        send_discord({"content": f" {msg}\n(check the run log for debug details)"})
+        return [], True
 
     now_iso = now.isoformat(timespec="seconds")
     today = iso(now)
@@ -433,30 +507,28 @@ def check_forum(state, now):
     state["posts_have_been_saved"] = True
     if new_posts:
         state["last_new_post_at"] = today
-        state["last_heartbeat_at"] = today
         for p in new_posts:
-            say(source, f"NEW POST: {p['title']}")
+            say("forum", f"NEW POST: {p['title']}")
 
-    return state, new_posts, False
+    return new_posts, False
 
 
 def check_store(state, now):
-    """Returns (state, new_products, error_occurred)."""
-    source = "store"
+    """Returns (new_products, error_occurred). Mutates state."""
     try:
         html = fetch_store_html()
     except Exception as e:
-        say(source, f"fetch failed entirely: {e}")
+        say("store", f"fetch failed entirely: {e}")
         send_discord({"content": f" Could not load the store page: `{e}`"})
-        return state, [], True
+        return [], True
 
     current = extract_products(html)
     if not current:
         msg = "Could not extract any store products — layout may have changed."
-        say(source, msg)
-        dump_debug(source, html, DEBUG_STORE_FILE)
+        say("store", msg)
+        dump_debug("store", html, DEBUG_STORE_FILE)
         send_discord({"content": f" {msg}\n(check the run log for debug details)"})
-        return state, [], True
+        return [], True
 
     now_iso = now.isoformat(timespec="seconds")
     today = iso(now)
@@ -467,16 +539,16 @@ def check_store(state, now):
     state["products"] = carry_forward_first_seen(
         state.get("products", []), product_key, current[:MAX_STORED_PRODUCTS], now_iso
     )
+    state["products_have_been_saved"] = True
     if new_products:
         state["last_new_product_at"] = today
-        state["last_heartbeat_at"] = today
         for p in new_products:
-            say(source, f"NEW PRODUCT: {p['title']}")
+            say("store", f"NEW PRODUCT: {p['title']}")
 
-    return state, new_products, False
+    return new_products, False
 
 
-# --- Main ------------------------------------------------------------------
+# --- Main --------------------------------------------------------------------
 
 def main():
     source_arg = sys.argv[1] if len(sys.argv) > 1 else "all"
@@ -487,54 +559,68 @@ def main():
     now = utcnow()
     now_iso = now.isoformat(timespec="seconds")
     today = iso(now)
-
-    state = load_state()
-    is_fresh_file = state is None
-    if is_fresh_file:
-        state = {"posts": [], "last_new_post_at": today, "last_heartbeat_at": today}
-
     error_occurred = False
-    first_posts_run = not state.get("posts_have_been_saved")
-    first_products_run = "products" not in state
 
+    # ── Source 1: the forum ─────────────────────────────────────────────
     if source_arg in ("all", "forum"):
         banner("forum", "FORUM CHECK  ·  RT Official News")
-        state, new_posts, err = check_forum(state, now)
+        fstate = load_forum_state(today)
+        first_run = not fstate["posts_have_been_saved"]
+
+        new_posts, err = check_forum(fstate, now)
         error_occurred = error_occurred or err
-        if first_posts_run and not err:
-            say("forum", f"baseline: stored {len(state['posts'])} posts. No notification sent.")
+
+        if first_run and not err:
+            say("forum", f"baseline: stored {len(fstate['posts'])} posts. No notification sent.")
             new_posts = []
+
         if new_posts:
             notify_new_posts(list(reversed(new_posts)))
         else:
-            say("forum", f"done: {len(state['posts'])} posts known, no new.")
+            say("forum", f"done: {len(fstate['posts'])} posts known, no new.")
 
+        fstate["saved_at"] = now_iso
+        save_json(FORUM_STATE_FILE, fstate)
+
+    # ── Source 2: the store ──────────────────────────────────────────────
     if source_arg in ("all", "store"):
         banner("store", "STORE CHECK  ·  RT Merchandise")
-        state, new_products, err = check_store(state, now)
+        sstate = load_store_state(today)
+        first_run = not sstate["products_have_been_saved"]
+
+        new_products, err = check_store(sstate, now)
         error_occurred = error_occurred or err
-        if first_products_run and not err:
-            say("store", f"baseline: stored {len(state['products'])} products. No notification sent.")
+
+        if first_run and not err:
+            say("store", f"baseline: stored {len(sstate['products'])} products. No notification sent.")
             new_products = []
+
         if new_products:
             notify_new_products(list(reversed(new_products)))
         else:
-            say("store", f"done: {len(state['products'])} products known, no new.")
+            say("store", f"done: {len(sstate['products'])} products known, no new.")
 
-    # Heartbeat: quiet across BOTH sources?
-    last_activity = max(
-        state.get("last_new_post_at", today),
-        state.get("last_new_product_at", "1970-01-01"),
-    )
-    idle_days = days_between(today, last_activity) or 0
-    since_hb = days_between(today, state.get("last_heartbeat_at", today)) or 0
-    if idle_days >= HEARTBEAT_DAYS and since_hb >= HEARTBEAT_DAYS:
-        say("all", f"heartbeat due (no new posts or products in {idle_days} days).")
-        notify_heartbeat(idle_days, now.strftime("%Y-%m-%d %H:%M"))
-        state["last_heartbeat_at"] = today
+        sstate["saved_at"] = now_iso
+        save_json(STORE_STATE_FILE, sstate)
 
-    state["saved_at"] = now_iso
-    save_state(state)
+        # ── Heartbeat: runs once per cycle, after both sources ──────────
+        # Quiet time spans BOTH sources: the most recent of a new post or a
+        # new product resets the clock.
+        wstate = load_watcher_state(today)
+        fstate = load_forum_state(today)  # read-only: just need last_new_post_at
+        last_activity = max(
+            fstate.get("last_new_post_at", today),
+            sstate.get("last_new_product_at", "1970-01-01"),
+        )
+        idle_days = days_between(today, last_activity) or 0
+        since_hb = days_between(today, wstate.get("last_heartbeat_at", today)) or 0
+        if idle_days >= HEARTBEAT_DAYS and since_hb >= HEARTBEAT_DAYS:
+            say("store", f"heartbeat due (no new posts or products in {idle_days} days).")
+            notify_heartbeat(idle_days, now.strftime("%Y-%m-%d %H:%M"))
+            wstate["last_heartbeat_at"] = today
+
+        wstate["saved_at"] = now_iso
+        save_json(WATCHER_STATE_FILE, wstate)
 
     sys.exit(1 if error_occurred else 0)
 
