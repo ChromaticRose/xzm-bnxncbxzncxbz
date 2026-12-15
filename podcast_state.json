@@ -5383,10 +5383,21 @@
       "published": "2023-12-26",
       "status": "baseline",
       "first_seen": "2026-12-15T09:25:26+00:00"
+    },
+    {
+      "id": "aa02d412-aee3-41ca-89fd-9335a7c27946",
+      "title": "2026.12.14: Battle Damage",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-14-Battle-Damage-e3u76aj",
+      "published": "2026-12-14",
+      "first_seen": "2026-12-15T09:28:57+00:00",
+      "status": "pending",
+      "attempts": 1,
+      "last_error": "gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-transcribe-1 is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} | youtube: \nCould no",
+      "warned": true
     }
   ],
   "episodes_have_been_saved": true,
   "last_new_episode_at": "2026-12-15",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-15T09:27:31+00:00"
+  "saved_at": "2026-12-15T09:28:57+00:00"
 }
