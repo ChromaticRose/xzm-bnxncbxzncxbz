@@ -4,10 +4,9 @@ Watches the Rooster Teeth "Official News" forum and posts new entries to Discord
 Uses Playwright (headless Chromium) because the site sits behind a JavaScript
 bot-challenge that plain HTTP clients (requests/curl) cannot pass.
 
-Also acts as its own watchdog:
-- Retries transient fetch errors with backoff.
-- Sends a heartbeat to Discord every HEARTBEAT_DAYS during quiet periods.
-- Sends a warning if the page can't be parsed, with debug info in the log.
+Posts are identified by URL (title/timestamp/author links to the same post are
+merged), and relative-time links ("7 days ago") are ignored so date changes
+are never mistaken for new posts.
 
 Run manually or via GitHub Actions (see .github/workflows/forum-check.yml).
 State is kept in posts_state.json, which the workflow commits back to the repo.
@@ -16,6 +15,7 @@ State is kept in posts_state.json, which the workflow commits back to the repo.
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 
@@ -40,6 +40,9 @@ BASE_BACKOFF_SECONDS = 15    # waits grow: 15s, 30s...
 # and again every HEARTBEAT_DAYS after that.
 HEARTBEAT_DAYS = 14
 
+# Optional: Discord ID to ping on new posts. Set "user:<id>" or "role:<id>".
+MENTION_ID = ""  # e.g. "role:658555028432355348" or "user:123456789012345678"
+
 WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 
 # A realistic desktop browser profile. Playwright's Chromium already sends
@@ -50,6 +53,14 @@ USER_AGENT = (
 )
 
 SKIP_TITLES = {"news", "rules", "policies", "contact", "discover", "what's happening?!"}
+
+# Matches relative timestamps like "7 days ago", "2 hours ago", "yesterday",
+# "just now", "today" — these decorate post links but are not titles.
+RELATIVE_TIME_RE = re.compile(
+    r"\b\d+\s+(?:second|minute|hour|day|week|month|year)s?\s+ago\b"
+    r"|^\s*(?:just now|yesterday|today|now)\s*$",
+    re.IGNORECASE,
+)
 
 
 def utcnow():
@@ -73,6 +84,21 @@ def clean_title(text, limit=140):
     return " ".join(text.split())[:limit]
 
 
+def looks_like_timestamp(text):
+    return bool(RELATIVE_TIME_RE.search(text))
+
+
+def mention_prefix():
+    if not MENTION_ID:
+        return ""
+    kind, _, ident = MENTION_ID.partition(":")
+    if kind == "role":
+        return f"<@&{ident}> "
+    if kind == "user":
+        return f"<@{ident}> "
+    return ""
+
+
 def fetch_page_html():
     """Load the forum in headless Chromium and return its rendered HTML."""
     last_exc = None
@@ -91,7 +117,6 @@ def fetch_page_html():
                 page = context.new_page()
                 page.goto(FORUM_URL, wait_until="domcontentloaded",
                           timeout=PAGE_LOAD_TIMEOUT_MS)
-                # Give the challenge (if any) and the app time to finish
                 try:
                     page.wait_for_load_state("networkidle", timeout=30000)
                 except Exception:
@@ -120,18 +145,28 @@ def fetch_page_html():
 
 
 def extract_posts(html):
-    """Return an ordered list of {"title": ..., "url": ...} dicts, newest first."""
-    soup = BeautifulSoup(html, "html.parser")
-    posts = []
-    seen = set()
+    """
+    Return an ordered list of {"title": ..., "url": ...} dicts, newest first.
 
-    def add(title, url):
+    Deduplicates by URL: a post's title link, timestamp link, and author link
+    all point at the same URL, so only one entry is kept per post. Timestamp-
+    looking link texts ("7 days ago") are skipped so they can never become
+    titles, and the longest (most informative) remaining text for a URL wins.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    candidates = {}  # key -> {"title": ..., "url": ...}, insertion order = page order
+
+    def add(title, url, key):
         title = clean_title(title)
-        key = title.casefold()
-        if len(title) < 8 or title.casefold() in SKIP_TITLES or key in seen:
+        if not title or len(title) < 8 or title.casefold() in SKIP_TITLES:
             return
-        seen.add(key)
-        posts.append({"title": title, "url": url})
+        if looks_like_timestamp(title):
+            return  # relative-time anchors are decorations, not posts
+        existing = candidates.get(key)
+        if existing is None:
+            candidates[key] = {"title": title, "url": url}
+        elif len(title) > len(existing["title"]):
+            existing["title"] = title  # keep position, use the richer text
 
     # Strategy 1: anchors that point at a specific post/thread inside this forum
     for a in soup.find_all("a", href=True):
@@ -145,20 +180,28 @@ def extract_posts(html):
         if not is_post_link or "?" in href:
             continue
 
-        # Prefer a heading inside the link (the post title); fall back to link text
         heading = a.find(["h1", "h2", "h3", "h4", "h5"])
         title = heading.get_text(" ", strip=True) if heading else a.get_text(" ", strip=True)
 
         url = href if href.startswith("http") else SITE + href
-        add(title, url)
+        add(title, url, key=url.casefold())
 
     # Strategy 2 (fallback): if the site's markup changed and no links matched,
-    # at least track the headline texts of the page.
-    if not posts:
+    # at least track the headline texts of the page (keyed by title).
+    if not candidates:
         for h in soup.find_all(["h2", "h3", "h4"]):
-            add(h.get_text(" ", strip=True), FORUM_URL)
+            text = h.get_text(" ", strip=True)
+            add(text, FORUM_URL, key="title:" + clean_title(text).casefold())
 
-    return posts
+    return list(candidates.values())
+
+
+def post_key(post):
+    """Identity of a post: its URL (fallback posts are keyed by title)."""
+    url = post.get("url", "")
+    if url and url != FORUM_URL:
+        return url.casefold()
+    return "title:" + post["title"].casefold()
 
 
 def send_discord(payload):
@@ -182,9 +225,11 @@ def notify_new_posts(new_posts):
             }
             for p in chunk
         ]
-        payload = {"embeds": embeds}
+        payload = {"embeds": embeds, "allowed_mentions": {"parse": ["users", "roles"]}}
         if i == 0:
-            payload["content"] = f"<@&658555028432355348> {len(new_posts)} new post(s) in the RT Official News forum"
+            payload["content"] = (
+                f"<@&658555028432355348> {len(new_posts)} new post(s) in the RT Official News forum"
+            )
         send_discord(payload)
 
 
@@ -257,8 +302,8 @@ def main():
     if is_first_run:
         state = {"posts": [], "last_new_post_at": today, "last_heartbeat_at": today}
 
-    known_titles = {p["title"].casefold() for p in state["posts"]}
-    new_posts = [p for p in current if p["title"].casefold() not in known_titles]
+    known_keys = {post_key(p) for p in state["posts"]}
+    new_posts = [p for p in current if post_key(p) not in known_keys]
 
     if new_posts:
         state["last_new_post_at"] = today
@@ -271,8 +316,20 @@ def main():
             notify_heartbeat(idle_days, now.strftime("%Y-%m-%d %H:%M"))
             state["last_heartbeat_at"] = today
 
-    # Persist the freshest snapshot
-    state["posts"] = current[:MAX_STORED_POSTS]
+    # Persist the freshest snapshot, carrying over each post's first_seen time
+    prev_first_seen = {}
+    for p in state["posts"]:
+        prev_first_seen.setdefault(post_key(p), p.get("first_seen"))
+
+    state["posts"] = [
+        {
+            "title": p["title"],
+            "url": p["url"],
+            "first_seen": prev_first_seen.get(post_key(p)) or now.isoformat(timespec="seconds"),
+        }
+        for p in current[:MAX_STORED_POSTS]
+    ]
+    state["saved_at"] = now.isoformat(timespec="seconds")
     save_state(state)
 
     if is_first_run:
