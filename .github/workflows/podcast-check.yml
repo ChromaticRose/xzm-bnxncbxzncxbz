@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install requests youtube-transcript-api google-genai
+        run: pip install -U requests youtube-transcript-api google-genai
 
       # ffmpeg (preinstalled on GitHub runners, installed here for safety)
       # is used only to split oversized MP3s for the inline upload limit.
