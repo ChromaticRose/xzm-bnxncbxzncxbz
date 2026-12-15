@@ -1,0 +1,51 @@
+name: Morning Somewhere RvB check
+
+on:
+  schedule:
+    # 17:30 UTC = 12:30 PM EST (1:30 PM EDT in summer).
+    # Deliberately offset from the forum/store watcher (top of the hour)
+    # so the two workflows' state commits never collide.
+    - cron: "30 17 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  podcast-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Only plain HTTP + one small library — no browser needed.
+      - name: Install dependencies
+        run: pip install requests youtube-transcript-api
+
+      # ffmpeg (preinstalled on GitHub runners, listed here for safety)
+      # is used only to split oversized MP3s for the 25 MB upload limit.
+      - name: Ensure ffmpeg
+        run: which ffmpeg || sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Check podcast
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python podcast_check.py
+
+      # Keeps the repo active for GitHub's 60-day rule (any commit counts),
+      # same as the other watcher's .last_check.
+      - name: Save state
+        if: always()
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .last_check_podcast
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .last_check_podcast
+          [ -f podcast_state.json ] && git add podcast_state.json || true
+          git diff --cached --quiet || (git commit -m "podcast watcher update [skip ci]" && git push)
