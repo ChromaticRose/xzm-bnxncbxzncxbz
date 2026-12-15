@@ -3,8 +3,8 @@ Morning Somewhere RvB watcher.
 
 Runs daily. Fetches the podcast's RSS feed, and for each new episode:
   1. Scans title + description for RvB mentions (definite/iffy tiers).
-  2. Downloads the episode MP3 and transcribes it via the free Groq
-     Whisper API, falling back to YouTube auto-captions.
+  2. Downloads the episode MP3 and transcribes it via Google's
+     gemini-transcribe-1 (free tier), falling back to YouTube captions.
   3. Scans the transcript (with per-segment timestamps) for mentions,
      clustering hits less than 5 minutes apart into single mentions.
   4. Sends the agreed Discord notification matrix.
@@ -30,8 +30,7 @@ import requests
 # --- Sources & settings ---------------------------------------------------
 RSS_URL = "https://anchor.fm/s/fd4a2e70/podcast/rss"
 
-GROQ_API_URL = "https://api.groq.com/openai/v1/audio/transcriptions"
-GROQ_MODEL = "whisper-large-v3-turbo"
+GEMINI_MODEL = "gemini-transcribe-1"
 
 STATE_FILE = "podcast_state.json"
 MAX_STORED_EPISODES = 400
@@ -46,10 +45,10 @@ MENTION_GAP_SECONDS = 300      # transcript hits >5 min apart = separate mention
 MENTION_ID = "role:658555028432355348"
 
 DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 
-CHUNK_SECONDS = 540            # 9-minute chunks keep each Groq upload well under 25 MB
-MAX_UPLOAD_BYTES = 24 * 1024 * 1024
+CHUNK_SECONDS = 480            # 8-minute pieces stay well under Gemini's inline size limit
+MAX_UPLOAD_BYTES = 16 * 1024 * 1024
 
 # --- Keyword matching -------------------------------------------------------
 
@@ -185,7 +184,7 @@ def chunk_audio(path, dest_dir):
     """Split an oversized MP3 into CHUNK_SECONDS pieces. Returns [(path, offset_sec)]."""
     if os.path.getsize(path) <= MAX_UPLOAD_BYTES:
         return [(path, 0.0)]
-    say(f"audio exceeds upload limit — splitting into {CHUNK_SECONDS}s chunks")
+    say(f"audio exceeds inline upload limit — splitting into {CHUNK_SECONDS}s chunks")
     subprocess.run(
         ["ffmpeg", "-y", "-i", path, "-f", "segment",
          "-segment_time", str(CHUNK_SECONDS), "-c", "copy",
@@ -198,36 +197,116 @@ def chunk_audio(path, dest_dir):
     say(f"split into {len(chunks)} chunks")
     return chunks
 
-# --- Transcription: Groq primary, YouTube fallback --------------------------------
+# --- Transcription: Gemini primary, YouTube fallback -----------------------------
 
-def groq_transcribe_chunk(path, offset_sec):
+_gemini_client = None
+
+
+def gemini_client():
+    global _gemini_client
+    if _gemini_client is None:
+        from google import genai
+        _gemini_client = genai.Client(api_key=GEMINI_API_KEY)
+    return _gemini_client
+
+
+def _seconds(v):
+    """Best-effort conversion of a timestamp value to seconds."""
+    if isinstance(v, bool):
+        return None
+    if isinstance(v, (int, float)):
+        f = float(v)
+        # Heuristic: real segment times for us are < 1 hour; larger values are ms.
+        return f / 1000.0 if f > 3600 else f
+    if isinstance(v, str):
+        s = v.strip().rstrip("s")
+        try:
+            return float(s)
+        except ValueError:
+            return None
+    return None
+
+
+_START_KEYS = ("startTime", "startOffset", "startTimeOffset", "startOffsetMs",
+               "startMs", "start_ms", "startTimeSeconds")
+_END_KEYS = ("endTime", "endOffset", "endTimeOffset", "endOffsetMs",
+             "endMs", "end_ms", "endTimeSeconds")
+_WORD_KEYS = ("word", "text", "token")
+
+
+def _collect_words(node, words):
+    """Walk the response dict and pull out any {time + word} entries."""
+    if isinstance(node, dict):
+        keys = set(node.keys())
+        start = next((_seconds(node[k]) for k in _START_KEYS
+                      if k in keys and _seconds(node[k]) is not None), None)
+        word = next((node[k] for k in _WORD_KEYS
+                     if isinstance(node.get(k), str) and node[k].strip()), None)
+        if start is not None and word is not None:
+            end = next((_seconds(node[k]) for k in _END_KEYS
+                        if k in keys and _seconds(node[k]) is not None), None)
+            words.append({"start": start, "end": end, "text": word})
+        for v in node.values():
+            _collect_words(v, words)
+    elif isinstance(node, list):
+        for v in node:
+            _collect_words(v, words)
+
+
+def gemini_transcribe_chunk(path, offset_sec):
+    """Transcribe one audio file via Gemini; returns timed segments."""
+    from google.genai import types
+    with open(path, "rb") as f:
+        audio = f.read()
+    say(f"Gemini: sending {os.path.basename(path)} ({len(audio)/1024/1024:.1f} MB)")
     last_err = None
     for attempt in range(1, 3):
         try:
-            with open(path, "rb") as f:
-                resp = requests.post(
-                    GROQ_API_URL,
-                    headers={"Authorization": f"Bearer {GROQ_API_KEY}"},
-                    files={"file": (os.path.basename(path), f, "audio/mpeg")},
-                    data={"model": GROQ_MODEL, "response_format": "verbose_json",
-                          "language": "en"},
-                    timeout=300,
-                )
-            if resp.status_code == 429:
-                raise RuntimeError(f"Groq rate limit: {resp.text[:200]}")
-            resp.raise_for_status()
-            segments = []
-            for seg in resp.json().get("segments", []):
+            resp = gemini_client().models.generate_content(
+                model=GEMINI_MODEL,
+                contents=[types.Part.from_bytes(data=audio, mime_type="audio/mpeg")],
+                config=types.GenerateContentConfig(
+                    audio_transcription_config=types.AudioTranscriptionConfig(
+                        word_timestamp=True,
+                    ),
+                ),
+            )
+            full_text = (resp.text or "").strip()
+            dump = resp.model_dump(exclude_none=True) if hasattr(resp, "model_dump") else {}
+            words = []
+            _collect_words(dump, words)
+            words.sort(key=lambda w: w["start"])
+            if words:
+                # Group words into pseudo-segments for span-based matching.
+                segments, cur = [], []
+                for w in words:
+                    gap = (w["start"] - cur[-1]["end"]) if cur else 0
+                    if cur and (len(cur) >= 12 or gap > 2.0):
+                        segments.append({
+                            "start": cur[0]["start"] + offset_sec,
+                            "end": cur[-1]["end"] + offset_sec,
+                            "text": " ".join(x["text"] for x in cur),
+                        })
+                        cur = []
+                    cur.append(w)
+                    if w["end"] is None:
+                        w["end"] = w["start"] + 0.5
                 segments.append({
-                    "start": float(seg.get("start", 0)) + offset_sec,
-                    "end": float(seg.get("end", 0)) + offset_sec,
-                    "text": seg.get("text", ""),
+                    "start": cur[0]["start"] + offset_sec,
+                    "end": cur[-1]["end"] + offset_sec,
+                    "text": " ".join(x["text"] for x in cur),
                 })
-            say(f"Groq: transcribed {os.path.basename(path)} ({len(segments)} segments)")
-            return segments
+                say(f"Gemini: {len(words)} timed words from {os.path.basename(path)}")
+                return segments
+            if full_text:
+                say("Gemini returned text but no timed words — timestamps unavailable")
+                return [{"start": 0.0, "end": 0.0, "text": full_text}]
+            say(f"Gemini response had no usable text; keys seen: "
+                f"{list(dump.keys())[:10]}")
+            raise RuntimeError("empty Gemini response")
         except Exception as e:
             last_err = e
-            say(f"Groq attempt {attempt} failed: {e}")
+            say(f"Gemini attempt {attempt} failed: {e}")
             if attempt < 2:
                 time.sleep(20)
     raise last_err
@@ -269,14 +348,14 @@ def get_transcript_segments(ep, dest_dir):
         audio_path = download_audio(ep["audio_url"], dest_dir)
         segments = []
         for path, offset in chunk_audio(audio_path, dest_dir):
-            segments.extend(groq_transcribe_chunk(path, offset))
-        return segments, "groq"
-    except Exception as groq_err:
-        say(f"Groq path failed ({groq_err}); trying YouTube fallback")
+            segments.extend(gemini_transcribe_chunk(path, offset))
+        return segments, "gemini"
+    except Exception as gem_err:
+        say(f"Gemini path failed ({gem_err}); trying YouTube fallback")
         try:
             return youtube_fallback_segments(ep["title"], dest_dir), "youtube"
         except Exception as yt_err:
-            raise RuntimeError(f"groq: {groq_err} | youtube: {yt_err}")
+            raise RuntimeError(f"gemini: {gem_err} | youtube: {yt_err}")
 
 # --- Timestamps & clustering --------------------------------------------------------
 
@@ -348,6 +427,10 @@ def describe_mentions(clusters):
     label = "mention" if len(clusters) == 1 else "mentions"
     return f"{label}: " + ", ".join(parts)
 
+
+def transcript_has_times(segments):
+    return any(s["start"] > 0 or s["end"] > 0 for s in segments)
+
 # --- Discord -------------------------------------------------------------------------
 
 def send_discord(payload):
@@ -388,24 +471,9 @@ def make_embed(ep, body_text, footer="Morning Somewhere watcher"):
     }
 
 
-def snippet(hits, segments, width=200):
-    """Pull readable context around matched hits from the raw segment text."""
-    out = []
-    idx = 0
-    lowered = {id(s): normalize(s["text"]) for s in segments}
-    for h in hits[:4]:
-        needle = h["text"]
-        for s in segments:
-            if needle in lowered[id(s)]:
-                i = lowered[id(s)].find(needle)
-                raw = " ".join(s["text"].split())
-                lo = max(0, i - 60)
-                out.append(f"`{fmt_ts(h['time'][0])}` …{raw[max(0,lo-20):lo+len(needle)+80]}…")
-                break
-        idx += 1
-    if not out and hits:
-        out = [f"`{fmt_ts(h['time'][0])}` «{h['text']}»" for h in hits[:4]]
-    return "\n".join(out)
+def snippet(hits, width=200):
+    """Readable fallback lines for matched phrases with their times."""
+    return "\n".join(f"`{fmt_ts(h['time'][0])}` «{h['text']}»" for h in hits[:4])
 
 # --- Notifications per the agreed matrix ----------------------------------------------
 
@@ -418,19 +486,19 @@ def notify_desc_definite(ep, mention_lines, transcript_note):
         body += f"\n\n_{transcript_note}_"
     send_discord(base_payload(
         True,
-        f"{prefix} RvB mentioned in the description of **{ep['title']}**!",
+        f"{prefix}🔴 RvB mentioned in the description of **{ep['title']}**!",
         make_embed(ep, body)))
 
 
 def notify_transcript_definite(ep, clusters, d_hits, i_clusters):
     prefix = mention_prefix()
     body = f"**RvB was said in this episode.**\n\n{describe_mentions(clusters)}"
-    body += f"\n\n{snippet(d_hits, [])}"
+    body += f"\n\n{snippet(d_hits)}"
     if i_clusters:
         body += f"\n\n_Possible also:_ {describe_mentions(i_clusters)}"
     send_discord(base_payload(
         True,
-        f"{prefix} RvB mentioned in **{ep['title']}**!",
+        f"{prefix}🔴 RvB mentioned in **{ep['title']}**!",
         make_embed(ep, body)))
 
 
@@ -439,19 +507,19 @@ def notify_possible(ep, desc_matches, clusters, hits):
     if desc_matches["iffy"]:
         body += f"\n\n_Description says:_ «{'», «'.join(desc_matches['iffy'][:5])}»"
     if clusters:
-        body += f"\n\n{describe_mentions(clusters)}\n{snippet(hits, [])}"
+        body += f"\n\n{describe_mentions(clusters)}\n{snippet(hits)}"
     send_discord(base_payload(
         False,
-        f" Possible RvB mention in **{ep['title']}**",
+        f"🟡 Possible RvB mention in **{ep['title']}**",
         make_embed(ep, body)))
 
 
 def notify_transcript_failure(ep, attempts, final=False):
     note = (f"after {attempts} attempts — scanned description only"
-            if final else f"(attempt {attempts}/{TRANSCRIPT_MAX_ATTEMPTS}; will retry)")
+            if final else f"(attempt {attempts}/3; will retry)")
     send_discord(base_payload(
         False,
-        f" Could not transcribe **{ep['title']}** {note}",
+        f"⚠️ Could not transcribe **{ep['title']}** {note}",
         make_embed(ep, f"Transcription failed {note}. The episode was still "
                        f"scanned via its title and description.")))
 
@@ -461,7 +529,7 @@ def process_episode(ep, rec, today):
     """rec: this episode's state record. Returns updated rec."""
     if rec.get("status") == "sponsor_skip":
         return rec
-    if rec.get("status") == "seen" or rec.get("status") == "give_up":
+    if rec.get("status") in ("seen", "give_up"):
         return rec
 
     say(f"processing: {ep['title']}")
@@ -496,15 +564,21 @@ def process_episode(ep, rec, today):
             return rec
 
     say(f"transcript OK via {src} ({len(segments)} segments)")
+    has_times = transcript_has_times(segments)
     hits = transcript_hits(segments)
     d_clusters = cluster_mentions(hits["definite"])
     i_clusters = cluster_mentions(hits["iffy"])
-    say(f"transcript hits: definite={len(d_clusters)}, iffy={len(i_clusters)}")
+    say(f"transcript hits: definite={len(d_clusters)}, iffy={len(i_clusters)}, "
+        f"timed={has_times}")
+
+    timing_note = None if has_times else "timestamps unavailable from the transcriber"
 
     # Routing per the agreed matrix
     if desc_tier == "definite":
-        if d_clusters:
+        if d_clusters and has_times:
             notify_desc_definite(ep, describe_mentions(d_clusters), None)
+        elif d_clusters:
+            notify_desc_definite(ep, [], timing_note or "spoken mentions found but untimed")
         else:
             notify_desc_definite(ep, [], "no spoken mentions found in the transcript")
         rec["notified"] = True
@@ -512,7 +586,11 @@ def process_episode(ep, rec, today):
         notify_transcript_definite(ep, d_clusters, hits["definite"], i_clusters)
         rec["notified"] = True
     elif desc_tier == "iffy" or i_clusters:
-        notify_possible(ep, desc_matches, i_clusters, hits["iffy"])
+        if i_clusters and not has_times:
+            # Iffy + untimed: still notify as possible, without fake 0:00 stamps.
+            notify_possible(ep, desc_matches, [], hits["iffy"])
+        else:
+            notify_possible(ep, desc_matches, i_clusters, hits["iffy"])
         rec["notified"] = True
     else:
         say("no matches — staying silent")
@@ -520,7 +598,7 @@ def process_episode(ep, rec, today):
     rec["status"] = "seen"
     rec["desc_tier"] = desc_tier
     rec["transcript_source"] = src
-    rec["mentions"] = [fmt_ts(c["t0"]) for c in d_clusters]
+    rec["mentions"] = [fmt_ts(c["t0"]) for c in d_clusters] if has_times else []
     return rec
 
 # --- Heartbeat -----------------------------------------------------------------------------
@@ -538,7 +616,7 @@ def maybe_heartbeat(state, today):
     if idle >= HEARTBEAT_DAYS and since >= HEARTBEAT_DAYS:
         say(f"heartbeat due (no new episodes in {idle} days)")
         send_discord(base_payload(False, (
-            f" **Podcast watcher heartbeat** — still running. No new Morning Somewhere "
+            f"🫀 **Podcast watcher heartbeat** — still running. No new Morning Somewhere "
             f"episodes in {idle} day(s). If these stop arriving, check the repo's Actions tab.")))
         state["last_heartbeat_at"] = today
 
@@ -563,9 +641,9 @@ def main():
 
     first_run = not state.get("episodes_have_been_saved")
 
-    # 1. Retry pending / give-up-eligible episodes from previous runs
+    # 1. Retry pending episodes from previous runs
     for rec in state["episodes"]:
-        if rec.get("status") in ("pending",):
+        if rec.get("status") == "pending":
             ep = next((e for e in episodes if e["id"] == rec["id"]), None)
             if ep:
                 process_episode(ep, rec, today)
