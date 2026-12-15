@@ -32,10 +32,20 @@ jobs:
       - name: Install Playwright browser
         run: python -m playwright install --with-deps chromium
 
+      # ── Source 1: the forum ────────────────────────────────────────────
       - name: Check forum
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python check.py
+        run: python check.py forum
+
+      # ── Source 2: the store ─────────────────────────────────────────────
+      # 'if: always()' means the store still gets checked even when the
+      # forum step above failed (e.g. challenge hiccup).
+      - name: Check store
+        if: always()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python check.py store
 
       # Writes a fresh timestamp EVERY run so the repo always has recent
       # activity. This prevents GitHub's 60-day "inactive repo" auto-disable
