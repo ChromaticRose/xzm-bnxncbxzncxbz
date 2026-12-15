@@ -2,13 +2,6 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
-      "id": "b1c40c18-0d70-4b90-a7c7-1c529e6d06f7",
-      "title": "2026.12.11: Reclaimed Vinyl",
-      "published": "2026-12-11",
-      "status": "baseline",
-      "first_seen": "2026-12-15T09:25:26+00:00"
-    },
-    {
       "id": "aedbb54c-15aa-44bf-8637-dccdeba769fa",
       "title": "2026.12.10: Taxis Are The New Prostitutes",
       "published": "2026-12-10",
@@ -5384,20 +5377,6 @@
       "status": "baseline",
       "first_seen": "2026-12-15T09:25:26+00:00"
     },
-    {
-      "id": "aa02d412-aee3-41ca-89fd-9335a7c27946",
-      "title": "2026.12.14: Battle Damage",
-      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-14-Battle-Damage-e3u76aj",
-      "published": "2026-12-14",
-      "first_seen": "2026-12-15T09:28:57+00:00",
-      "status": "seen",
-      "attempts": 1,
-      "last_error": "gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-transcribe-1 is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}} | youtube: \nCould no",
-      "warned": true,
-      "desc_tier": null,
-      "transcript_source": "gemini",
-      "mentions": []
-    }
   ],
   "episodes_have_been_saved": true,
   "last_new_episode_at": "2026-12-15",
