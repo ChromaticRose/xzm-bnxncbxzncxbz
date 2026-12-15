@@ -4,7 +4,8 @@ Morning Somewhere RvB watcher.
 Runs daily. Fetches the podcast's RSS feed, and for each new episode:
   1. Scans title + description for RvB mentions (definite/iffy tiers).
   2. Downloads the episode MP3 and transcribes it via Google's
-     gemini-transcribe-1 (free tier), falling back to YouTube captions.
+     gemini-transcribe-1 (free tier), using the Files API +
+     Interactions route (the model's supported API).
   3. Scans the transcript (with per-segment timestamps) for mentions,
      clustering hits less than 5 minutes apart into single mentions.
   4. Sends the agreed Discord notification matrix.
@@ -15,11 +16,9 @@ podcast_state.json (committed back by the workflow).
 
 import datetime as dt
 import email.utils
-import glob
 import json
 import os
 import re
-import subprocess
 import sys
 import tempfile
 import time
@@ -34,10 +33,9 @@ GEMINI_MODEL = "gemini-transcribe-1"
 
 STATE_FILE = "podcast_state.json"
 MAX_STORED_EPISODES = 1500   # must exceed total feed size so old entries are never trimmed
-BASELINE_COUNT = 30            # episodes recorded silently on the very first run
 EMBED_COLOR = 0x6D4AFF
 
-HEARTBEAT_DAYS = 7             # quiet-stretch "still alive" message cadence
+HEARTBEAT_DAYS = 14            # quiet-stretch "still alive" message cadence
 TRANSCRIPT_MAX_ATTEMPTS = 3    # failed transcript attempts before giving up
 MENTION_GAP_SECONDS = 300      # transcript hits >5 min apart = separate mentions
 
@@ -46,9 +44,6 @@ MENTION_ID = "role:658555028432355348"
 
 DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-
-CHUNK_SECONDS = 480            # 8-minute pieces stay well under Gemini's inline size limit
-MAX_UPLOAD_BYTES = 16 * 1024 * 1024
 
 # --- Keyword matching -------------------------------------------------------
 
@@ -164,7 +159,7 @@ def save_state(state, now_iso):
         json.dump(state, f, indent=2)
         f.write("\n")
 
-# --- Audio download & chunking ---------------------------------------------------
+# --- Audio download ------------------------------------------------------------
 
 def download_audio(url, dest_dir):
     say(f"downloading audio: {url}")
@@ -179,25 +174,7 @@ def download_audio(url, dest_dir):
     say(f"downloaded {size/1024/1024:.1f} MB")
     return path
 
-
-def chunk_audio(path, dest_dir):
-    """Split an oversized MP3 into CHUNK_SECONDS pieces. Returns [(path, offset_sec)]."""
-    if os.path.getsize(path) <= MAX_UPLOAD_BYTES:
-        return [(path, 0.0)]
-    say(f"audio exceeds inline upload limit — splitting into {CHUNK_SECONDS}s chunks")
-    subprocess.run(
-        ["ffmpeg", "-y", "-i", path, "-f", "segment",
-         "-segment_time", str(CHUNK_SECONDS), "-c", "copy",
-         os.path.join(dest_dir, "chunk_%03d.mp3")],
-        check=True, capture_output=True,
-    )
-    chunks = []
-    for i, p in enumerate(sorted(glob.glob(os.path.join(dest_dir, "chunk_*.mp3")))):
-        chunks.append((p, i * CHUNK_SECONDS))
-    say(f"split into {len(chunks)} chunks")
-    return chunks
-
-# --- Transcription: Gemini primary, YouTube fallback -----------------------------
+# --- Transcription: Gemini Transcribe via Files API + Interactions ----------------
 
 _gemini_client = None
 
@@ -206,7 +183,11 @@ def gemini_client():
     global _gemini_client
     if _gemini_client is None:
         from google import genai
-        _gemini_client = genai.Client(api_key=GEMINI_API_KEY)
+        # The Transcribe models live on the v1beta API surface.
+        _gemini_client = genai.Client(
+            api_key=GEMINI_API_KEY,
+            http_options={"api_version": "v1beta"},
+        )
     return _gemini_client
 
 
@@ -253,34 +234,35 @@ def _collect_words(node, words):
             _collect_words(v, words)
 
 
-def gemini_transcribe_chunk(path, offset_sec):
-    """Transcribe one audio file via Gemini; returns timed segments."""
-    from google.genai import types
-    with open(path, "rb") as f:
-        audio = f.read()
-    say(f"Gemini: sending {os.path.basename(path)} ({len(audio)/1024/1024:.1f} MB)")
+def gemini_transcribe(path):
+    """Transcribe one audio file via the Gemini Transcribe API.
+    Returns timed segments (or a single untimed segment if the API
+    returns text without timing data)."""
+    say(f"Gemini: uploading {os.path.basename(path)} "
+        f"({os.path.getsize(path)/1024/1024:.1f} MB)")
     last_err = None
     for attempt in range(1, 3):
         try:
+            audio_file = gemini_client().files.upload(file=path)
+            input_block = [{"type": "audio", "uri": audio_file.uri,
+                            "mime_type": audio_file.mime_type or "audio/mpeg"}]
             try:
-                resp = gemini_client().models.generate_content(
+                resp = gemini_client().interactions.create(
                     model=GEMINI_MODEL,
-                    contents=[types.Part.from_bytes(data=audio, mime_type="audio/mpeg")],
-                    config=types.GenerateContentConfig(
-                        audio_transcription_config=types.AudioTranscriptionConfig(
-                            word_timestamp=True,
-                        ),
-                    ),
+                    input=input_block,
+                    generation_config={"transcription_config": {
+                        "timestamp_granularities": ["word"]}},
                 )
             except Exception as cfg_err:
-                if "audioTranscriptionConfig" not in str(cfg_err):
+                msg = str(cfg_err).lower()
+                if "transcription" not in msg and "timestamp" not in msg \
+                        and "generation_config" not in msg and "invalid" not in msg:
                     raise
-                say("word-timestamp config not supported by this API — trying plain transcription")
-                resp = gemini_client().models.generate_content(
-                    model=GEMINI_MODEL,
-                    contents=[types.Part.from_bytes(data=audio, mime_type="audio/mpeg")],
-                )
-            full_text = (resp.text or "").strip()
+                say("word-timestamp config rejected — trying plain transcription")
+                resp = gemini_client().interactions.create(
+                    model=GEMINI_MODEL, input=input_block)
+            text = (getattr(resp, "output_text", None)
+                    or getattr(resp, "text", "") or "").strip()
             dump = resp.model_dump(exclude_none=True) if hasattr(resp, "model_dump") else {}
             words = []
             _collect_words(dump, words)
@@ -292,24 +274,24 @@ def gemini_transcribe_chunk(path, offset_sec):
                     gap = (w["start"] - cur[-1]["end"]) if cur else 0
                     if cur and (len(cur) >= 12 or gap > 2.0):
                         segments.append({
-                            "start": cur[0]["start"] + offset_sec,
-                            "end": cur[-1]["end"] + offset_sec,
+                            "start": cur[0]["start"],
+                            "end": cur[-1]["end"],
                             "text": " ".join(x["text"] for x in cur),
                         })
                         cur = []
                     cur.append(w)
-                    if w["end"] is None:
+                    if w.get("end") is None:
                         w["end"] = w["start"] + 0.5
                 segments.append({
-                    "start": cur[0]["start"] + offset_sec,
-                    "end": cur[-1]["end"] + offset_sec,
+                    "start": cur[0]["start"],
+                    "end": cur[-1]["end"],
                     "text": " ".join(x["text"] for x in cur),
                 })
                 say(f"Gemini: {len(words)} timed words from {os.path.basename(path)}")
                 return segments
-            if full_text:
+            if text:
                 say("Gemini returned text but no timed words — timestamps unavailable")
-                return [{"start": 0.0, "end": 0.0, "text": full_text}]
+                return [{"start": 0.0, "end": 0.0, "text": text}]
             say(f"Gemini response had no usable text; keys seen: "
                 f"{list(dump.keys())[:10]}")
             raise RuntimeError("empty Gemini response")
@@ -321,50 +303,10 @@ def gemini_transcribe_chunk(path, offset_sec):
     raise last_err
 
 
-def youtube_fallback_segments(title, dest_dir):
-    """
-    Best-effort fallback: find the episode's YouTube video via search-page HTML,
-    then pull its auto-generated captions. Returns segments or raises.
-    """
-    from youtube_transcript_api import YouTubeTranscriptApi
-    query = "morning somewhere " + re.sub(r"[^\w\s]", " ", title)[:80]
-    resp = requests.get(
-        "https://www.youtube.com/results",
-        params={"search_query": query},
-        headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"},
-        timeout=30,
-    )
-    resp.raise_for_status()
-    m = re.search(r'"videoId":"([\w-]{11})"', resp.text)
-    if not m:
-        raise RuntimeError("could not find a YouTube video id in search results")
-    video_id = m.group(1)
-    say(f"YouTube fallback: video {video_id}")
-    try:  # library interface differs across versions — try both
-        raw = YouTubeTranscriptApi.get_transcript(video_id, languages=["en"])
-    except AttributeError:
-        fetched = YouTubeTranscriptApi().fetch(video_id, languages=["en"])
-        raw = [{"text": s.text, "start": s.start, "duration": s.duration}
-               for s in fetched]
-    return [{"start": float(s["start"]),
-             "end": float(s["start"]) + float(s.get("duration", 0)),
-             "text": s["text"]} for s in raw]
-
-
 def get_transcript_segments(ep, dest_dir):
     """Returns (segments, source_name) or raises RuntimeError."""
-    try:
-        audio_path = download_audio(ep["audio_url"], dest_dir)
-        segments = []
-        for path, offset in chunk_audio(audio_path, dest_dir):
-            segments.extend(gemini_transcribe_chunk(path, offset))
-        return segments, "gemini"
-    except Exception as gem_err:
-        say(f"Gemini path failed ({gem_err}); trying YouTube fallback")
-        try:
-            return youtube_fallback_segments(ep["title"], dest_dir), "youtube"
-        except Exception as yt_err:
-            raise RuntimeError(f"gemini: {gem_err} | youtube: {yt_err}")
+    audio_path = download_audio(ep["audio_url"], dest_dir)
+    return gemini_transcribe(audio_path), "gemini"
 
 # --- Timestamps & clustering --------------------------------------------------------
 
@@ -625,7 +567,7 @@ def maybe_heartbeat(state, today):
     if idle >= HEARTBEAT_DAYS and since >= HEARTBEAT_DAYS:
         say(f"heartbeat due (no new episodes in {idle} days)")
         send_discord(base_payload(False, (
-            f" **Podcast watcher heartbeat** — still running. No new Morning Somewhere "
+            f"🫀 **Podcast watcher heartbeat** — still running. No new Morning Somewhere "
             f"episodes in {idle} day(s). If these stop arriving, check the repo's Actions tab.")))
         state["last_heartbeat_at"] = today
 
@@ -642,7 +584,7 @@ def main():
         say(f"feed fetched OK: {len(episodes)} episodes in feed")
     except Exception as e:
         say(f"FEED FETCH FAILED: {e}")
-        send_discord(base_payload(False, f" Podcast watcher could not load the RSS feed: `{e}`"))
+        send_discord(base_payload(False, f"⚠️ Podcast watcher could not load the RSS feed: `{e}`"))
         sys.exit(1)
 
     state = load_state(today)
@@ -656,12 +598,11 @@ def main():
     known_dates = [r.get("published") for r in state["episodes"] if r.get("published")]
     cutoff = max(known_dates) if known_dates else None
 
-    # 1. Retry pending episodes from previous runs (recent ones only)
+    # 1. Retry pending episodes from previous runs (always retried, whatever
+    #    their age — a genuinely new episode that failed transcription must
+    #    never be silently dropped).
     for rec in state["episodes"]:
         if rec.get("status") == "pending":
-            if cutoff and (rec.get("published") or "") < cutoff:
-                rec["status"] = "give_up"   # stale backlog entry — retire silently
-                continue
             ep = next((e for e in episodes if e["id"] == rec["id"]), None)
             if ep:
                 process_episode(ep, rec, today)
