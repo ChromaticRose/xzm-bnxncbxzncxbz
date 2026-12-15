@@ -23,19 +23,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      # Only plain HTTP + one small library — no browser needed.
       - name: Install dependencies
-        run: pip install requests youtube-transcript-api
+        run: pip install requests youtube-transcript-api google-genai
 
-      # ffmpeg (preinstalled on GitHub runners, listed here for safety)
-      # is used only to split oversized MP3s for the 25 MB upload limit.
+      # ffmpeg (preinstalled on GitHub runners, installed here for safety)
+      # is used only to split oversized MP3s for the inline upload limit.
       - name: Ensure ffmpeg
         run: which ffmpeg || sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Check podcast
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python podcast_check.py
 
       # Keeps the repo active for GitHub's 60-day rule (any commit counts),
