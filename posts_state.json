@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "title": "Halofest",
+      "url": "https://roosterteeth.com/community/forum/rt-official-news/5914198",
+      "first_seen": "2026-12-15T05:34:37+00:00"
+    },
+    {
       "title": "New RTAA, Sponsor Chat and More",
       "url": "https://roosterteeth.com/community/forum/rt-official-news/5913981",
       "first_seen": "2026-12-15T05:33:15+00:00"
@@ -98,5 +103,5 @@
   ],
   "last_new_post_at": "2026-12-15",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-15T05:33:15+00:00"
+  "saved_at": "2026-12-15T05:34:37+00:00"
 }
