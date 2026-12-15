@@ -41,7 +41,7 @@ BASE_BACKOFF_SECONDS = 15    # waits grow: 15s, 30s...
 HEARTBEAT_DAYS = 14
 
 # Optional: Discord ID to ping on new posts. Set "user:<id>" or "role:<id>".
-MENTION_ID = ""  # e.g. "role:658555028432355348" or "user:123456789012345678"
+MENTION_ID = "role:658555028432355348"  # e.g. "role:658555028432355348" or "user:123456789012345678"
 
 WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 
@@ -228,7 +228,7 @@ def notify_new_posts(new_posts):
         payload = {"embeds": embeds, "allowed_mentions": {"parse": ["users", "roles"]}}
         if i == 0:
             payload["content"] = (
-                f"<@&658555028432355348> {len(new_posts)} new post(s) in the RT Official News forum"
+                f"{mention_prefix()}{len(new_posts)} new post(s) in the RT Official News forum"
             )
         send_discord(payload)
 
