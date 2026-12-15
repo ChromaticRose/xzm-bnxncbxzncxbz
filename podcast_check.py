@@ -33,7 +33,7 @@ RSS_URL = "https://anchor.fm/s/fd4a2e70/podcast/rss"
 GEMINI_MODEL = "gemini-transcribe-1"
 
 STATE_FILE = "podcast_state.json"
-MAX_STORED_EPISODES = 400
+MAX_STORED_EPISODES = 1500   # must exceed total feed size so old entries are never trimmed
 BASELINE_COUNT = 30            # episodes recorded silently on the very first run
 EMBED_COLOR = 0x6D4AFF
 
@@ -262,15 +262,24 @@ def gemini_transcribe_chunk(path, offset_sec):
     last_err = None
     for attempt in range(1, 3):
         try:
-            resp = gemini_client().models.generate_content(
-                model=GEMINI_MODEL,
-                contents=[types.Part.from_bytes(data=audio, mime_type="audio/mpeg")],
-                config=types.GenerateContentConfig(
-                    audio_transcription_config=types.AudioTranscriptionConfig(
-                        word_timestamp=True,
+            try:
+                resp = gemini_client().models.generate_content(
+                    model=GEMINI_MODEL,
+                    contents=[types.Part.from_bytes(data=audio, mime_type="audio/mpeg")],
+                    config=types.GenerateContentConfig(
+                        audio_transcription_config=types.AudioTranscriptionConfig(
+                            word_timestamp=True,
+                        ),
                     ),
-                ),
-            )
+                )
+            except Exception as cfg_err:
+                if "audioTranscriptionConfig" not in str(cfg_err):
+                    raise
+                say("word-timestamp config not supported by this API — trying plain transcription")
+                resp = gemini_client().models.generate_content(
+                    model=GEMINI_MODEL,
+                    contents=[types.Part.from_bytes(data=audio, mime_type="audio/mpeg")],
+                )
             full_text = (resp.text or "").strip()
             dump = resp.model_dump(exclude_none=True) if hasattr(resp, "model_dump") else {}
             words = []
@@ -616,7 +625,7 @@ def maybe_heartbeat(state, today):
     if idle >= HEARTBEAT_DAYS and since >= HEARTBEAT_DAYS:
         say(f"heartbeat due (no new episodes in {idle} days)")
         send_discord(base_payload(False, (
-            f"🫀 **Podcast watcher heartbeat** — still running. No new Morning Somewhere "
+            f" **Podcast watcher heartbeat** — still running. No new Morning Somewhere "
             f"episodes in {idle} day(s). If these stop arriving, check the repo's Actions tab.")))
         state["last_heartbeat_at"] = today
 
@@ -641,20 +650,32 @@ def main():
 
     first_run = not state.get("episodes_have_been_saved")
 
-    # 1. Retry pending episodes from previous runs
+    # Backlog guard: an episode only counts as "new" if its publish date is
+    # at least as recent as the newest episode already in state. Old feed
+    # entries can never be swept as new, even if state is lost.
+    known_dates = [r.get("published") for r in state["episodes"] if r.get("published")]
+    cutoff = max(known_dates) if known_dates else None
+
+    # 1. Retry pending episodes from previous runs (recent ones only)
     for rec in state["episodes"]:
         if rec.get("status") == "pending":
+            if cutoff and (rec.get("published") or "") < cutoff:
+                rec["status"] = "give_up"   # stale backlog entry — retire silently
+                continue
             ep = next((e for e in episodes if e["id"] == rec["id"]), None)
             if ep:
                 process_episode(ep, rec, today)
 
     # 2. New episodes (oldest first so notifications arrive in order)
-    new_eps = [e for e in reversed(episodes) if e["id"] not in by_id]
+    new_eps = [e for e in reversed(episodes)
+               if e["id"] not in by_id
+               and (cutoff is None or (e["published"] or "") >= cutoff)]
     if first_run:
-        say(f"first run: storing {min(len(episodes), BASELINE_COUNT)} episodes as baseline, "
+        say(f"first run: storing all {len(episodes)} feed episodes as baseline, "
             f"no notifications")
-        for e in episodes[:BASELINE_COUNT]:
-            by_id[e["id"]] = {"id": e["id"], "title": e["title"], "status": "baseline",
+        for e in episodes:
+            by_id[e["id"]] = {"id": e["id"], "title": e["title"],
+                              "published": e["published"], "status": "baseline",
                               "first_seen": now_iso}
         new_eps = []
     for ep in new_eps:
