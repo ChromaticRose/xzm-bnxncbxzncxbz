@@ -633,8 +633,13 @@ def main():
         if rec["status"] in ("seen", "give_up", "sponsor_skip", "baseline"):
             state["last_new_episode_at"] = today
 
-    # 3. Persist trimmed state
-    state["episodes"] = list(by_id.values())[-MAX_STORED_EPISODES:]
+    # 3. Persist trimmed state (sorted newest-first so the file reads
+    #    chronologically top-down)
+    state["episodes"] = sorted(
+        state["episodes"],
+        key=lambda r: (r.get("published") or ""),
+        reverse=True,
+    )[:MAX_STORED_EPISODES]
     state["episodes_have_been_saved"] = True
     maybe_heartbeat(state, today)
     save_state(state, now_iso)
