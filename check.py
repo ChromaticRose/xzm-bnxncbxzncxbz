@@ -2,6 +2,11 @@
 Watches the Rooster Teeth "Official News" forum AND the RT Store for updates,
 posting new entries to Discord.
 
+Usage:
+    python check.py          # checks both (used for local testing)
+    python check.py forum    # forum only (workflow step 1)
+    python check.py store    # store only (workflow step 2)
+
 - Forum is fetched via Playwright (headless Chromium) because the site sits
   behind a JavaScript bot-challenge that plain HTTP clients cannot pass.
 - Store is a normal Shopify collection page, fetched with plain requests.
@@ -9,6 +14,9 @@ posting new entries to Discord.
 Items on both sources are identified by URL. Run manually or via GitHub Actions
 (see .github/workflows/forum-check.yml). State is kept in posts_state.json,
 which the workflow commits back to the repo.
+
+Log output for each source is wrapped in a banner and every line is tagged
+([FORUM]/[STORE]) so the Actions log is easy to read.
 """
 
 import datetime as dt
@@ -31,7 +39,8 @@ STORE_SITE = "https://store.roosterteeth.com"
 STORE_PRODUCT_PATH = "/products/"
 
 STATE_FILE = "posts_state.json"
-DEBUG_FILE = "debug_last_page.html"
+DEBUG_FORUM_FILE = "debug_forum_last_page.html"
+DEBUG_STORE_FILE = "debug_store_last_page.html"
 MAX_STORED_POSTS = 100
 MAX_STORED_PRODUCTS = 200
 EMBED_COLOR = 0x6D4AFF  # purple
@@ -110,6 +119,23 @@ def mention_prefix():
     return ""
 
 
+# --- Logging helpers ------------------------------------------------------
+
+TAG = {"forum": "[FORUM]", "store": "[STORE]"}
+
+
+def banner(source, label):
+    width = 46
+    line = "═" * width
+    print(f"\n╔{line}╗")
+    print(f"║ {label:^{width}} ║")
+    print(f"╚{line}╝")
+
+
+def say(source, msg):
+    print(f"{TAG[source]} {msg}")
+
+
 # --- Fetching -----------------------------------------------------------
 
 def fetch_forum_html():
@@ -140,17 +166,17 @@ def fetch_forum_html():
                 page_title = page.title()
                 browser.close()
 
-            print(f"Forum fetched OK: url={final_url} title={page_title!r} bytes={len(html)}")
+            say("forum", f"fetched OK: url={final_url} title={page_title!r} bytes={len(html)}")
             if "vercel" in html[:2000].lower() and len(html) < 6000:
-                raise RuntimeError("Got what looks like a challenge page, not the forum")
+                raise RuntimeError("got what looks like a challenge page, not the forum")
             return html
 
         except Exception as e:
             last_exc = e
-            print(f"Forum attempt {attempt} failed: {e}")
+            say("forum", f"attempt {attempt} failed: {e}")
             if attempt < FETCH_ATTEMPTS:
                 wait = BASE_BACKOFF_SECONDS * (2 ** (attempt - 1))
-                print(f"Waiting {wait}s before retry...")
+                say("forum", f"waiting {wait}s before retry...")
                 time.sleep(wait)
     raise last_exc
 
@@ -164,14 +190,14 @@ def fetch_store_html():
             if resp.status_code in (429,) or 500 <= resp.status_code < 600:
                 raise requests.HTTPError(f"{resp.status_code} error", response=resp)
             resp.raise_for_status()
-            print(f"Store fetched OK: HTTP {resp.status_code} bytes={len(resp.text)}")
+            say("store", f"fetched OK: HTTP {resp.status_code} bytes={len(resp.text)}")
             return resp.text
         except requests.RequestException as e:
             last_exc = e
-            print(f"Store attempt {attempt} failed: {e}")
+            say("store", f"attempt {attempt} failed: {e}")
             if attempt < FETCH_ATTEMPTS:
                 wait = BASE_BACKOFF_SECONDS * (2 ** (attempt - 1))
-                print(f"Waiting {wait}s before retry...")
+                say("store", f"waiting {wait}s before retry...")
                 time.sleep(wait)
     raise last_exc
 
@@ -232,19 +258,16 @@ def extract_products(html):
         href = a.get("href", "")
         if STORE_PRODUCT_PATH not in href:
             continue
-        # Normalize to full URL and drop query/fragment for identity
         if href.startswith("http"):
             url = href
         else:
             url = STORE_SITE + (href if href.startswith("/") else "/" + href)
         base_url = url.split("?")[0].split("#")[0]
 
-        # Prefer a real heading inside the link (the product name)
         heading = a.find(["h1", "h2", "h3", "h4", "h5"])
         if heading:
             title = clean_title(heading.get_text(" ", strip=True))
         else:
-            # Strip "Sold Out" badges and prices from raw link text
             title = SOLD_OUT_RE.sub("", a.get_text(" ", strip=True))
             title = clean_title(PRICE_RE.sub("", title))
 
@@ -260,13 +283,14 @@ def extract_products(html):
 
 def send_discord(payload):
     if not WEBHOOK_URL:
-        print("No DISCORD_WEBHOOK_URL set. Would have sent:", payload)
+        say("forum" if "forum" in str(payload).lower() else "store",
+            f"(no webhook set) would have sent: {payload}")
         return
     r = requests.post(WEBHOOK_URL, json=payload, timeout=30)
     r.raise_for_status()
 
 
-def _notify_group(new_items, content_line, footer):
+def _notify_group(new_items, content_line, footer, source):
     for i in range(0, len(new_items), 10):  # Discord allows max 10 embeds/message
         chunk = new_items[i : i + 10]
         embeds = [
@@ -287,13 +311,15 @@ def _notify_group(new_items, content_line, footer):
 def notify_new_posts(new_posts):
     _notify_group(new_posts,
                   f"{mention_prefix()}{len(new_posts)} new post(s) in the RT Official News forum",
-                  "RT Official News watcher")
+                  "RT Official News watcher",
+                  "forum")
 
 
 def notify_new_products(new_products):
     _notify_group(new_products,
                   f"{mention_prefix()}{len(new_products)} new product(s) added to the RT Store",
-                  "RT Store watcher")
+                  "RT Store watcher",
+                  "store")
 
 
 def notify_heartbeat(days_idle, checked_at):
@@ -358,130 +384,157 @@ def carry_forward_first_seen(old_items, key_func, new_items, now_iso):
     ]
 
 
-def dump_debug(html, text_sample_limit=600):
+def dump_debug(source, html, debug_file, text_sample_limit=600):
     try:
-        with open(DEBUG_FILE, "w") as f:
+        with open(debug_file, "w") as f:
             f.write(html)
-        print(f"Debug: full page saved to {DEBUG_FILE} ({len(html)} bytes)")
+        say(source, f"debug: full page saved to {debug_file} ({len(html)} bytes)")
     except OSError as e:
-        print(f"Debug: could not save debug file: {e}")
+        say(source, f"debug: could not save debug file: {e}")
 
     soup = BeautifulSoup(html, "html.parser")
-    print(f"Debug: page <title> = {soup.title.string if soup.title else None!r}")
-    print(f"Debug: number of <a> links on page = {len(soup.find_all('a'))}")
+    say(source, f"debug: page <title> = {soup.title.string if soup.title else None!r}")
+    say(source, f"debug: number of <a> links on page = {len(soup.find_all('a'))}")
     headings = [" ".join(h.get_text().split())[:60] for h in soup.find_all(["h1", "h2", "h3", "h4"])][:20]
-    print(f"Debug: first headings: {headings}")
+    say(source, f"debug: first headings: {headings}")
     text_sample = " ".join(soup.get_text(" ", strip=True).split())[:text_sample_limit]
-    print(f"Debug: first {text_sample_limit} chars of text: {text_sample!r}")
+    say(source, f"debug: first {text_sample_limit} chars of text: {text_sample!r}")
+
+
+# --- Per-source check runs -------------------------------------------------
+
+def check_forum(state, now):
+    """Returns (state, new_posts, error_occurred)."""
+    source = "forum"
+    try:
+        html = fetch_forum_html()
+    except Exception as e:
+        say(source, f"fetch failed entirely: {e}")
+        send_discord({"content": f"⚠️ Could not load the forum page: `{e}`"})
+        return state, [], True
+
+    current = extract_posts(html)
+    if not current:
+        msg = "Could not extract any forum posts — layout may have changed."
+        say(source, msg)
+        dump_debug(source, html, DEBUG_FORUM_FILE)
+        send_discord({"content": f"⚠️ {msg}\n(check the run log for debug details)"})
+        return state, [], True
+
+    now_iso = now.isoformat(timespec="seconds")
+    today = iso(now)
+
+    known = {post_key(p) for p in state.get("posts", [])}
+    new_posts = [p for p in current if post_key(p) not in known]
+
+    state["posts"] = carry_forward_first_seen(
+        state.get("posts", []), post_key, current[:MAX_STORED_POSTS], now_iso
+    )
+    state["posts_have_been_saved"] = True
+    if new_posts:
+        state["last_new_post_at"] = today
+        state["last_heartbeat_at"] = today
+        for p in new_posts:
+            say(source, f"NEW POST: {p['title']}")
+
+    return state, new_posts, False
+
+
+def check_store(state, now):
+    """Returns (state, new_products, error_occurred)."""
+    source = "store"
+    try:
+        html = fetch_store_html()
+    except Exception as e:
+        say(source, f"fetch failed entirely: {e}")
+        send_discord({"content": f" Could not load the store page: `{e}`"})
+        return state, [], True
+
+    current = extract_products(html)
+    if not current:
+        msg = "Could not extract any store products — layout may have changed."
+        say(source, msg)
+        dump_debug(source, html, DEBUG_STORE_FILE)
+        send_discord({"content": f" {msg}\n(check the run log for debug details)"})
+        return state, [], True
+
+    now_iso = now.isoformat(timespec="seconds")
+    today = iso(now)
+
+    known = {product_key(p) for p in state.get("products", [])}
+    new_products = [p for p in current if product_key(p) not in known]
+
+    state["products"] = carry_forward_first_seen(
+        state.get("products", []), product_key, current[:MAX_STORED_PRODUCTS], now_iso
+    )
+    if new_products:
+        state["last_new_product_at"] = today
+        state["last_heartbeat_at"] = today
+        for p in new_products:
+            say(source, f"NEW PRODUCT: {p['title']}")
+
+    return state, new_products, False
 
 
 # --- Main ------------------------------------------------------------------
 
 def main():
+    source_arg = sys.argv[1] if len(sys.argv) > 1 else "all"
+    if source_arg not in ("all", "forum", "store"):
+        print(f"Unknown source: {source_arg!r} (use 'forum', 'store', or 'all')")
+        sys.exit(2)
+
     now = utcnow()
-    today = iso(now)
     now_iso = now.isoformat(timespec="seconds")
-    error_occurred = False
-
-    # Fetch + extract both sources independently
-    current_posts, current_products = None, None
-
-    try:
-        forum_html = fetch_forum_html()
-        current_posts = extract_posts(forum_html)
-        if not current_posts:
-            msg = "Could not extract any forum posts — layout may have changed."
-            print(msg)
-            dump_debug(forum_html)
-            send_discord({"content": f" {msg}\n(check the run log for debug details)"})
-            current_posts = None
-            error_occurred = True
-    except Exception as e:
-        print(f"Forum fetch failed entirely: {e}")
-        send_discord({"content": f" Could not load the forum page: `{e}`"})
-        error_occurred = True
-
-    try:
-        store_html = fetch_store_html()
-        current_products = extract_products(store_html)
-        if not current_products:
-            msg = "Could not extract any store products — layout may have changed."
-            print(msg)
-            dump_debug(store_html)
-            send_discord({"content": f" {msg}\n(check the run log for debug details)"})
-            current_products = None
-            error_occurred = True
-    except Exception as e:
-        print(f"Store fetch failed entirely: {e}")
-        send_discord({"content": f" Could not load the store page: `{e}`"})
-        error_occurred = True
+    today = iso(now)
 
     state = load_state()
     is_fresh_file = state is None
     if is_fresh_file:
         state = {"posts": [], "last_new_post_at": today, "last_heartbeat_at": today}
 
-    # Posts: first run for posts = no prior "posts" snapshot recorded
+    error_occurred = False
     first_posts_run = not state.get("posts_have_been_saved")
-    new_posts = []
-    if current_posts is not None:
-        known = {post_key(p) for p in state.get("posts", [])}
-        new_posts = [p for p in current_posts if post_key(p) not in known]
-        state["posts"] = carry_forward_first_seen(
-            state.get("posts", []), post_key, current_posts[:MAX_STORED_POSTS], now_iso
-        )
-        state["posts_have_been_saved"] = True
-        if new_posts:
-            state["last_new_post_at"] = today
-            state["last_heartbeat_at"] = today
-
-    # Products: first run = no "products" key yet → baseline, no notifications
     first_products_run = "products" not in state
-    new_products = []
-    if current_products is not None:
-        known = {product_key(p) for p in state.get("products", [])}
-        new_products = [p for p in current_products if product_key(p) not in known]
-        state["products"] = carry_forward_first_seen(
-            state.get("products", []), product_key, current_products[:MAX_STORED_PRODUCTS], now_iso
-        )
+
+    if source_arg in ("all", "forum"):
+        banner("forum", "FORUM CHECK  ·  RT Official News")
+        state, new_posts, err = check_forum(state, now)
+        error_occurred = error_occurred or err
+        if first_posts_run and not err:
+            say("forum", f"baseline: stored {len(state['posts'])} posts. No notification sent.")
+            new_posts = []
+        if new_posts:
+            notify_new_posts(list(reversed(new_posts)))
+        else:
+            say("forum", f"done: {len(state['posts'])} posts known, no new.")
+
+    if source_arg in ("all", "store"):
+        banner("store", "STORE CHECK  ·  RT Merchandise")
+        state, new_products, err = check_store(state, now)
+        error_occurred = error_occurred or err
+        if first_products_run and not err:
+            say("store", f"baseline: stored {len(state['products'])} products. No notification sent.")
+            new_products = []
         if new_products:
-            state["last_new_product_at"] = today
-            state["last_heartbeat_at"] = today
+            notify_new_products(list(reversed(new_products)))
+        else:
+            say("store", f"done: {len(state['products'])} products known, no new.")
 
     # Heartbeat: quiet across BOTH sources?
     last_activity = max(
         state.get("last_new_post_at", today),
         state.get("last_new_product_at", "1970-01-01"),
     )
-    if not new_posts and not new_products:
-        idle_days = days_between(today, last_activity) or 0
-        since_hb = days_between(today, state.get("last_heartbeat_at", today)) or 0
-        if idle_days >= HEARTBEAT_DAYS and since_hb >= HEARTBEAT_DAYS:
-            print(f"Sending heartbeat (no new posts or products in {idle_days} days).")
-            notify_heartbeat(idle_days, now.strftime("%Y-%m-%d %H:%M"))
-            state["last_heartbeat_at"] = today
+    idle_days = days_between(today, last_activity) or 0
+    since_hb = days_between(today, state.get("last_heartbeat_at", today)) or 0
+    if idle_days >= HEARTBEAT_DAYS and since_hb >= HEARTBEAT_DAYS:
+        say("all", f"heartbeat due (no new posts or products in {idle_days} days).")
+        notify_heartbeat(idle_days, now.strftime("%Y-%m-%d %H:%M"))
+        state["last_heartbeat_at"] = today
 
     state["saved_at"] = now_iso
     save_state(state)
-
-    if first_posts_run and current_posts is not None:
-        print(f"Posts baseline: stored {len(current_posts)} posts. No forum notification sent.")
-    if first_products_run and current_products is not None:
-        print(f"Products baseline: stored {len(current_products)} products. No store notification sent.")
-
-    if new_posts:
-        print(f"{len(new_posts)} new post(s):")
-        for p in new_posts:
-            print(" -", p["title"])
-        notify_new_posts(list(reversed(new_posts)))
-    if new_products:
-        print(f"{len(new_products)} new product(s):")
-        for p in new_products:
-            print(" -", p["title"])
-        notify_new_products(list(reversed(new_products)))
-
-    if not new_posts and not new_products:
-        print("No new posts or products.")
 
     sys.exit(1 if error_occurred else 0)
 
