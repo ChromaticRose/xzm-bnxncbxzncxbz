@@ -2,6 +2,18 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "27753a20-c6df-4e8c-8fb1-9bbf46ffa3a5",
+      "title": "2026.12.16: Haircut Spoilers",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-16-Haircut-Spoilers-e3ucam6",
+      "published": "2026-12-16",
+      "first_seen": "2026-12-16T23:30:24+00:00",
+      "status": "seen",
+      "attempts": 0,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
+    },
+    {
       "id": "cea83c5d-55b4-4a88-b499-3f5646cabe59",
       "title": "2026.12.15: Con Voice",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-15-Con-Voice-e3u9qcp",
@@ -19,10 +31,13 @@
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-14-Battle-Damage-e3u76aj",
       "published": "2026-12-14",
       "first_seen": "2026-12-15T19:28:59+00:00",
-      "status": "pending",
+      "status": "seen",
       "attempts": 2,
       "last_error": "Error code: 503 - {'error': {'message': 'gemini-transcribe-1 is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.', 'code': 'service_unavailable'}}",
-      "warned": true
+      "warned": true,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
     },
     {
       "id": "b1c40c18-0d70-4b90-a7c7-1c529e6d06f7",
@@ -5415,7 +5430,7 @@
     }
   ],
   "episodes_have_been_saved": true,
-  "last_new_episode_at": "2026-12-15",
+  "last_new_episode_at": "2026-12-16",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-16T08:08:04+00:00"
+  "saved_at": "2026-12-16T23:30:24+00:00"
 }
