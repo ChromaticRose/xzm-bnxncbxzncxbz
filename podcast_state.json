@@ -20,7 +20,7 @@
       "published": "2026-12-14",
       "first_seen": "2026-12-15T19:28:59+00:00",
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "last_error": "Error code: 503 - {'error': {'message': 'gemini-transcribe-1 is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.', 'code': 'service_unavailable'}}",
       "warned": true
     },
@@ -5417,5 +5417,5 @@
   "episodes_have_been_saved": true,
   "last_new_episode_at": "2026-12-15",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-15T19:28:59+00:00"
+  "saved_at": "2026-12-16T08:08:04+00:00"
 }
