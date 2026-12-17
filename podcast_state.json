@@ -2,6 +2,17 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "a7f0baef-af9e-497a-8930-291f8432c5e8",
+      "title": "2026.12.17: Meat Wife",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-17-Meat-Wife-e3ueu1c",
+      "published": "2026-12-17",
+      "first_seen": "2026-12-17T21:27:42+00:00",
+      "status": "pending",
+      "attempts": 1,
+      "last_error": "Error code: 503 - {'error': {'message': 'gemini-transcribe-1 is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.', 'code': 'service_unavailable'}}",
+      "warned": true
+    },
+    {
       "id": "27753a20-c6df-4e8c-8fb1-9bbf46ffa3a5",
       "title": "2026.12.16: Haircut Spoilers",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-16-Haircut-Spoilers-e3ucam6",
@@ -5432,5 +5443,5 @@
   "episodes_have_been_saved": true,
   "last_new_episode_at": "2026-12-16",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-16T23:30:24+00:00"
+  "saved_at": "2026-12-17T21:27:42+00:00"
 }
