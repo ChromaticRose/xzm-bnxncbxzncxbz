@@ -2,6 +2,18 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "88bf609f-8ac9-49a6-ad1e-304f12df4af1",
+      "title": "2026.12.21: Lobster Salads All The Way Down",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-21-Lobster-Salads-All-The-Way-Down-e3unibm",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21T23:45:59+00:00",
+      "status": "seen",
+      "attempts": 0,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
+    },
+    {
       "id": "46014aa3-7b03-4d9c-a724-c74c173dfdf9",
       "title": "2026.12.18: Five Volt Death Punch",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-18-Five-Volt-Death-Punch-e3uges2",
@@ -5456,7 +5468,7 @@
     }
   ],
   "episodes_have_been_saved": true,
-  "last_new_episode_at": "2026-12-18",
+  "last_new_episode_at": "2026-12-21",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-20T20:38:56+00:00"
+  "saved_at": "2026-12-21T23:45:59+00:00"
 }
