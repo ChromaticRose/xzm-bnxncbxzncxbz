@@ -2,6 +2,18 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "b9a90a64-a738-42e3-8eec-2717ad16c72c",
+      "title": "2026.12.22: The Negative Scale",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-22-The-Negative-Scale-e3uqc05",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22T22:20:09+00:00",
+      "status": "seen",
+      "attempts": 0,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
+    },
+    {
       "id": "88bf609f-8ac9-49a6-ad1e-304f12df4af1",
       "title": "2026.12.21: Lobster Salads All The Way Down",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-21-Lobster-Salads-All-The-Way-Down-e3unibm",
@@ -5468,7 +5480,7 @@
     }
   ],
   "episodes_have_been_saved": true,
-  "last_new_episode_at": "2026-12-21",
+  "last_new_episode_at": "2026-12-22",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-21T23:45:59+00:00"
+  "saved_at": "2026-12-22T22:20:09+00:00"
 }
