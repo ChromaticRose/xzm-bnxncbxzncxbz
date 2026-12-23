@@ -2,6 +2,18 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "ddf24e16-b039-4e2d-885e-52b365e2ff11",
+      "title": "2026.12.23: Digital Pimpin'",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-23-Digital-Pimpin-e3usjpm",
+      "published": "2026-12-23",
+      "first_seen": "2026-12-23T22:05:00+00:00",
+      "status": "seen",
+      "attempts": 0,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
+    },
+    {
       "id": "b9a90a64-a738-42e3-8eec-2717ad16c72c",
       "title": "2026.12.22: The Negative Scale",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-22-The-Negative-Scale-e3uqc05",
@@ -5480,7 +5492,7 @@
     }
   ],
   "episodes_have_been_saved": true,
-  "last_new_episode_at": "2026-12-22",
+  "last_new_episode_at": "2026-12-23",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-22T22:20:09+00:00"
+  "saved_at": "2026-12-23T22:05:00+00:00"
 }
