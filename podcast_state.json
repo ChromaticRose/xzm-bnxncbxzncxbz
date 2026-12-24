@@ -2,6 +2,18 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "4c94925e-4098-4f6b-8a28-89d69450abd0",
+      "title": "2026.12.24: Defying Discussion",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-24-Defying-Discussion-e3uuppr",
+      "published": "2026-12-24",
+      "first_seen": "2026-12-24T22:08:38+00:00",
+      "status": "seen",
+      "attempts": 0,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
+    },
+    {
       "id": "ddf24e16-b039-4e2d-885e-52b365e2ff11",
       "title": "2026.12.23: Digital Pimpin'",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-23-Digital-Pimpin-e3usjpm",
@@ -5492,7 +5504,7 @@
     }
   ],
   "episodes_have_been_saved": true,
-  "last_new_episode_at": "2026-12-23",
+  "last_new_episode_at": "2026-12-24",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-23T22:05:00+00:00"
+  "saved_at": "2026-12-24T22:08:38+00:00"
 }
