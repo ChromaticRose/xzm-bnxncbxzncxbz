@@ -2,6 +2,18 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "13f05a08-a251-49cc-b7d8-e02ebc008511",
+      "title": "2026.12.25: The Staling Process",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-25-The-Staling-Process-e3v12lf",
+      "published": "2026-12-25",
+      "first_seen": "2026-12-25T22:05:37+00:00",
+      "status": "seen",
+      "attempts": 0,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
+    },
+    {
       "id": "4c94925e-4098-4f6b-8a28-89d69450abd0",
       "title": "2026.12.24: Defying Discussion",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-24-Defying-Discussion-e3uuppr",
@@ -5504,7 +5516,7 @@
     }
   ],
   "episodes_have_been_saved": true,
-  "last_new_episode_at": "2026-12-24",
+  "last_new_episode_at": "2026-12-25",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-24T22:08:38+00:00"
+  "saved_at": "2026-12-25T22:05:37+00:00"
 }
