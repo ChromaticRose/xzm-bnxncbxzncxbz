@@ -2,6 +2,18 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "e5473e97-afe2-4110-9277-a15b11408981",
+      "title": "2026.12.30: Nom Nom Nominations",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-30-Nom-Nom-Nominations-e3vdmf5",
+      "published": "2026-12-30",
+      "first_seen": "2026-12-30T22:53:39+00:00",
+      "status": "seen",
+      "attempts": 0,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
+    },
+    {
       "id": "b9d2c97c-defe-4c36-b8fc-90039277a3fd",
       "title": "2026.12.29: Moving On App",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-29-Moving-On-App-e3vaj9i",
@@ -5540,7 +5552,7 @@
     }
   ],
   "episodes_have_been_saved": true,
-  "last_new_episode_at": "2026-12-29",
+  "last_new_episode_at": "2026-12-30",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-29T22:47:59+00:00"
+  "saved_at": "2026-12-30T22:53:39+00:00"
 }
