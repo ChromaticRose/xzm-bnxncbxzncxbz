@@ -2,6 +2,18 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "b862472c-e104-40d9-b34b-7fa6f11d13fc",
+      "title": "2026.12.31: The Bad Wake Up",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-31-The-Bad-Wake-Up-e3vgdbb",
+      "published": "2026-12-31",
+      "first_seen": "2026-12-31T22:47:26+00:00",
+      "status": "seen",
+      "attempts": 0,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
+    },
+    {
       "id": "e5473e97-afe2-4110-9277-a15b11408981",
       "title": "2026.12.30: Nom Nom Nominations",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-30-Nom-Nom-Nominations-e3vdmf5",
@@ -5552,7 +5564,7 @@
     }
   ],
   "episodes_have_been_saved": true,
-  "last_new_episode_at": "2026-12-30",
+  "last_new_episode_at": "2026-12-31",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-30T22:53:39+00:00"
+  "saved_at": "2026-12-31T22:47:26+00:00"
 }
