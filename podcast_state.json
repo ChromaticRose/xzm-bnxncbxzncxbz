@@ -2,6 +2,18 @@
   "source": "PODCAST \u2014 Morning Somewhere (RSS: anchor.fm/s/fd4a2e70/podcast/rss)",
   "episodes": [
     {
+      "id": "9ae04574-6b3c-4bfd-9687-557936519fbf",
+      "title": "2027.01.01: Bumhole Averages",
+      "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2027-01-01-Bumhole-Averages-e3vigmi",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01T22:51:22+00:00",
+      "status": "seen",
+      "attempts": 0,
+      "desc_tier": null,
+      "transcript_source": "gemini",
+      "mentions": []
+    },
+    {
       "id": "b862472c-e104-40d9-b34b-7fa6f11d13fc",
       "title": "2026.12.31: The Bad Wake Up",
       "url": "https://podcasters.spotify.com/pod/show/morning-somewhere/episodes/2026-12-31-The-Bad-Wake-Up-e3vgdbb",
@@ -5564,7 +5576,7 @@
     }
   ],
   "episodes_have_been_saved": true,
-  "last_new_episode_at": "2026-12-31",
+  "last_new_episode_at": "2027-01-01",
   "last_heartbeat_at": "2026-12-15",
-  "saved_at": "2026-12-31T22:47:26+00:00"
+  "saved_at": "2027-01-01T22:51:22+00:00"
 }
